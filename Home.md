@@ -1,4 +1,4 @@
-# MISW Cohorte 2026-15 - Grupo No. 01 — Documentación del proyecto
+Grupo No. 01 — Documentación del proyecto
 
 ---
 - Nombre del Equipo: Oozma Kappa 
