@@ -1,0 +1,83 @@
+# MISW Cohorte 2026-15 - Grupo No. XX — Documentación del proyecto
+
+---
+- Nombre del Equipo: Oozma Kappa ![Logo Oozma Kappa](https://squarespace-cdn.com)
+
+- Horarios de reuniones: 📅 **Lunes - 7:00 PM (UTC-5)** y **Viernes - 7:00 PM (UTC-5)** 
+---
+
+# Conformación del Equipo
+| Nombres | Apellidos | Email Uniandes | Usuario GitHub | Rol |
+|------------|----------|----------------|----------------|------|
+| ANTONIO JOSE | DE LAVALLE OSPINO | a.delavalle@uniandes.edu.co | AJDeLavalle | Product Owner |
+| DIEGO FELIPE | MONTOYA CARPINTERO | d.montoyac@uniandes.edu.co | diegomotoca | Developer |
+| JUAN DIEGO | TRUJILLO MONTOYA | jd.trujillom@uniandes.edu.co | juan-trimo | Developer |
+| LEONARDO AUGUSTO | MORA SALAZAR | l.moras2@uniandes.edu.co | Augustomoras | Scrum Master |
+
+# Navegación de la Wiki 
+Esta wiki está organizada para facilitar la búsqueda de información y la gestión del conocimiento del proyecto.
+
+| Sección | Descripción | Stakeholders | ¿Entrega valor? |
+|----------|------------|-------------|----------------|
+| **Visión del Proyecto** | Esta sección está diseñada para almacenar y versionar la información correspondiente a la estructura del negocio y la visión que se tiene del producto de software. Ej.: Visual Story Map, Project Vision, entre otros. | Product Owner, Scrum Master, Developers, Users | ✅ Sí |
+| **Requerimientos** | Contiene documentos relacionados con requerimientos estructurados como historias de usuario, reglas de negocio, mockups y prototipos. La información debe estar organizada por sprints. | Product Owner, Scrum Master, Developers, Users | ✅ Sí |
+| **Arquitectura del Sistema** | Provee información útil para que los desarrolladores entiendan el sistema. Incluye arquitectura técnica, arquitectura de negocio y requerimientos de alto nivel. | Scrum Master, Developers | ✅ Sí |
+| **Documentación para Usuarios** | Contiene información para el usuario sobre uso, configuración y demás operaciones del software. Deben almacenarse y versionarse documentos como manuales de usuario, referencia, instalación, configuración y material de entrenamiento. | Usuarios finales, Product Owner, Scrum Master | ✅ Sí |
+| **Seguimiento y Control** | Diseñada para almacenar y versionar evidencias de las actividades de seguimiento y control del proyecto. Ej.: Sprint Review, Sprint Retrospective, Daily Meetings, Burndown Charts, Canvas, informes de control y gestión de cambios. La información debe estar organizada por sprints. | Product Owner, Scrum Master, Developers | ✅ Sí |
+
+## Secciones
+
+- [Visión del Proyecto](./Vision-del-Proyecto)
+- [Requerimientos](./Requerimientos)
+- [Arquitectura del Sistema](./Arquitectura-del-Sistema)
+- [Documentación para Usuarios](./Documentacion-para-Usuarios)
+- [Seguimiento y Control](./Seguimiento-y-Control)
+
+
+- [Grabación de la Reunión]()
+- [Alistamiento ambiente de desarrollo](./Alistamiento-ambiente-de-desarrollo)
+
+# Dailies
+## Sprint No.1
+- **Daily No.1:** [Daily <xx-oct-2026 / Sprint 1>]()
+- **Daily No.2:** [Daily <xx-oct-2026 / Sprint 1>]()
+- **Daily No.3:** [Daily <xx-oct-2026 / Sprint 1>]()
+- **Daily No.4:** [Daily <xx-oct-2026 / Sprint 1>]()
+
+
+## Sprint No.2
+- **Daily No.1:**[Daily <xx-oct-2026 / Sprint 2>]()
+- **Daily No.2:** [Daily <xx-oct-2026 / Sprint 2>]()
+- **Daily No.3:** [Daily <xx-oct-2026 / Sprint 2>]()
+- **Daily No.4:** [Daily <xx-oct-2026 / Sprint 2>]()
+
+## Retrospectiva
+- **Sprint No.1:** [Retrospectiva Sprint No. 1]()
+- **Sprint No.2:** [Retrospectiva Sprint No. 2]()
+
+## Refactorización
+- **Refactorización:** [Refactorización](./Refactorización-Sprint-1-‐-Bad-Smell)
+
+
+# Enlaces Rápidos del Proyecto
+## Aplicación
+- **App Vinilos:**  [App Vinilos]()
+
+## Gestión Ágil
+- **Enlace Backlog Jira:** [Enlace Jira](https://uniandes-miso-20261.atlassian.net/jira/software/c/projects/EPPA/boards/36?selectedIssue=EPPA-92)
+- **Team Canvas:** [Tablero Miro - Team Canvas](https://miro.com/app/board/uXjVHyie7TM=/?share_link_id=361921317593)
+- **User Story Map:** [Tablero Miro - User Story Map](https://miro.com/app/board/uXjVHyCgK4g=/?share_link_id=312835533653)
+
+## Documentación
+- **Cálculo de Velocidad:** [Cálculo de la velocidad](./Cálculo-de-la-velocidad)
+- **Documento de Arquitectura:** [Arquitectura del Sistema](./Arquitectura-del-Sistema)
+- **Matriz de Identificación de Riesgos:** [Gestión de Riesgos](./Gestion-de-Riesgos)
+- **Guía para la organización de la documentación del proyecto:** [Guía para la organización de la documentación](./Guia-de-documentacion)
+
+## Repositorios
+- **App:** [Vinilos](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202614-Backend-Grupo03)
+- **Frontend:** [Frontend](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202614-Frontend-Grupo03)
+
+---
+*Universidad de los Andes — MISO-4104 · 2026-1*  
+*MISW-4203-2026-15 Ingenieria de Software para Aplicaciones Móviles  — Universidad de los Andes · [Volver al repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil)*
