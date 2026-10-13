@@ -2,7 +2,8 @@
 
 ---
 - Nombre del Equipo: Oozma Kappa 
-<img width="750" height="1000" alt="image" src="https://github.com/user-attachments/assets/45daa130-285e-468f-872e-eea49abb957e" />
+<img width="446" height="257" alt="Imagen1" src="https://github.com/user-attachments/assets/2d58d232-e200-4ff7-bc3c-2665e36d3fd3" />
+
 
 - Horarios de reuniones: 📅 **Lunes - 7:00 PM (UTC-5)** y **Viernes - 7:00 PM (UTC-5)** 
 ---
