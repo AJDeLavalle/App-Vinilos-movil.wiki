@@ -1,7 +1,7 @@
-# MISW Cohorte 2026-15 - Grupo No. XX — Documentación del proyecto
+# MISW Cohorte 2026-15 - Grupo No. 01 — Documentación del proyecto
 
 ---
-- Nombre del Equipo: Oozma Kappa ![Logo Oozma Kappa](https://squarespace-cdn.com)
+- Nombre del Equipo: Oozma Kappa ![Logo Oozma Kappa](<img width="900" height="357" alt="image" src="https://github.com/user-attachments/assets/203f0242-95d9-4bf2-b337-db76d8db2cf2" />)
 
 - Horarios de reuniones: 📅 **Lunes - 7:00 PM (UTC-5)** y **Viernes - 7:00 PM (UTC-5)** 
 ---
