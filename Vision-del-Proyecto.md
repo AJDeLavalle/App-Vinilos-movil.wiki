@@ -12,7 +12,7 @@ Coleccionista | Crear álbumes y asociarles tracks (y, fuera del MVP, comentar, 
 
 
 <h2>Alcance del MVP</h2>
-<p>8 historias de usuario (HU01–HU08), listas en 8 semanas: 2 de <em>inception</em> y 3 iteraciones de 2 semanas. Detalle en <a href="https://claude.ai/chat/Requerimientos">Requerimientos</a>.</p>
+<p>8 historias de usuario (HU01–HU08), listas en 8 semanas: 2 de <em>inception</em> y 3 iteraciones de 2 semanas. Detalle en <a href="#">Requerimientos</a>.</p>
 <p>Fuera del MVP: HU09–HU15 (comentar, artistas favoritos, agregar álbum a coleccionista, músicos en banda, premios).</p>
 <h2>Condiciones del proceso</h2>
 <ul>
@@ -22,8 +22,8 @@ Coleccionista | Crear álbumes y asociarles tracks (y, fuera del MVP, comentar, 
 </ul>
 <h2>Artefactos relacionados</h2>
 <ul>
-<li>Equipo, reglas y tablero: <a href="https://claude.ai/chat/Seguimiento-y-Control">Seguimiento y Control</a></li>
-<li>Backlog y diseño UX/UI: <a href="https://claude.ai/chat/Requerimientos">Requerimientos</a></li>
+<li>Equipo, reglas y tablero: <a href="#">Seguimiento y Control</a></li>
+<li>Backlog y diseño UX/UI: <a href="#">Requerimientos</a></li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html># Visión del Proyecto
@@ -48,5 +48,5 @@ Fuera del MVP: HU09–HU15 (comentar, artistas favoritos, agregar álbum a colec
 - Cada iteración entrega: estrategia de pruebas, artefactos de pruebas, APK, README, documentos de diseño/arquitectura.
 
 ## Artefactos relacionados
-- Equipo, reglas y tablero: [[Seguimiento y Control](https://claude.ai/chat/Seguimiento-y-Control)](./Seguimiento-y-Control)
-- Backlog y diseño UX/UI: [[Requerimientos](https://claude.ai/chat/Requerimientos)](./Requerimientos)
+- Equipo, reglas y tablero: [[Seguimiento y Control](#)](./Seguimiento-y-Control)
+- Backlog y diseño UX/UI: [[Requerimientos](#)](./Requerimientos)
