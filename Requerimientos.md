@@ -31,8 +31,8 @@ HU08 | Asociar tracks con un álbum | Coleccionista | 5 | 3
 
 Historias de usuario, backlog, mockups y prototipos, organizados por sprint.
 
-- [[Backlog de Producto](https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#backlog-de-producto)](#backlog-de-producto)
-- [[Diseño UX/UI](https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#dise%C3%B1o-uxui)](#diseño-uxui)
+- [[Backlog de Producto]()](#backlog-de-producto)
+- [[Diseño UX/UI]()](#diseño-uxui)
 
 ---
 
