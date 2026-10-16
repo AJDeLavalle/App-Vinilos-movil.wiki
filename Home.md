@@ -39,26 +39,30 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 - [Grabación de la Reunión]()
 - [Alistamiento ambiente de desarrollo](./Alistamiento-ambiente-de-desarrollo)
 
-# Dailies
-## Inception
-- **Reunión semana 1:** [Reunión <xx-oct-2026 / Inception>]()
-- **Reunión semana 2:** [Reunión <xx-oct-2026 / Inception>]()
+## Dailies
+## Sprint No.0 - Interception
+### [Interception](./Interception)
+### Grabaciones
+- **Daily No.1:** [Daily <xx-oct-2026 / Sprint 0>]()
+- **Daily No.2:** [Daily <xx-oct-2026 / Sprint 0>]()
+- **Daily No.3:** [Daily <xx-oct-2026 / Sprint 0>]()
+- **Daily No.4:** [Daily <xx-oct-2026 / Sprint 0>]()
 
-## Sprint No.1
+## Sprint No.1 - Iteración 1
 - **Daily No.1:** [Daily <xx-oct-2026 / Sprint 1>]()
 - **Daily No.2:** [Daily <xx-oct-2026 / Sprint 1>]()
 - **Daily No.3:** [Daily <xx-oct-2026 / Sprint 1>]()
 - **Daily No.4:** [Daily <xx-oct-2026 / Sprint 1>]()
 
 
-## Sprint No.2
+## Sprint No.2 - Iteración 2
 - **Daily No.1:**[Daily <xx-oct-2026 / Sprint 2>]()
 - **Daily No.2:** [Daily <xx-oct-2026 / Sprint 2>]()
 - **Daily No.3:** [Daily <xx-oct-2026 / Sprint 2>]()
 - **Daily No.4:** [Daily <xx-oct-2026 / Sprint 2>]()
 
-## Sprint No.3
-- **Daily No.1:** [Daily <xx-oct-2026 / Sprint 3>]()
+## Sprint No.3 - Iteración 3
+- **Daily No.1:**[Daily <xx-oct-2026 / Sprint 3>]()
 - **Daily No.2:** [Daily <xx-oct-2026 / Sprint 3>]()
 - **Daily No.3:** [Daily <xx-oct-2026 / Sprint 3>]()
 - **Daily No.4:** [Daily <xx-oct-2026 / Sprint 3>]()
