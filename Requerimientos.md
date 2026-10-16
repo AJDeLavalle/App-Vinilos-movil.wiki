@@ -3,8 +3,8 @@
 <!--StartFragment--><html><head></head><body><h1>Requerimientos</h1>
 <p>Historias de usuario, backlog, mockups y prototipos, organizados por sprint.</p>
 <ul>
-<li><a href="https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#backlog-de-producto">Backlog de Producto</a></li>
-<li><a href="https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#dise%C3%B1o-uxui">Diseño UX/UI</a></li>
+<li><a href="#">Backlog de Producto</a></li>
+<li><a href="#">Diseño UX/UI</a></li>
 </ul>
 <hr>
 <h1>Backlog de Producto</h1>
