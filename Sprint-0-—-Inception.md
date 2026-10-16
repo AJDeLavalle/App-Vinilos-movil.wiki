@@ -26,9 +26,9 @@ Durante estas dos primeras semanas, el equipo organiza el backlog del producto, 
 | Grupo | 01 |
 | Sprint | Sprint 0 — Inception |
 | Duración | Semanas 1 y 2 |
-| Repositorio | [[App-Vinilos-movil](https://github.com/AJDeLavalle/App-Vinilos-movil)](https://github.com/AJDeLavalle/App-Vinilos-movil) |
-| Wiki | [[Wiki del proyecto](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki) |
-| Backend de referencia | [[BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)](https://github.com/TheSoftwareDesignLab/BackVynils) |
+| Repositorio | [App-Vinilos-movil](https://github.com/AJDeLavalle/App-Vinilos-movil)](https://github.com/AJDeLavalle/App-Vinilos-movil) |
+| Wiki | [Wiki del proyecto](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki) |
+| Backend de referencia | [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)](https://github.com/TheSoftwareDesignLab/BackVynils) |
 | Gestión de tareas | GitHub Issues / Projects; Jira enlazado desde Home |
 | Diseño | Wireframes y prototipo navegable |
 | Tecnología propuesta | Android / Kotlin |
