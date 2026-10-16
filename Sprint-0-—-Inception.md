@@ -26,9 +26,9 @@ Durante estas dos primeras semanas, el equipo organiza el backlog del producto, 
 | Grupo | 01 |
 | Sprint | Sprint 0 — Inception |
 | Duración | Semanas 1 y 2 |
-| Repositorio | [App-Vinilos-movil](https://github.com/AJDeLavalle/App-Vinilos-movil)](https://github.com/AJDeLavalle/App-Vinilos-movil) |
-| Wiki | [Wiki del proyecto](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki) |
-| Backend de referencia | [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)](https://github.com/TheSoftwareDesignLab/BackVynils) |
+| Repositorio | [App-Vinilos-movil](https://github.com/AJDeLavalle/App-Vinilos-movil) |
+| Wiki | [Wiki del proyecto](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki) |
+| Backend de referencia | [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils) |
 | Gestión de tareas | GitHub Issues / Projects; Jira enlazado desde Home |
 | Diseño | Wireframes y prototipo navegable |
 | Tecnología propuesta | Android / Kotlin |
@@ -37,10 +37,10 @@ Durante estas dos primeras semanas, el equipo organiza el backlog del producto, 
 
 | Integrante | Usuario GitHub | Rol |
 |---|---|---|
-| Antonio José De Lavalle Ospino | [AJDeLavalle](https://github.com/AJDeLavalle)](https://github.com/AJDeLavalle) | Product Owner |
-| Diego Felipe Montoya Carpintero | [diegomotoca](https://github.com/diegomotoca)](https://github.com/diegomotoca) | Developer |
-| Juan Diego Trujillo Montoya | [juan-trimo](https://github.com/juan-trimo)](https://github.com/juan-trimo) | Developer |
-| Leonardo Augusto Mora Salazar | [Augustomoras](https://github.com/Augustomoras)](https://github.com/Augustomoras) | Scrum Master |
+| Antonio José De Lavalle Ospino | [AJDeLavalle](https://github.com/AJDeLavalle) | Product Owner |
+| Diego Felipe Montoya Carpintero | [diegomotoca](https://github.com/diegomotoca) | Developer |
+| Juan Diego Trujillo Montoya | [juan-trimo](https://github.com/juan-trimo) | Developer |
+| Leonardo Augusto Mora Salazar | [Augustomoras](https://github.com/Augustomoras)| Scrum Master |
 
 ### Responsabilidades propuestas
 
@@ -97,11 +97,11 @@ La distribución busca permitir que al finalizar Sprint 2 estén implementadas c
 
 ### Enlaces de gestión
 
-- [Requerimientos y backlog documentado](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Requerimientos)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Requerimientos)
-- [Issues del repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil/issues)](https://github.com/AJDeLavalle/App-Vinilos-movil/issues)
-- [Projects del repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil/projects)](https://github.com/AJDeLavalle/App-Vinilos-movil/projects)
-- [Milestones del repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil/milestones)](https://github.com/AJDeLavalle/App-Vinilos-movil/milestones)
-- [User Story Map](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki)
+- [Requerimientos y backlog documentado](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Requerimientos)
+- [Issues del repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil/issues)
+- [Projects del repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil/projects)
+- [Milestones del repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil/milestones)
+- [User Story Map](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki)
 
 **Nota:** los enlaces anteriores permiten acceder a las secciones correspondientes; la existencia y asignación de cada issue y milestone debe verificarse antes de la entrega.
 
@@ -401,13 +401,13 @@ La retrospectiva permitirá identificar fortalezas, dificultades y acciones de m
 
 ## Enlaces de referencia
 
-- [Home — Wiki App Vinilos](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki)
-- [Requerimientos](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Requerimientos)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Requerimientos)
-- [Arquitectura del Sistema](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Arquitectura-del-Sistema)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Arquitectura-del-Sistema)
-- [Seguimiento y Control](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Seguimiento-y-Control)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Seguimiento-y-Control)
-- [Alistamiento del ambiente de desarrollo](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Alistamiento-ambiente-de-desarrollo)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Alistamiento-ambiente-de-desarrollo)
-- [Repositorio principal](https://github.com/AJDeLavalle/App-Vinilos-movil)](https://github.com/AJDeLavalle/App-Vinilos-movil)
-- [Backend BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)](https://github.com/TheSoftwareDesignLab/BackVynils)
+- [Home — Wiki App Vinilos](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki)
+- [Requerimientos](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Requerimientos)
+- [Arquitectura del Sistema](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Arquitectura-del-Sistema)
+- [Seguimiento y Control](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Seguimiento-y-Control)
+- [Alistamiento del ambiente de desarrollo](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Alistamiento-ambiente-de-desarrollo)
+- [Repositorio principal](https://github.com/AJDeLavalle/App-Vinilos-movil)
+- [Backend BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)
 
 ---
 
