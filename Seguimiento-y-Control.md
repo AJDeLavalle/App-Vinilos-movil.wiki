@@ -3,12 +3,12 @@
 <!--StartFragment--><html><head></head><body><h1>Seguimiento y Control</h1>
 <p>Evidencias de seguimiento organizadas por sprint.</p>
 <ul>
-<li><a href="https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#equipo-y-reglas-de-trabajo">Equipo y Reglas de Trabajo</a></li>
-<li><a href="https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#tablero-y-repositorio">Tablero y Repositorio</a></li>
-<li><a href="https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#inception-semanas-1-y-2">Inception</a></li>
-<li><a href="https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#sprint-1">Sprint 1</a></li>
-<li><a href="https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#sprint-2">Sprint 2</a></li>
-<li><a href="https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#sprint-3">Sprint 3</a></li>
+<li><a href="#">Equipo y Reglas de Trabajo</a></li>
+<li><a href="#">Tablero y Repositorio</a></li>
+<li><a href="#">Inception</a></li>
+<li><a href="#">Sprint 1</a></li>
+<li><a href="#">Sprint 2</a></li>
+<li><a href="#">Sprint 3</a></li>
 </ul>
 <hr>
 <h1>Equipo y Reglas de Trabajo</h1>
@@ -32,12 +32,12 @@ Leonardo Augusto Mora Salazar | Augustomoras | Scrum Master
 
 Evidencias de seguimiento organizadas por sprint.
 
-- [[Equipo y Reglas de Trabajo](https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#equipo-y-reglas-de-trabajo)](#equipo-y-reglas-de-trabajo)
-- [[Tablero y Repositorio](https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#tablero-y-repositorio)](#tablero-y-repositorio)
-- [[Inception](https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#inception-semanas-1-y-2)](#inception-semanas-1-y-2)
-- [[Sprint 1](https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#sprint-1)](#sprint-1)
-- [[Sprint 2](https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#sprint-2)](#sprint-2)
-- [[Sprint 3](https://claude.ai/chat/33c796fd-9bf8-487e-8126-24dd9979bab5#sprint-3)](#sprint-3)
+- [[Equipo y Reglas de Trabajo](#)](#equipo-y-reglas-de-trabajo)
+- [[Tablero y Repositorio](#)](#tablero-y-repositorio)
+- [[Inception](#)](#inception-semanas-1-y-2)
+- [[Sprint 1](#)](#sprint-1)
+- [[Sprint 2](#)](#sprint-2)
+- [[Sprint 3](#)](#sprint-3)
 
 ---
 
