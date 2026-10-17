@@ -32,13 +32,13 @@ HU08 | Asociar tracks con un álbum | Coleccionista | 5 | 3
 Historias de usuario, backlog, mockups y prototipos, organizados por sprint.
 
 - [Backlog de Producto](https://github.com/users/AJDeLavalle/projects/1/views/1)
-- [[Diseño UX/UI]()](#diseño-uxui)
+- [Diseño UX/UI]()
 
 ---
 
 # Backlog de Producto
 
-> **Estado: PROPUESTA del Product Owner.** Los puntos y la asignación deben validarse con el equipo en la reunión del lunes (Planning Poker). Verificar los endpoints contra la carpeta `collections/` de [[BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils)](https://github.com/TheSoftwareDesignLab/BackVynils).
+> **Estado: PROPUESTA del Product Owner.** Los puntos y la asignación deben validarse con el equipo en la reunión del lunes (Planning Poker). Verificar los endpoints contra la carpeta `collections/` de [BackVynils](https://github.com/TheSoftwareDesignLab/BackVynils).
 
 ## 1. Historias de usuario del MVP (HU01–HU08)
 
