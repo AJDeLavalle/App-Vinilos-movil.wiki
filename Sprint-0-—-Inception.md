@@ -253,11 +253,13 @@ El diseño debe contemplar estados de carga, errores de conexión, listas vacía
 
 ### Evidencia del prototipo
 
-**Herramienta:** [PENDIENTE: Figma, Miro u otra].
+**Herramienta:** FIGMA.
 
-**Enlace al prototipo navegable:** [PENDIENTE].
+**Enlace al prototipo navegable:** [Prototipo](https://www.figma.com/design/iR1ifp7jIwemmheLJ6gpa5/Vinilos-%E2%80%94-Wireframe-Android-UX-UI?node-id=0-1&t=plPqcsk4ZmHNsFB9-1).
 
-**Capturas de las pantallas:** [PENDIENTE].
+**Capturas de las pantallas:** 
+<img width="1188" height="1223" alt="image" src="https://github.com/user-attachments/assets/ad776cf5-ef8d-4232-a783-a7b18383fc61" />
+
 
 **Validación de los ocho flujos:** [PENDIENTE].
 
