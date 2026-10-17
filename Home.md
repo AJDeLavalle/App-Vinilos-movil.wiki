@@ -40,8 +40,8 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 - [Alistamiento ambiente de desarrollo](./Alistamiento-ambiente-de-desarrollo)
 
 ## Dailies
-## Sprint No.0 - Interception
-### [Interception](./Sprint-0-%E2%80%94-Inception)
+## Sprint No.0 - Inception
+### [Inception](./Sprint-0-%E2%80%94-Inception)
 ### Grabaciones
 - **Daily No.1:** [Daily <xx-oct-2026 / Sprint 0>]()
 - **Daily No.2:** [Daily <xx-oct-2026 / Sprint 0>]()
