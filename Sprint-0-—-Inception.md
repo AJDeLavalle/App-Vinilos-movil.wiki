@@ -255,7 +255,7 @@ El diseño debe contemplar estados de carga, errores de conexión, listas vacía
 
 **Herramienta:** FIGMA.
 
-**Enlace al prototipo navegable:** [Prototipo](https://www.figma.com/design/iR1ifp7jIwemmheLJ6gpa5/Vinilos-%E2%80%94-Wireframe-Android-UX-UI?node-id=0-1&t=plPqcsk4ZmHNsFB9-1).
+**Enlace al prototipo navegable:** [Prototipo](https://www.figma.com/proto/iR1ifp7jIwemmheLJ6gpa5/Vinilos-%E2%80%94-Wireframe-Android-UX-UI?node-id=2-2&t=ZkCG2kYsIAiFr4t7-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2).
 
 **Capturas de las pantallas:** 
 <img width="800" height="900" alt="image" src="https://github.com/user-attachments/assets/ad776cf5-ef8d-4232-a783-a7b18383fc61" />
