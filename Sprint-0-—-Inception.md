@@ -263,7 +263,6 @@ El diseño debe contemplar estados de carga, errores de conexión, listas vacía
 
 **Validación de los ocho flujos:** Validado en prototipo
 
-No basta con documentar las pantallas: se requiere un prototipo real en el que se puedan ejecutar las transiciones.
 
 ## Reuniones y acuerdos de trabajo
 
