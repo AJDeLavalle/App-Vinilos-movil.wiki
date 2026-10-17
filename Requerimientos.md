@@ -4,7 +4,7 @@
 <p>Historias de usuario, backlog, mockups y prototipos, organizados por sprint.</p>
 <ul>
 <li><a href="https://github.com/users/AJDeLavalle/projects/1/views/1">Backlog de Producto</a></li>
-<li><a href="#">Diseño UX/UI</a></li>
+<li><a href="https://www.figma.com/design/iR1ifp7jIwemmheLJ6gpa5/Vinilos-%E2%80%94-Wireframe-Android-UX-UI?node-id=0-1&p=f&t=N5C8hXB03T4HKqg1-0">Diseño UX/UI</a></li>
 </ul>
 <hr>
 <h1>Backlog de Producto</h1>
@@ -32,7 +32,7 @@ HU08 | Asociar tracks con un álbum | Coleccionista | 5 | 3
 Historias de usuario, backlog, mockups y prototipos, organizados por sprint.
 
 - [Backlog de Producto](https://github.com/users/AJDeLavalle/projects/1/views/1)
-- [Diseño UX/UI]()
+- [Diseño UX/UI](https://www.figma.com/design/iR1ifp7jIwemmheLJ6gpa5/Vinilos-%E2%80%94-Wireframe-Android-UX-UI?node-id=0-1&p=f&t=N5C8hXB03T4HKqg1-0)
 
 ---
 
