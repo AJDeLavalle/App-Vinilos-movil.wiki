@@ -261,7 +261,7 @@ El diseño debe contemplar estados de carga, errores de conexión, listas vacía
 <img width="800" height="900" alt="image" src="https://github.com/user-attachments/assets/ad776cf5-ef8d-4232-a783-a7b18383fc61" />
 
 
-**Validación de los ocho flujos:** [PENDIENTE].
+**Validación de los ocho flujos:** Validado en prototipo
 
 No basta con documentar las pantallas: se requiere un prototipo real en el que se puedan ejecutar las transiciones.
 
