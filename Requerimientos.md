@@ -3,7 +3,7 @@
 <!--StartFragment--><html><head></head><body><h1>Requerimientos</h1>
 <p>Historias de usuario, backlog, mockups y prototipos, organizados por sprint.</p>
 <ul>
-<li><a href="#">Backlog de Producto</a></li>
+<li><a href="https://github.com/users/AJDeLavalle/projects/1/views/1">Backlog de Producto</a></li>
 <li><a href="#">Diseño UX/UI</a></li>
 </ul>
 <hr>
@@ -31,7 +31,7 @@ HU08 | Asociar tracks con un álbum | Coleccionista | 5 | 3
 
 Historias de usuario, backlog, mockups y prototipos, organizados por sprint.
 
-- [[Backlog de Producto]()](#backlog-de-producto)
+- [Backlog de Producto](https://github.com/users/AJDeLavalle/projects/1/views/1)
 - [[Diseño UX/UI]()](#diseño-uxui)
 
 ---
