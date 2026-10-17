@@ -39,7 +39,7 @@ Durante estas dos primeras semanas, el equipo organiza el backlog del producto, 
 |---|---|---|
 | Antonio José De Lavalle Ospino | [AJDeLavalle](https://github.com/AJDeLavalle) | Product Owner |
 | Diego Felipe Montoya Carpintero | [diegomotoca](https://github.com/diegomotoca) | Developer |
-| Juan Diego Trujillo Montoya | [juan-trimo](https://github.com/juan-trimo) | Developer |
+| Juan Diego Trujillo Montoya | [juan-trumo](https://github.com/juan-trimo) | Developer |
 | Leonardo Augusto Mora Salazar | [Augustomoras](https://github.com/Augustomoras)| Scrum Master |
 
 ### Responsabilidades propuestas
