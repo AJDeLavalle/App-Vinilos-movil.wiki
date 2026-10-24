@@ -52,7 +52,7 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 - **Daily No.4:** [Acta <16-oct-2026 / Sprint 0>](https://github.com/user-attachments/files/33587265/Acta_04_2026-10-16.pdf)
 
 ## Sprint No.1 - Iteración No. 1 de Desarrollo
-### [Sprint No. 1]()
+### [Sprint No. 1](./Sprint-No.1-‐-Iteración-No.-1-de-Desarrollo)
 ### Grabaciones
 - **Daily No.1:** [Daily <xx-oct-2026 / Sprint 1>]()
 - **Daily No.2:** [Daily <xx-oct-2026 / Sprint 1>]()
