@@ -40,15 +40,20 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 - [Alistamiento ambiente de desarrollo](./Alistamiento-ambiente-de-desarrollo)
 
 ## Dailies
-## Sprint No.0 - Inception
+## Sprint No. 0 - Inception
 ### [Inception](./Sprint-0-%E2%80%94-Inception)
+### [Retrospectiva Sprint No. 0](./Retrospectiva-Sprint-No.-0--%E2%80%90-Inception)
+### [Acta Retrospectiva Sprint No. 0](https://github.com/user-attachments/files/33910530/Acta.Retrospectiva.Sprint.No.0.pdf)
+
 ### Grabaciones
 - **Daily No.1:** [Acta <06-oct-2026 / Sprint 0>](https://github.com/user-attachments/files/33587254/Acta_01_2026-10-06.pdf)
 - **Daily No.2:** [Acta <09-oct-2026 / Sprint 0>](https://github.com/user-attachments/files/33587257/Acta_02_2026-10-09.pdf)
 - **Daily No.3:** [Acta <12-oct-2026 / Sprint 0>](https://github.com/user-attachments/files/33587259/Acta_03_2026-10-12.pdf)
 - **Daily No.4:** [Acta <16-oct-2026 / Sprint 0>](https://github.com/user-attachments/files/33587265/Acta_04_2026-10-16.pdf)
 
-## Sprint No.1 - Iteración 1
+## Sprint No.1 - Iteración No. 1 de Desarrollo
+### [Sprint No. 1]()
+### Grabaciones
 - **Daily No.1:** [Daily <xx-oct-2026 / Sprint 1>]()
 - **Daily No.2:** [Daily <xx-oct-2026 / Sprint 1>]()
 - **Daily No.3:** [Daily <xx-oct-2026 / Sprint 1>]()
