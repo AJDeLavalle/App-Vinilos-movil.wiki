@@ -5,7 +5,7 @@
 **Fecha del acta:** 19 de octubre de 2026  
 **Iteración evaluada:** Sprint 0 — Inception  
 **Ceremonias documentadas:** Sprint Retrospective y Sprint Planning  
-**Modalidad:** Reunión Virtual de equipo 
+**Modalidad:** Reunión Virtual de equipo
 **Acta :** [Acta Retrospectiva Sprint No. 0](https://github.com/user-attachments/files/33910379/Acta.Retrospectiva.Sprint.No.0.pdf)
 **Fuente de contexto:** [Wiki Sprint 0 — Inception](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Sprint-0-%E2%80%94-Inception)
 
