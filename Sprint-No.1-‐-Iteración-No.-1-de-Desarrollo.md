@@ -10,14 +10,14 @@
 
 | Evidencia solicitada | Sección | Enlace o estado |
 |---|---|---|
-| APK listo para instalar | [Entrega de APK](#2-apk-listo-para-instalar) | **Pendiente de release y APK verificable** |
+| APK listo para instalar | [Entrega de APK](#2-apk-listo-para-instalar) | [Release `v1.0-sprint1`](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/tag/v1.0-sprint1): instalado y verificado en emulador API 37 |
 | Repositorio, README, tablero, labels, milestones, issues, Wiki y GitFlow | [Gestión del repositorio](#3-repositorio-y-gestión-ágil) | [Repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil) |
 | Historias de usuario implementadas | [Historias de usuario](#4-historias-de-usuario-del-sprint) | HU01 y HU02: validar implementación |
 | Diseño arquitectónico | [Arquitectura](#5-diseño-arquitectónico-mvvm--repository--service-adapter) | Propuesta técnica; contrastar con código |
-| Estrategia de pruebas | [Estrategia](#6-estrategia-de-pruebas) | Plan definido; falta ejecución |
-| Inventario de pruebas | [Inventario](#7-inventario-de-pruebas-y-casos-espresso) | Casos diseñados |
-| Scripts / casos de prueba Espresso | [Casos E2E](#7-inventario-de-pruebas-y-casos-espresso) | Adjuntar enlaces a archivos reales |
-| Reporte de defectos | [Defectos](#8-reporte-de-defectos) | Registrar resultados de ejecución |
+| Estrategia de pruebas | [Estrategia](#6-estrategia-de-pruebas) | Plan definido y ejecutado el 2026-10-25 |
+| Inventario de pruebas | [Inventario](#7-inventario-de-pruebas-y-casos-espresso) | CP-01 a CP-11 ejecutados (ver sección 7) |
+| Scripts / casos de prueba Espresso | [Casos E2E](#7-inventario-de-pruebas-y-casos-espresso) | [`AlbumCatalogTest.kt`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/Vinilos/app/src/androidTest/java/co/edu/uniandes/vinilos/ui/AlbumCatalogTest.kt), [`AlbumDetailNavigationTest.kt`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/Vinilos/app/src/androidTest/java/co/edu/uniandes/vinilos/ui/AlbumDetailNavigationTest.kt) |
+| Reporte de defectos | [Defectos](#8-reporte-de-defectos) | 2 defectos: DEF-01 corregido, DEF-02 abierto ([PR #54](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/54)) |
 | Código por historias | [Trazabilidad](#9-trazabilidad-de-código-y-evidencias) | Enlazar commits/PR reales |
 | Retrospectiva | [Retrospectiva](#10-retrospectiva-del-sprint-1) | Completar después de ceremonia |
 
@@ -27,14 +27,14 @@
 
 | Campo | Registro |
 |---|---|
-| Versión / tag sugerido | `sprint-1.0` (crear solo cuando exista el APK) |
-| APK descargable | **PENDIENTE: URL del asset real** |
-| Commit fuente | **PENDIENTE: SHA** |
-| Fecha de compilación | **PENDIENTE** |
-| Variante | `debug` para demostración académica, o `release` firmada según instrucciones |
-| Android mínimo / target SDK | **PENDIENTE: verificar Gradle** |
-| Dispositivo/emulador de validación | **PENDIENTE: modelo, API y versión Android** |
-| Resultado de instalación y apertura | **PENDIENTE: captura o video** |
+| Versión / tag | `v1.0-sprint1` |
+| APK descargable | [`vinilos-sprint1.apk`](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/download/v1.0-sprint1/vinilos-sprint1.apk) (12,8 MB) |
+| Commit fuente | [`93d721d`](https://github.com/AJDeLavalle/App-Vinilos-movil/commit/93d721def335564ad0d90e0a3d8d9fd0de1d8899) (rama `feature/T09-comentarios-album`, [PR #51](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/51)) |
+| Fecha de compilación | 2026-10-25 |
+| Variante | `debug`, URL base `http://10.0.2.2:3000/` |
+| Android mínimo / target SDK | minSdk 26 (Android 8.0) / targetSdk 37 |
+| Dispositivo/emulador de validación | Emulador `sdk_gphone64_x86_64`, Android 17 (API 37) |
+| Resultado de instalación y apertura | Se instala y abre sin cierre ([captura CP-09](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/evidencias/sprint-1/cp09-release-apk.png)). Con backend real en este emulador se observa DEF-02 (sección 8) |
 
 **Procedimiento reproducible:** abrir `Vinilos/` en Android Studio, sincronizar Gradle, seleccionar la variante correspondiente, ejecutar `./gradlew assembleDebug` desde la raíz del proyecto Android (en Windows: `gradlew.bat assembleDebug`), localizar el APK en el directorio de salida del módulo y probar instalación en emulador/dispositivo. Ajustar ruta y módulo a la estructura real. Registrar versión de Java, Android Gradle Plugin y SDK si se requiere reproducibilidad.
 
@@ -189,16 +189,19 @@ En Windows PowerShell sustituir `./gradlew` por `./gradlew.bat` si corresponde. 
 
 | Caso | HU | Precondición | Acción | Resultado esperado | Tipo | Estado |
 |---|---|---|---|---|---|---|
-| CP-01 | HU01 | API con álbumes | Abrir catálogo | Lista visible | E2E | Pendiente de ejecución |
-| CP-02 | HU01 | API sin álbumes | Abrir catálogo | Mensaje de lista vacía | UI/integración | Pendiente |
-| CP-03 | HU01 | API inaccesible | Abrir catálogo | Error y reintento | UI/integración | Pendiente |
-| CP-04 | HU01 | Respuesta demorada | Abrir catálogo | Indicador de carga | UI | Pendiente |
-| CP-05 | HU02 | Álbum disponible | Seleccionar elemento | Detalle del mismo álbum | E2E | Pendiente |
-| CP-06 | HU02 | Detalle visible | Pulsar Atrás | Retorno al catálogo | E2E | Pendiente |
-| CP-07 | HU02 | ID no existente | Consultar detalle | Error controlado | Integración | Pendiente |
-| CP-08 | Ambas | Catálogo/detalle abiertos | Rotar dispositivo | Estado coherente | Instrumentada | Pendiente |
-| CP-09 | Ambas | APK instalada | Iniciar aplicación | Abre sin crash | Smoke | Pendiente |
-| CP-10 | Ambas | Datos reales o fixture | Completar catálogo → detalle → volver | Flujo integral correcto | E2E | Pendiente |
+| CP-01 | HU01 | API con álbumes | Abrir catálogo | Lista visible | E2E | ✅ Pasa |
+| CP-02 | HU01 | API sin álbumes | Abrir catálogo | Mensaje de lista vacía | UI/integración | ✅ Pasa |
+| CP-03 | HU01 | API inaccesible | Abrir catálogo | Error y reintento | UI/integración | ✅ Pasa |
+| CP-04 | HU01 | Respuesta demorada | Abrir catálogo | Indicador de carga | UI | ✅ Pasa |
+| CP-05 | HU02 | Álbum disponible | Seleccionar elemento | Detalle del mismo álbum | E2E | ✅ Pasa (falló en `e388182` por DEF-01) |
+| CP-06 | HU02 | Detalle visible | Pulsar Atrás | Retorno al catálogo | E2E | ✅ Pasa |
+| CP-07 | HU02 | ID no existente | Consultar detalle | Error controlado | Integración | ✅ Pasa |
+| CP-08 | Ambas | Catálogo/detalle abiertos | Rotar dispositivo | Estado coherente | Instrumentada | ✅ Pasa (manual) |
+| CP-09 | Ambas | APK instalada | Iniciar aplicación | Abre sin crash | Smoke | ✅ Pasa (manual; ver DEF-02) |
+| CP-10 | Ambas | Datos reales o fixture | Completar catálogo → detalle → volver | Flujo integral correcto | E2E | ✅ Pasa (falló en `e388182` por DEF-01) |
+| CP-11 | HU02 | Álbum con tracks y comentarios / sin comentarios | Abrir detalle | Comentarios con calificación o mensaje de vacío | E2E | ✅ Pasa (falló en `e388182` por DEF-01) |
+
+**Ejecución del 2026-10-25** en emulador Android 17 (API 37): `./gradlew testDebugUnitTest` 15/15 y `./gradlew connectedDebugAndroidTest` 11/11. CP-08 y CP-09 se ejecutaron manualmente con BackVynils en Docker. Detalle y capturas en el [reporte de defectos](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/pruebas/sprint-1/defectos.md).
 
 ### Ejemplo de caso Espresso para UI basada en Views
 
@@ -230,7 +233,10 @@ class AlbumNavigationTest {
 
 | ID | HU / Caso | Severidad | Pasos para reproducir | Resultado esperado / observado | Issue | Estado |
 |---|---|---|---|---|---|---|
-| — | — | — | — | **Sin resultados de ejecución verificados: no significa cero defectos** | — | Pendiente |
+| DEF-01 | HU02 / CP-05, CP-10, CP-11 | Bloqueante | Abrir el detalle de "Buscando América" (track y comentario con id 100) | Esperado: detalle con tracks y comentarios / Observado: la app se cierra (`IllegalArgumentException: Key ... was already used` en la `LazyColumn`) | [#52](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/52) | Corregido en [PR #51](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/51) (`f89f3af`), re-probado 11/11 |
+| DEF-02 | HU01, HU02 / CP-01, CP-09 | Alta | Instalar `vinilos-sprint1.apk` en emulador API 37 con BackVynils corriendo y abrir la app | Esperado: catálogo con álbumes / Observado: "No pudimos conectarnos con el servidor" (`SocketTimeoutException` a `10.0.2.2:3000` desde `10.0.2.16`) | [#53](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/53) | Abierto; solución temporal verificada: `adb reverse tcp:3000 tcp:3000` + `-Pvinilos.apiUrl=http://localhost:3000/` |
+
+Reporte completo con versión, ambiente, logcat, capturas y observaciones: [`docs/pruebas/sprint-1/defectos.md`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/pruebas/sprint-1/defectos.md) ([PR #54](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/54)).
 
 **Formato obligatorio por defecto:** versión/commit, dispositivo y Android API, datos de entrada, precondiciones, pasos numerados, resultado esperado, resultado observado, captura/video/logcat, severidad (bloqueante/alta/media/baja), responsable, PR de corrección y evidencia de re-prueba. Crear un [issue de defecto](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/new) por hallazgo reproducible.
 
