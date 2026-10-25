@@ -12,7 +12,7 @@
 </ol>
 <h2>Requisitos</h2>
 <ul>
-<li>Versión mínima de Android: &lt;completar al definir el minSdk&gt;</li>
+<li>Versión mínima de Android: Android 5.1 (API 22)</li>
 <li>Conexión a la API de Vinilos.</li>
 </ul>
 <h2>Funcionalidades por versión</h2>

@@ -32,7 +32,7 @@
 | Commit fuente | [`93d721d`](https://github.com/AJDeLavalle/App-Vinilos-movil/commit/93d721def335564ad0d90e0a3d8d9fd0de1d8899) (rama `feature/T09-comentarios-album`, [PR #51](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/51)) |
 | Fecha de compilación | 2026-10-25 |
 | Variante | `debug`, URL base `http://10.0.2.2:3000/` |
-| Android mínimo / target SDK | minSdk 26 (Android 8.0) / targetSdk 37 |
+| Android mínimo / target SDK | minSdk 26 (Android 8.0) / targetSdk 37 en este APK. A partir del [PR #55](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/55) el proyecto usa **minSdk 22 (Android 5.1)** |
 | Dispositivo/emulador de validación | Emulador `sdk_gphone64_x86_64`, Android 17 (API 37) |
 | Resultado de instalación y apertura | Se instala y abre sin cierre ([captura CP-09](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/evidencias/sprint-1/cp09-release-apk.png)). Con backend real en este emulador se observa DEF-02 (sección 8) |
 
