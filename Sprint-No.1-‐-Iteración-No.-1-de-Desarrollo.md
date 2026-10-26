@@ -23,21 +23,23 @@
 
 ## 2. APK listo para instalar
 
-**Artefacto esperado:** `vinilos-sprint1.apk`, construido a partir de un commit identificable de Sprint 1. Publicar el APK como *asset* de una [GitHub Release](https://github.com/AJDeLavalle/App-Vinilos-movil/releases), no como un enlace local del equipo.
+**Artefacto esperado:** APK del Sprint 1, construido a partir de un commit identificable de Sprint 1. Publicar el APK como *asset* de una [GitHub Release](https://github.com/AJDeLavalle/App-Vinilos-movil/releases), no como un enlace local del equipo.
 
 | Campo | Registro |
 |---|---|
-| Versión / tag | `v1.0-sprint1` |
-| APK descargable | [`vinilos-sprint1.apk`](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/download/v1.0-sprint1/vinilos-sprint1.apk) (12,8 MB) |
-| Commit fuente | [`93d721d`](https://github.com/AJDeLavalle/App-Vinilos-movil/commit/93d721def335564ad0d90e0a3d8d9fd0de1d8899) (rama `feature/T09-comentarios-album`, [PR #51](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/51)) |
+| Versión / tag | [`v1.1-sprint1`](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/tag/v1.1-sprint1) (pre-release, avance de la semana 1) |
+| APK descargable | [`vinilos-v1.1-sprint1.apk`](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/download/v1.1-sprint1/vinilos-v1.1-sprint1.apk) (11,8 MB) |
+| Commit fuente | [`0e5bce3`](https://github.com/AJDeLavalle/App-Vinilos-movil/commit/0e5bce33d4d84bda7a8c7f6be81050989bd6bbb6) (rama `develop`, incluye PRs #51, #54 y #55) |
 | Fecha de compilación | 2026-10-25 |
-| Variante | `debug`, URL base `http://10.0.2.2:3000/` |
-| Android mínimo / target SDK | minSdk 26 (Android 8.0) / targetSdk 37 en este APK. A partir del [PR #55](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/55) el proyecto usa **minSdk 22 (Android 5.1)** |
-| Dispositivo/emulador de validación | Emulador `sdk_gphone64_x86_64`, Android 17 (API 37) |
-| Resultado de instalación y apertura | Se instala y abre sin cierre ([captura CP-09](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/evidencias/sprint-1/cp09-release-apk.png)). Con backend real en este emulador se observa DEF-02 (sección 8) |
+| Variante | `debug`, URL base `http://10.0.2.2:3000/` (BackVynils local) |
+| Android mínimo / target SDK | minSdk 22 (Android 5.1) / targetSdk 37 |
+| Dispositivo/emulador de validación | Emulador `sdk_gphone64_x86_64`, Android 17 (API 37), BackVynils en Docker |
+| Resultado de instalación y apertura | Se instala con `adb install` y abre sin cierre. Tras aceptar el permiso de red local, el catálogo y el detalle de "Buscando América" cargan con `200 OK` (DEF-02 corregido) |
+| Versión anterior | [`v1.0-sprint1`](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/tag/v1.0-sprint1): minSdk 26, sin la corrección de DEF-02 |
 
-**Procedimiento reproducible:** abrir `Vinilos/` en Android Studio, sincronizar Gradle, seleccionar la variante correspondiente, ejecutar `./gradlew assembleDebug` desde la raíz del proyecto Android (en Windows: `gradlew.bat assembleDebug`), localizar el APK en el directorio de salida del módulo y probar instalación en emulador/dispositivo. Ajustar ruta y módulo a la estructura real. Registrar versión de Java, Android Gradle Plugin y SDK si se requiere reproducibilidad.
+La versión de entrega final del Sprint 1 se etiquetará sobre `main` al cierre de la iteración.
 
+**Procedimiento reproducible:** clonar el repositorio, abrir la **raíz** en Android Studio y sincronizar Gradle. Desde la raíz, ejecutar `./gradlew assembleDebug` (en Windows: `gradlew.bat assembleDebug`); el APK queda en `app/build/outputs/apk/debug/app-debug.apk`. Para instalarlo: `adb install app/build/outputs/apk/debug/app-debug.apk`. Versiones de JDK, AGP y SDK en el [README](https://github.com/AJDeLavalle/App-Vinilos-movil#readme).
 
 ## 3. Repositorio y gestión ágil
 
@@ -103,7 +105,7 @@ Si el repositorio no dispone de `develop`, registrar la adaptación real en vez 
 
 ## 5. Diseño arquitectónico: MVVM + Repository + Service Adapter
 
-La arquitectura se fundamenta en [Android Developers — Guía de arquitectura](https://developer.android.com/topic/architecture?hl=es-419): separación de responsabilidades, capas UI/datos, fuente única de verdad y flujo unidireccional de estado. El siguiente diseño es **objetivo técnico de Sprint 1**, no afirmación de que ya exista en el código.
+La arquitectura se fundamenta en [Android Developers — Guía de arquitectura](https://developer.android.com/topic/architecture?hl=es-419): separación de responsabilidades, capas UI/datos, fuente única de verdad y flujo unidireccional de estado. El diseño detallado, con los diagramas de componentes, paquetes y clases que reflejan el código implementado, está en [Arquitectura del Sistema](Arquitectura-del-Sistema).
 
 ```mermaid
 flowchart TD
