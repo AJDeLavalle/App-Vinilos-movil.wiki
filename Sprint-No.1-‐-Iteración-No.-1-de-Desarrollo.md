@@ -13,7 +13,7 @@
 | APK listo para instalar | [Entrega de APK](#2-apk-listo-para-instalar) | [Release `v1.0-sprint1`](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/tag/v1.0-sprint1): instalado y verificado en emulador API 37 |
 | Repositorio, README, tablero, labels, milestones, issues, Wiki y GitFlow | [Gestión del repositorio](#3-repositorio-y-gestión-ágil) | [Repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil) |
 | Historias de usuario implementadas | [Historias de usuario](#4-historias-de-usuario-del-sprint) | HU01 y HU02: validar implementación |
-| Diseño arquitectónico | [Arquitectura](#5-diseño-arquitectónico-mvvm--repository--service-adapter) | Propuesta técnica; contrastar con código |
+| Diseño arquitectónico | [Arquitectura](#5-diseño-arquitectónico-mvvm--repository--service-adapter) | Implementado; diagramas de componentes, paquetes y clases en [Arquitectura del Sistema](Arquitectura-del-Sistema) |
 | Estrategia de pruebas | [Estrategia](#6-estrategia-de-pruebas) | Plan definido y ejecutado el 2026-10-25 |
 | Inventario de pruebas | [Inventario](#7-inventario-de-pruebas-y-casos-espresso) | CP-01 a CP-11 ejecutados (ver sección 7) |
 | Scripts / casos de prueba Espresso | [Casos E2E](#7-inventario-de-pruebas-y-casos-espresso) | [`AlbumCatalogTest.kt`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/Vinilos/app/src/androidTest/java/co/edu/uniandes/vinilos/ui/AlbumCatalogTest.kt), [`AlbumDetailNavigationTest.kt`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/Vinilos/app/src/androidTest/java/co/edu/uniandes/vinilos/ui/AlbumDetailNavigationTest.kt) |
@@ -105,21 +105,18 @@ Si el repositorio no dispone de `develop`, registrar la adaptación real en vez 
 
 ## 5. Diseño arquitectónico: MVVM + Repository + Service Adapter
 
-La arquitectura se fundamenta en [Android Developers — Guía de arquitectura](https://developer.android.com/topic/architecture?hl=es-419): separación de responsabilidades, capas UI/datos, fuente única de verdad y flujo unidireccional de estado. El diseño detallado, con los diagramas de componentes, paquetes y clases que reflejan el código implementado, está en [Arquitectura del Sistema](Arquitectura-del-Sistema).
+La arquitectura se fundamenta en [Android Developers — Guía de arquitectura](https://developer.android.com/topic/architecture?hl=es-419): separación de responsabilidades, capas UI/datos, fuente única de verdad y flujo unidireccional de estado.
 
-```mermaid
-flowchart TD
-  A[MainActivity / NavHost] --> B[CatalogScreen / AlbumDetailScreen]
-  B --> C[AlbumListViewModel / AlbumDetailViewModel]
-  C --> D[AlbumRepository interface]
-  D --> E[AlbumRepositoryImpl]
-  E --> F[AlbumServiceAdapter]
-  F --> G[HTTP client / API BackVynils]
-  G --> F
-  F --> E
-  E --> C
-  C -->|StateFlow: Loading, Success, Empty, Error| B
-```
+El diseño implementado en el Sprint 1 (HU01 y HU02) está documentado en [Arquitectura del Sistema](Arquitectura-del-Sistema):
+
+| Artefacto | Qué muestra |
+|---|---|
+| [Decisión de arquitectura](Arquitectura-del-Sistema#2-decisión-de-arquitectura-mvvm--repository--service-adapter) | Capas, patrones y clases responsables de cada una |
+| [Diagrama de componentes](Arquitectura-del-Sistema#3-diagrama-de-componentes) | UI, ViewModels, Repository, Service Adapter, librerías y BackVynils |
+| [Diagrama de paquetes](Arquitectura-del-Sistema#4-diagrama-de-paquetes) | Paquetes de `co.edu.uniandes.vinilos` y sus dependencias |
+| [Diagrama de clases](Arquitectura-del-Sistema#5-diagrama-de-clases-hu01-y-hu02) | Clases de HU01 y HU02, con el flujo de cada historia |
+| [Modelo de datos](Arquitectura-del-Sistema#6-modelo-de-datos) | Entidades de BackVynils y cuáles usa ya la app |
+| [Decisiones y alternativas](Arquitectura-del-Sistema#7-decisiones-y-alternativas-descartadas) | Compose, StateFlow, Retrofit, inyección manual, minSdk y permisos |
 
 | Capa/patrón | Responsabilidad | Ejemplo esperado | Verificación |
 |---|---|---|---|
@@ -138,28 +135,9 @@ flowchart TD
 
 **Gestión de errores:** definir estado sellado (`Loading`, `Success`, `Empty`, `Error`), no ejecutar llamadas HTTP desde Activity/Composable, inyectar Repository en ViewModel y utilizar DTO separados de modelos UI cuando aplique. Proteger el estado ante rotación y retorno desde detalle.
 
-### Estructura de paquetes sugerida
+### Estructura de paquetes
 
-```text
-app/src/main/java/<paquete>/
-  data/
-    remote/AlbumApiService.kt
-    remote/AlbumServiceAdapter.kt
-    remote/dto/AlbumDto.kt
-    repository/AlbumRepositoryImpl.kt
-  domain/
-    model/Album.kt
-    repository/AlbumRepository.kt
-  ui/
-    albums/AlbumListViewModel.kt
-    albums/AlbumListScreen.kt
-    detail/AlbumDetailViewModel.kt
-    detail/AlbumDetailScreen.kt
-    navigation/AppNavigation.kt
-  MainActivity.kt
-app/src/test/...
-app/src/androidTest/...
-```
+La estructura real del código y sus dependencias está en el [diagrama de paquetes](Arquitectura-del-Sistema#4-diagrama-de-paquetes).
 
 ## 6. Estrategia de pruebas
 
@@ -250,7 +228,7 @@ Reporte completo con versión, ambiente, logcat, capturas y observaciones: [`doc
 |---|---|---|---|
 | 1. Kotlin y UI Android nativa | `.kt`, pantallas y APK | [Código](https://github.com/AJDeLavalle/App-Vinilos-movil/tree/main/Vinilos) + PR específico | Verificar |
 | 2. Pruebas E2E | Test instrumentado y reporte de ejecución | PR y reporte Gradle | Pendiente |
-| 3. MVVM, Repository, Service Adapter | Clases, interfaces, diagrama y pruebas | Rutas reales y PR | Pendiente |
+| 3. MVVM, Repository, Service Adapter | Clases, interfaces, diagrama y pruebas | [Diagramas](Arquitectura-del-Sistema) y PRs #49, #50, #51 | Hecho |
 | 4. Android Jetpack | ViewModel, Lifecycle, Navigation y UI | Dependencias Gradle y código | Pendiente |
 | 5. Ingeniería ágil | Issues, tablero, milestones, PR, DoD, retrospectiva | [Issues](https://github.com/AJDeLavalle/App-Vinilos-movil/issues) / [Projects](https://github.com/AJDeLavalle/App-Vinilos-movil/projects) | Verificar |
 
