@@ -54,8 +54,8 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 ## Sprint No.1 - Iteración No. 1 de Desarrollo
 ### [Sprint No. 1](./Sprint-No.1-‐-Iteración-No.-1-de-Desarrollo)
 ### Grabaciones
-- **Daily No.1:** [Daily <xx-oct-2026 / Sprint 1>]()
-- **Daily No.2:** [Daily <xx-oct-2026 / Sprint 1>]()
+- **Daily No.1:** [Acta <19-oct-2026 / Sprint 1> — Retrospectiva Inception y Planeación del Sprint 1](https://github.com/user-attachments/files/33910530/Acta.Retrospectiva.Sprint.No.0.pdf)
+- **Daily No.2:** [Acta <23-oct-2026 / Sprint 1>](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S1_02_2026-10-23.pdf)
 - **Daily No.3:** [Daily <xx-oct-2026 / Sprint 1>]()
 - **Daily No.4:** [Daily <xx-oct-2026 / Sprint 1>]()
 
