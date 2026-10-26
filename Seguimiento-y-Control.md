@@ -181,7 +181,8 @@ Comentarios del equipo Uniandes y cómo se atendieron:
 ## Dailies / reuniones
 | Fecha | Evidencia |
 |-------|-----------|
-| | |
+| Lunes 19-oct-2026 | [Acta de retrospectiva del Inception y planeación del Sprint 1](https://github.com/user-attachments/files/33910530/Acta.Retrospectiva.Sprint.No.0.pdf) · [página](./Retrospectiva-Sprint-No.-0--%E2%80%90-Inception) |
+| Viernes 23-oct-2026 | [Acta de reunión No. 2](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S1_02_2026-10-23.pdf) |
 
 ## Retrospectiva
 <enlace o resumen>
