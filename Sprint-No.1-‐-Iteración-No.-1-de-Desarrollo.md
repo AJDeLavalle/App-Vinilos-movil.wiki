@@ -56,7 +56,7 @@
 - `feature/*`: una rama por tarea o historia (`feature/HU01-catalogo-albumes`, `feature/HU02-detalle-album`, `feature/T09-comentarios-album`, `feature/T11-reporte-defectos`, `feature/minsdk-22`, `feature/url-produccion`).
 - Al cierre de la iteración, `develop` se integra en `main` por PR y se etiqueta la release.
 
-**Cadencia:** reuniones lunes y viernes a las 7:00 p. m. (UTC−5). Actas en [Seguimiento y Control](Seguimiento-y-Control).
+**Cadencia:** reuniones lunes y viernes a las 7:00 p. m. (UTC−5). Actas en [Seguimiento y Control](Seguimiento-y-Control#dailies--reuniones); todas las del Sprint 1 en [un solo PDF](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Evidencia_Reuniones_Semanas_3_y_4.pdf).
 
 ## 4. Historias de usuario del sprint
 
@@ -214,4 +214,4 @@ La retrospectiva del Sprint 1 se realiza y entrega al inicio de la iteración 2,
 - [x] Diagramas de componentes, paquetes y clases coherentes con el código.
 - [x] Estrategia, inventario y scripts de prueba versionados.
 - [x] Pruebas E2E ejecutadas con resultados y defectos reportados como issues.
-- [ ] Actas de reunión de las semanas 3 y 4 (falta la semana 4).
+- [x] Actas de reunión de las semanas 3 y 4 ([evidencia](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Evidencia_Reuniones_Semanas_3_y_4.pdf)).

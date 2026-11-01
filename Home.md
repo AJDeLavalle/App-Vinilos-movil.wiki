@@ -56,8 +56,9 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 ### Grabaciones
 - **Daily No.1:** [Acta <19-oct-2026 / Sprint 1> — Retrospectiva Inception y Planeación del Sprint 1](https://github.com/user-attachments/files/33910530/Acta.Retrospectiva.Sprint.No.0.pdf)
 - **Daily No.2:** [Acta <23-oct-2026 / Sprint 1>](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S1_02_2026-10-23.pdf)
-- **Daily No.3:** [Daily <xx-oct-2026 / Sprint 1>]()
-- **Daily No.4:** [Daily <xx-oct-2026 / Sprint 1>]()
+- **Daily No.3:** [Acta <26-oct-2026 / Sprint 1>](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S1_03_2026-10-26.pdf)
+- **Daily No.4:** [Acta <30-oct-2026 / Sprint 1>](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S1_04_2026-10-30.pdf)
+- **Todas las actas de las semanas 3 y 4:** [Evidencia de reuniones (PDF)](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Evidencia_Reuniones_Semanas_3_y_4.pdf)
 
 
 ## Sprint No.2 - Iteración 2
