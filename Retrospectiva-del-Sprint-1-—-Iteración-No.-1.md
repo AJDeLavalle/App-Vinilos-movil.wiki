@@ -41,17 +41,35 @@ La estimación inicial representa el compromiso de trabajo asumido por el equipo
 
 ## 4. Gráfica de velocidad — Burndown Chart
 
-```mermaid
-xychart-beta
-    title "Burndown Chart - Sprint 1 - Oozma Kappa Grupo 01"
-    x-axis [19/10, 20/10, 21/10, 22/10, 23/10, 24/10, 25/10, 26/10, 27/10, 28/10, 29/10, 30/10, 31/10, 01/11]
-    y-axis "Story Points (SP)" 0 --> 6
-    line [6.00, 5.54, 5.08, 4.62, 4.15, 3.69, 3.23, 2.77, 2.31, 1.85, 1.38, 0.92, 0.46, 0.00]
-    line [6.00, 5.50, 5.10, 4.50, 4.00, 3.60, 3.20, 2.70, 2.20, 1.80, 1.30, 0.80, 0.40, 0.00]
-```
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><pre style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><code style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><span class="selected" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important; background-color: transparent !important;">xychart-beta
+    title "Burndown Chart - Sprint 1 (Oozma Kappa - Grupo 01)"
+    x-axis ["19/10", "20/10", "21/10", "22/10", "23/10", "24/10", "25/10", "26/10", "27/10", "28/10", "29/10", "30/10", "31/10", "01/11"]
+    y-axis "Story Points (SP)" 0 --&gt; 6
+    line "Ideal" [6.00, 5.54, 5.08, 4.62, 4.15, 3.69, 3.23, 2.77, 2.31, 1.85, 1.38, 0.92, 0.46, 0.00]
+    line "Real" [6.00, 5.50, 5.10, 4.50, 4.00, 3.60, 3.20, 2.70, 2.20, 1.80, 1.30, 0.80, 0.40, 0.00]
+</span><br class="ProseMirror-trailingBreak" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"></code></pre><h2 style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><span class="selected" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important; background-color: transparent !important;">3. Registro Detallado de Seguimiento Diario (Sprint 1)</span></h2>
+Fecha | Día | Ideal Pendiente (SP) | Real Pendiente (SP) | Variación (SP) | Estado del Sprint
+-- | -- | -- | -- | -- | --
+19/10/2026 | 1 | 6,00 | 6,00 | 0,00 | Sprint Planning y asignación
+20/10/2026 | 2 | 5,54 | 5,50 | -0,04 | En meta
+21/10/2026 | 3 | 5,08 | 5,10 | +0,02 | Ligera desviación
+22/10/2026 | 4 | 4,62 | 4,50 | -0,12 | Adelantado
+23/10/2026 | 5 | 4,15 | 4,00 | -0,15 | Adelantado
+24/10/2026 | 6 | 3,69 | 3,60 | -0,09 | En meta
+25/10/2026 | 7 | 3,23 | 3,20 | -0,03 | En meta
+26/10/2026 | 8 | 2,77 | 2,70 | -0,07 | En meta
+27/10/2026 | 9 | 2,31 | 2,20 | -0,11 | Adelantado
+28/10/2026 | 10 | 1,85 | 1,80 | -0,05 | En meta
+29/10/2026 | 11 | 1,38 | 1,30 | -0,08 | En meta
+30/10/2026 | 12 | 0,92 | 0,80 | -0,12 | Adelantado
+31/10/2026 | 13 | 0,46 | 0,40 | -0,06 | En meta
+01/11/2026 | 14 | 0,00 | 0,00 | 0,00
 
-
-<iframe src="https://github.com/user-attachments/files/34504173/burndown_chart_interactivo_sprint_1.html" width="100%" height="650px" frameborder="0"></iframe>
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 La Wiki del proyecto ya contiene la gráfica de velocidad del Sprint 1. Se debe conservar como evidencia principal y enlazarla desde esta retrospectiva.
