@@ -41,15 +41,14 @@ La estimación inicial representa el compromiso de trabajo asumido por el equipo
 
 ## 4. Gráfica de velocidad — Burndown Chart
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><pre style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><code style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><span class="selected" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important; background-color: transparent !important;">xychart-beta
-    title "Burndown Chart - Sprint 1 (Oozma Kappa - Grupo 01)"
+xychart-beta
+    title "Burndown Chart - Sprint 1 (Oozma Kappa)"
     x-axis ["19/10", "20/10", "21/10", "22/10", "23/10", "24/10", "25/10", "26/10", "27/10", "28/10", "29/10", "30/10", "31/10", "01/11"]
-    y-axis "Story Points (SP)" 0 --&gt; 6
-    line "Ideal" [6.00, 5.54, 5.08, 4.62, 4.15, 3.69, 3.23, 2.77, 2.31, 1.85, 1.38, 0.92, 0.46, 0.00]
-    line "Real" [6.00, 5.50, 5.10, 4.50, 4.00, 3.60, 3.20, 2.70, 2.20, 1.80, 1.30, 0.80, 0.40, 0.00]
-</span><br class="ProseMirror-trailingBreak" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"></code></pre><h2 style="font-family: &quot;Google Sans&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important;"><span class="selected" style="font-family: &quot;Google Sans Text&quot;, sans-serif !important; line-height: 1.15 !important; margin-top: 0px !important; margin-left: 0px !important; margin-right: 0px !important; background-color: transparent !important;">3. Registro Detallado de Seguimiento Diario (Sprint 1)</span></h2>
+    y-axis "Story Points pendientes" 0 --> 6
+    line [6.00, 5.54, 5.08, 4.62, 4.15, 3.69, 3.23, 2.77, 2.31, 1.85, 1.38, 0.92, 0.46, 0.00]
+    line [6.00, 5.50, 5.10, 4.50, 4.00, 3.60, 3.20, 2.70, 2.20, 1.80, 1.30, 0.80, 0.40, 0.00]
+
+
 Fecha | Día | Ideal Pendiente (SP) | Real Pendiente (SP) | Variación (SP) | Estado del Sprint
 -- | -- | -- | -- | -- | --
 19/10/2026 | 1 | 6,00 | 6,00 | 0,00 | Sprint Planning y asignación
@@ -67,9 +66,6 @@ Fecha | Día | Ideal Pendiente (SP) | Real Pendiente (SP) | Variación (SP) | Es
 31/10/2026 | 13 | 0,46 | 0,40 | -0,06 | En meta
 01/11/2026 | 14 | 0,00 | 0,00 | 0,00
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 
 La Wiki del proyecto ya contiene la gráfica de velocidad del Sprint 1. Se debe conservar como evidencia principal y enlazarla desde esta retrospectiva.
