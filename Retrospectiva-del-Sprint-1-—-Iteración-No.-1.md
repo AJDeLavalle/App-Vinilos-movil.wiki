@@ -41,6 +41,9 @@ La estimación inicial representa el compromiso de trabajo asumido por el equipo
 
 ## 4. Gráfica de velocidad — Burndown Chart
 
+
+https://github.com/user-attachments/files/34504173/burndown_chart_interactivo_sprint_1.html
+
 La Wiki del proyecto ya contiene la gráfica de velocidad del Sprint 1. Se debe conservar como evidencia principal y enlazarla desde esta retrospectiva.
 
 **Gráfica oficial:** [Cálculo de velocidad — Wiki App Vinilos](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/C%C3%A1lculo-de-la-velocidad)
