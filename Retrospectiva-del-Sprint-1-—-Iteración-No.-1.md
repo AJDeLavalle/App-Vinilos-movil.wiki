@@ -41,6 +41,7 @@ La estimación inicial representa el compromiso de trabajo asumido por el equipo
 
 ## 4. Gráfica de velocidad — Burndown Chart
 
+```html
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -217,6 +218,7 @@ La estimación inicial representa el compromiso de trabajo asumido por el equipo
     </script>
 </body>
 </html>
+```
 
 https://github.com/user-attachments/files/34504173/burndown_chart_interactivo_sprint_1.html
 
