@@ -220,7 +220,8 @@ La estimación inicial representa el compromiso de trabajo asumido por el equipo
 </html>
 ```
 
-https://github.com/user-attachments/files/34504173/burndown_chart_interactivo_sprint_1.html
+<iframe src="https://github.com/user-attachments/files/34504173/burndown_chart_interactivo_sprint_1.html" width="100%" height="650px" frameborder="0"></iframe>
+
 
 La Wiki del proyecto ya contiene la gráfica de velocidad del Sprint 1. Se debe conservar como evidencia principal y enlazarla desde esta retrospectiva.
 
