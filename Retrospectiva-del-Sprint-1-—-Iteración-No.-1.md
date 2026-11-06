@@ -1,17 +1,4 @@
-<html>
-<body>
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1><span>Retrospectiva del Sprint 1 — Iteración No. 1</span></h1><p><strong><span>Proyecto:</span></strong><span> App Vinilos Móvil</span><br><strong><span>Equipo:</span></strong><span> Oozma Kappa — Grupo 01</span><br><strong><span>Periodo:</span></strong><span> 19 de octubre al 1 de noviembre de 2026</span><br><strong><span>Fecha de retrospectiva:</span></strong><span> 3 de noviembre de 2026</span><br><strong><span>Metodología:</span></strong><span> Scrum — Retrospectiva Estrella de Mar (Starfish)</span></p><h2><span>1. Objetivo</span></h2><p><span>Evaluar el proceso de desarrollo del Sprint 1 mediante la comparación entre la estimación inicial y la ejecución real, analizar la gráfica de velocidad (</span><em><span>Burndown Chart</span></em><span>), valorar el comportamiento del equipo y definir acciones de mejora para el Sprint 2.</span></p><p><span>La retrospectiva toma como referencia la retrospectiva del Inception, la planeación de Sprint 1, las evidencias del repositorio, la Wiki, el tablero y la coevaluación entre integrantes.</span></p><h2><span>2. Planeación y estimación inicial</span></h2><p><span>Durante la planeación se definió como objetivo desarrollar las funcionalidades de consulta de álbumes.</span></p>
-Historia | Descripción | Estimación inicial
--- | -- | --
-HU01 | Consultar catálogo de álbumes | 3 puntos
-HU02 | Consultar información detallada de un álbum | 3 puntos
-Total | 2 historias de usuario | 6 puntos
-
-<h2><span>10. Conclusiones</span></h2><p><span>La retrospectiva del Sprint 1 permite contrastar la planeación inicial con la ejecución real y reconocer que la velocidad del equipo debe medirse con historias terminadas y aceptadas.</span></p><p><span>El burndown chart proporciona una herramienta objetiva para identificar desviaciones, revisar la distribución del trabajo y mejorar la predictibilidad.</span></p><p><span>Para Sprint 2, el equipo acuerda fortalecer el seguimiento de issues, la revisión de pull requests, las pruebas tempranas, la comunicación de bloqueos y la actualización periódica de la Wiki.</span></p><p><span>La mejora esperada es lograr una ejecución más predecible, reducir acumulaciones al cierre y entregar funcionalidades con evidencia verificable.</span></p><p><strong><span>Participantes:</span></strong><span> Antonio José De Lavalle Ospino, Diego Felipe Montoya Carpintero, Juan Diego Trujillo Montoya y Leonardo Augusto Mora Salazar.</span></p></body></html><!--EndFragment-->
-</body>
-</html># Retrospectiva del Sprint 1 — Iteración No. 1
+# Retrospectiva del Sprint 1 — Iteración No. 1
 
 **Proyecto:** App Vinilos Móvil  
 **Equipo:** Oozma Kappa — Grupo 01  
@@ -42,24 +29,23 @@ La iteración también contempló arquitectura Android, navegación, integració
 La estimación inicial representa el compromiso de trabajo asumido por el equipo. La ejecución real debe calcularse a partir de las historias que cumplieron la Definition of Done (DoD), no solamente de tareas que tuvieron actividad o código desarrollado.
 
 | Indicador | Planeación inicial | Ejecución real | Análisis |
-|---|---:|---:|---|
+|---|---|---|---|
 | HU comprometidas | 2 | Completar desde Wiki/tablero | Comparar historias aceptadas y pendientes |
 | Puntos comprometidos | 6 | Completar desde gráfica de velocidad | Determinar puntos aceptados al cierre |
 | HU terminadas | 2 | Completar con evidencia | Verificar criterios de aceptación |
 | Puntos restantes | 0 esperados al cierre | Copiar saldo real del burndown | Identificar trabajo trasladado |
 | Velocidad del Sprint | 6 puntos previstos | Puntos realmente aceptados | Base para planear la siguiente iteración |
 
-**Fuente de los valores reales:** [[Cálculo de la velocidad del proyecto](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/C%C3%A1lculo-de-la-velocidad)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/C%C3%A1lculo-de-la-velocidad).
+**Fuente de los valores reales:** [Cálculo de la velocidad del proyecto](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/C%C3%A1lculo-de-la-velocidad).
 
-> Antes de publicar, trasladar a esta tabla los datos reales de la gráfica de velocidad de la Wiki. Si la estimación oficial allí registrada difiere de los 6 puntos de la planeación, actualizar la línea base y explicar la diferencia.
 
 ## 4. Gráfica de velocidad — Burndown Chart
 
 La Wiki del proyecto ya contiene la gráfica de velocidad del Sprint 1. Se debe conservar como evidencia principal y enlazarla desde esta retrospectiva.
 
-**Gráfica oficial:** [[Cálculo de velocidad — Wiki App Vinilos](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/C%C3%A1lculo-de-la-velocidad)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/C%C3%A1lculo-de-la-velocidad)
+**Gráfica oficial:** [Cálculo de velocidad — Wiki App Vinilos](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/C%C3%A1lculo-de-la-velocidad)
 
-**Sprint 1:** [[Página de la iteración](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Sprint-No.1-%E2%80%90-Iteraci%C3%B3n-No.-1-de-Desarrollo)](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Sprint-No.1-%E2%80%90-Iteraci%C3%B3n-No.-1-de-Desarrollo)
+**Sprint 1:** [Página de la iteración](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Sprint-No.1-%E2%80%90-Iteraci%C3%B3n-No.-1-de-Desarrollo)
 
 ### Interpretación de la gráfica
 
@@ -81,7 +67,6 @@ La gráfica permite observar si el equipo avanzó al ritmo esperado o si el trab
 | Cierre | Cero puntos pendientes | Registrar saldo real |
 | Velocidad | Cumplimiento del compromiso | Calcular con historias aceptadas |
 
-**Importante:** no se debe reconstruir una curva real con datos estimados. La gráfica original de la Wiki es la evidencia válida; los valores deben coincidir con ella.
 
 ## 5. Reflexión sobre el comportamiento del equipo
 
@@ -92,8 +77,6 @@ El equipo inició la iteración con un alcance definido de dos historias de usua
 Durante la ejecución, el comportamiento del equipo debe evaluarse a partir de la evolución de la gráfica, el cierre de issues, la integración de pull requests, la ejecución de pruebas y la actualización de la documentación.
 
 Si la línea real del burndown se mantuvo cercana a la ideal, esto indicaría que el equipo logró distribuir el esfuerzo de manera relativamente constante. Si la línea real se mantuvo por encima de la ideal o presentó reducciones concentradas al final, sería una señal de retrasos, tareas acumuladas, dependencias o dificultades de estimación.
-
-La reflexión central es que **el esfuerzo realizado no equivale necesariamente a valor entregado**. Una historia solo debe contabilizarse como terminada cuando cumple sus criterios de aceptación, está integrada, cuenta con pruebas y ha sido aceptada.
 
 La gráfica debe utilizarse para conversar y adaptar el trabajo durante el sprint, no únicamente para evaluar el resultado al finalizar.
 
