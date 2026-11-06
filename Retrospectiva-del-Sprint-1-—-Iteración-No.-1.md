@@ -43,7 +43,7 @@ La estimación inicial representa el compromiso de trabajo asumido por el equipo
 
 ```mermaid
 xychart-beta
-    title "Burndown Chart - Sprint 1 (Oozma Kappa)"
+    title "Burndown Chart - Sprint 1 - Oozma Kappa Grupo 01"
     x-axis [19/10, 20/10, 21/10, 22/10, 23/10, 24/10, 25/10, 26/10, 27/10, 28/10, 29/10, 30/10, 31/10, 01/11]
     y-axis "Story Points (SP)" 0 --> 6
     line [6.00, 5.54, 5.08, 4.62, 4.15, 3.69, 3.23, 2.77, 2.31, 1.85, 1.38, 0.92, 0.46, 0.00]
