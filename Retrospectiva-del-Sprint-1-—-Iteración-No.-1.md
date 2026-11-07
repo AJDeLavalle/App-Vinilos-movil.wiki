@@ -1,5 +1,3 @@
-# Retrospectiva del Sprint 1 — Iteración No. 1
-
 **Proyecto:** App Vinilos Móvil  
 **Equipo:** Oozma Kappa — Grupo 01  
 **Periodo:** 19 de octubre al 1 de noviembre de 2026  
@@ -36,7 +34,6 @@ La estimación inicial representa el compromiso de trabajo asumido por el equipo
 | Puntos restantes | 0 esperados al cierre | Copiar saldo real del burndown | Identificar trabajo trasladado |
 | Velocidad del Sprint | 6 puntos previstos | Puntos realmente aceptados | Base para planear la siguiente iteración |
 
-**Fuente de los valores reales:** [Cálculo de la velocidad del proyecto](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/C%C3%A1lculo-de-la-velocidad).
 
 
 ## 4. Gráfica de velocidad — Burndown Chart
@@ -49,6 +46,17 @@ xychart-beta
     line [6, 5.54, 5.08, 4.62, 4.15, 3.69, 3.23, 2.77, 2.31, 1.85, 1.38, 0.92, 0.46, 0]
     line [6, 5.5, 5.1, 4.5, 4, 3.6, 3.2, 2.7, 2.2, 1.8, 1.3, 0.8, 0.4, 0]
 ```
+### Interpretación de la gráfica
+
+El *Burndown Chart* representa la cantidad de trabajo pendiente durante la iteración.
+
+- **Eje X:** días o fechas del Sprint 1.
+- **Eje Y:** puntos de historia pendientes.
+- **Línea ideal:** reducción esperada del trabajo hasta llegar a cero al cierre.
+- **Línea real:** evolución del trabajo pendiente según las historias terminadas y aceptadas.
+
+La gráfica permite observar si el equipo avanzó al ritmo esperado o si el trabajo se concentró al final del sprint.
+
 
 Fecha | Día | Ideal Pendiente (SP) | Real Pendiente (SP) | Variación (SP) | Estado del Sprint
 -- | -- | -- | -- | -- | --
@@ -67,33 +75,23 @@ Fecha | Día | Ideal Pendiente (SP) | Real Pendiente (SP) | Variación (SP) | Es
 31/10/2026 | 13 | 0,46 | 0,40 | -0,06 | En meta
 01/11/2026 | 14 | 0,00 | 0,00 | 0,00
 
+[burndown chart interactivo sprint 1](https://github.com/user-attachments/files/34504882/burndown_chart_interactivo_sprint_1.html)
 
+### Cálculo de velocidad
+La velocidad del equipo corresponde a la suma de los puntos de las historias de usuario terminadas y aceptadas durante el Sprint.
 
-La Wiki del proyecto ya contiene la gráfica de velocidad del Sprint 1. Se debe conservar como evidencia principal y enlazarla desde esta retrospectiva.
+- HU01: Consultar catálogo de álbumes = 3 SP.
+- HU02: Consultar información detallada de un álbum = 3 SP.
 
-**Gráfica oficial:** [Cálculo de velocidad — Wiki App Vinilos](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/C%C3%A1lculo-de-la-velocidad)
+**Velocidad del Sprint 1:**
 
-**Sprint 1:** [Página de la iteración](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Sprint-No.1-%E2%80%90-Iteraci%C3%B3n-No.-1-de-Desarrollo)
+V = 3 + 3 = 6 puntos de historia.
 
-### Interpretación de la gráfica
+### Porcentaje de cumplimiento
+Cumplimiento = (Puntos completados / Puntos comprometidos) × 100
+Cumplimiento = (6 / 6) × 100 = 100 %.
 
-El *Burndown Chart* representa la cantidad de trabajo pendiente durante la iteración.
-
-- **Eje X:** días o fechas del Sprint 1.
-- **Eje Y:** puntos de historia pendientes.
-- **Línea ideal:** reducción esperada del trabajo hasta llegar a cero al cierre.
-- **Línea real:** evolución del trabajo pendiente según las historias terminadas y aceptadas.
-
-La gráfica permite observar si el equipo avanzó al ritmo esperado o si el trabajo se concentró al final del sprint.
-
-### Comparación de la trayectoria
-
-| Elemento | Comportamiento esperado | Comportamiento real |
-|---|---|---|
-| Inicio del sprint | Todo el alcance comprometido está pendiente | Verificar valor inicial del gráfico |
-| Durante el sprint | Reducción progresiva del esfuerzo | Analizar cambios de la línea real |
-| Cierre | Cero puntos pendientes | Registrar saldo real |
-| Velocidad | Cumplimiento del compromiso | Calcular con historias aceptadas |
+**Resultado:** El equipo alcanzó una velocidad de 6 puntos de historia y cumplió el 100 % del compromiso establecido para el Sprint 1.
 
 
 ## 5. Reflexión sobre el comportamiento del equipo
