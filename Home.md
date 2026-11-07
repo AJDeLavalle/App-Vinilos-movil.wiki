@@ -53,6 +53,7 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 
 ## Sprint No.1 - Iteración No. 1 de Desarrollo
 ### [Sprint No. 1](./Sprint-No.1-‐-Iteración-No.-1-de-Desarrollo)
+### [Retrospectiva Sprint No. 1](./Retrospectiva-del-Sprint-1-%E2%80%94-Iteraci%C3%B3n-No.-1)
 ### Grabaciones
 - **Daily No.1:** [Acta <19-oct-2026 / Sprint 1> — Retrospectiva Inception y Planeación del Sprint 1](https://github.com/user-attachments/files/33910530/Acta.Retrospectiva.Sprint.No.0.pdf)
 - **Daily No.2:** [Acta <23-oct-2026 / Sprint 1>](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S1_02_2026-10-23.pdf)
@@ -62,20 +63,20 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 
 
 ## Sprint No.2 - Iteración 2
-- **Daily No.1:**[Daily <xx-oct-2026 / Sprint 2>]()
-- **Daily No.2:** [Daily <xx-oct-2026 / Sprint 2>]()
-- **Daily No.3:** [Daily <xx-oct-2026 / Sprint 2>]()
-- **Daily No.4:** [Daily <xx-oct-2026 / Sprint 2>]()
+- **Daily No.1:**[Acta <03-nov-2026 / Sprint 2>](https://github.com/user-attachments/files/34506324/ACTA.DE.REUNION.NUMERO.1.SPRINT.2.pdf)
+- **Daily No.2:** [Acta <06-nov-2026 / Sprint 2>](https://github.com/user-attachments/files/34506345/ACTA.DE.REUNION.NUMERO.2.SPRINT.2.pdf)
+- **Daily No.3:** [Daily <xx-nov-2026 / Sprint 2>]()
+- **Daily No.4:** [Daily <xx-nov-2026 / Sprint 2>]()
 
 ## Sprint No.3 - Iteración 3
-- **Daily No.1:**[Daily <xx-oct-2026 / Sprint 3>]()
-- **Daily No.2:** [Daily <xx-oct-2026 / Sprint 3>]()
-- **Daily No.3:** [Daily <xx-oct-2026 / Sprint 3>]()
-- **Daily No.4:** [Daily <xx-oct-2026 / Sprint 3>]()
+- **Daily No.1:**[Daily <xx-nov-2026 / Sprint 3>]()
+- **Daily No.2:** [Daily <xx-nov-2026 / Sprint 3>]()
+- **Daily No.3:** [Daily <xx-nov-2026 / Sprint 3>]()
+- **Daily No.4:** [Daily <xx-nov-2026 / Sprint 3>]()
 
 ## Retrospectiva
-- **Inception:** [Retrospectiva Inception]()
-- **Sprint No.1:** [Retrospectiva Sprint No. 1]()
+- **Inception:** [Retrospectiva Inception](./Retrospectiva-Sprint-No.-0--%E2%80%90-Inception)
+- **Sprint No.1:** [Retrospectiva Sprint No. 1](./Retrospectiva-del-Sprint-1-%E2%80%94-Iteraci%C3%B3n-No.-1)
 - **Sprint No.2:** [Retrospectiva Sprint No. 2]()
 - **Sprint No.3:** [Retrospectiva Sprint No. 3]()
 
@@ -99,8 +100,8 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 - **Guía para la organización de la documentación del proyecto:** [Guía para la organización de la documentación](./Guia-de-documentacion)
 
 ## Repositorios
-- **App:** [Vinilos](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202614-Backend-Grupo03)
-- **Frontend:** [Frontend](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202614-Frontend-Grupo03)
+- **Firebase:** [Firebase](https://console.firebase.google.com/project/vinilos-backend-app/overview?hl=es)
+- **Backend:** [Backend](https://github.com/caev03/BackVynils)
 
 ---
 *Universidad de los Andes — MISO-4104 · 2026-1*  
