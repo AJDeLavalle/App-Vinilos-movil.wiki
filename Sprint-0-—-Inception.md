@@ -99,7 +99,7 @@ La distribución busca permitir que al finalizar Sprint 2 estén implementadas c
 
 - [Requerimientos y backlog documentado](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Requerimientos)
 - [Issues del repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil/issues)
-- [Projects del repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil/projects)
+- [Projects del repositorio](https://github.com/users/AJDeLavalle/projects/1/views/1)
 - [Milestones del repositorio](https://github.com/AJDeLavalle/App-Vinilos-movil/milestones)
 - [User Story Map](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki)
 

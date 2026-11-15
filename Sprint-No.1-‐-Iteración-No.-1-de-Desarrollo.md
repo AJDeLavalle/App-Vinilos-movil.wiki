@@ -43,7 +43,7 @@
 |---|---|---|
 | Repositorio | [Código fuente](https://github.com/AJDeLavalle/App-Vinilos-movil) | Proyecto Android en Kotlin en la raíz del repositorio |
 | README | [README](https://github.com/AJDeLavalle/App-Vinilos-movil#readme) | Requisitos, instalación, configuración del backend, compilación, pruebas, arquitectura y APK |
-| Tablero | [Projects](https://github.com/AJDeLavalle/App-Vinilos-movil/projects) | Issues de las 3 iteraciones con responsables |
+| Tablero | [Projects](https://github.com/users/AJDeLavalle/projects/1/views/1) | Issues de las 3 iteraciones con responsables |
 | Labels | [Labels](https://github.com/AJDeLavalle/App-Vinilos-movil/labels) | `HU01`–`HU08`, `diseño`, `implementación`, `integración`, `pruebas`, `documentación`, `transversal`, `bug` |
 | Milestones | [Milestones](https://github.com/AJDeLavalle/App-Vinilos-movil/milestones) | Sprint 1, Sprint 2 y Sprint 3 |
 | Issues | [Issues](https://github.com/AJDeLavalle/App-Vinilos-movil/issues) | T01–T30 asignados; defectos #52 y #53 |

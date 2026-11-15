@@ -45,7 +45,7 @@
 |---|---|
 | Repositorio | [Código fuente](https://github.com/AJDeLavalle/App-Vinilos-movil) |
 | README | [README](https://github.com/AJDeLavalle/App-Vinilos-movil#readme) |
-| Tablero | [Projects](https://github.com/AJDeLavalle/App-Vinilos-movil/projects) |
+| Tablero | [Projects](https://github.com/users/AJDeLavalle/projects/1/views/1) |
 | Labels | [Labels](https://github.com/AJDeLavalle/App-Vinilos-movil/labels) |
 | Milestones | [Milestones](https://github.com/AJDeLavalle/App-Vinilos-movil/milestones) |
 | Issues | [Issues](https://github.com/AJDeLavalle/App-Vinilos-movil/issues) |
