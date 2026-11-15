@@ -63,10 +63,18 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 
 
 ## Sprint No.2 - Iteración 2
+### [Sprint No. 2](./Sprint-No.2-‐-Iteración-No.-2-de-Desarrollo)
+- [Estrategia de Pruebas — Sprint 2](./Estrategia-de-Pruebas-—-Sprint-2)
+- [Micro‐optimizaciones — Sprint 2](./Micro‐optimizaciones-—-Sprint-2)
+- [Reporte de Perfilamiento — Sprint 2](./Reporte-de-Perfilamiento-—-Sprint-2)
+- [Arquitectura del Sistema](./Arquitectura-del-Sistema) (actualizada con las 8 HU)
+
+### Grabaciones
 - **Daily No.1:**[Acta <03-nov-2026 / Sprint 2>](https://github.com/user-attachments/files/34506324/ACTA.DE.REUNION.NUMERO.1.SPRINT.2.pdf)
 - **Daily No.2:** [Acta <06-nov-2026 / Sprint 2>](https://github.com/user-attachments/files/34506345/ACTA.DE.REUNION.NUMERO.2.SPRINT.2.pdf)
-- **Daily No.3:** [Daily <xx-nov-2026 / Sprint 2>]()
-- **Daily No.4:** [Daily <xx-nov-2026 / Sprint 2>]()
+- **Daily No.3:** [Acta <10-nov-2026 / Sprint 2>](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S2_03_2026-11-10.pdf)
+- **Daily No.4:** [Acta <14-nov-2026 / Sprint 2>](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S2_04_2026-11-14.pdf)
+- **Todas las actas de la semana 6:** [Evidencia de reuniones (PDF)](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Evidencia_Reuniones_Semana_6.pdf)
 
 ## Sprint No.3 - Iteración 3
 - **Daily No.1:**[Daily <xx-nov-2026 / Sprint 3>]()
@@ -86,7 +94,8 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 
 # Enlaces Rápidos del Proyecto
 ## Aplicación
-- **App Vinilos:**  [App Vinilos]()
+- **App Vinilos (APK del Sprint 2):** [Release v2.0-sprint2](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/tag/v2.0-sprint2)
+- **Backend en Heroku:** https://vinilos-oozma-kappa-b117aeae2e73.herokuapp.com/albums
 
 ## Gestión Ágil
 - **Enlace Backlog Jira:** [Enlace Jira](https://uniandes-miso-20261.atlassian.net/jira/software/c/projects/EPPA/boards/36?selectedIssue=EPPA-92)

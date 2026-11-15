@@ -195,23 +195,26 @@ Todas las actas del Sprint 1 en un solo documento: [Evidencia de reuniones — s
 
 # Sprint 2
 
-**Milestone:** Sprint 2 · **Cierre:** <dd-mmm-2026, domingo 11:59 p. m. GMT-5>
-**HU comprometidas:** HU03, HU04, HU07 (10 puntos) — **acumulado obligatorio: 5 HU**
+**Milestone:** Sprint 2 · **Cierre:** 15-nov-2026, domingo 11:59 p. m. GMT-5
+**HU comprometidas:** HU03, HU04, HU07 (10 puntos) — **acumulado obligatorio: 5 HU**. Se adelantaron HU05, HU06 y HU08 del Sprint 3.
 
 ## Entregables
-- [ ] Estrategia de pruebas — <enlace>
-- [ ] Documento de arquitectura actualizado — <enlace>
-- [ ] Inventario, scripts Espresso, reporte de defectos — <enlace>
-- [ ] Análisis de desempeño — <enlace>
-- [ ] APK — <enlace al release>
+- [x] Estrategia de pruebas — [Estrategia de Pruebas — Sprint 2](./Estrategia-de-Pruebas-—-Sprint-2)
+- [x] Documento de arquitectura actualizado — [Arquitectura del Sistema](./Arquitectura-del-Sistema)
+- [x] Inventario, scripts Espresso, reporte de defectos — [Sprint No. 2](./Sprint-No.2-‐-Iteración-No.-2-de-Desarrollo)
+- [x] Análisis de desempeño — [Micro‐optimizaciones](./Micro‐optimizaciones-—-Sprint-2) y [Reporte de Perfilamiento](./Reporte-de-Perfilamiento-—-Sprint-2)
+- [x] APK — [Release v2.0-sprint2](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/tag/v2.0-sprint2)
 
 ## Dailies / reuniones
 | Fecha | Evidencia |
 |-------|-----------|
-| | |
+| 03-nov-2026 | [Acta No. 1](https://github.com/user-attachments/files/34506324/ACTA.DE.REUNION.NUMERO.1.SPRINT.2.pdf) |
+| 06-nov-2026 | [Acta No. 2](https://github.com/user-attachments/files/34506345/ACTA.DE.REUNION.NUMERO.2.SPRINT.2.pdf) |
+| 10-nov-2026 | [Acta No. 3](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S2_03_2026-11-10.pdf) |
+| 14-nov-2026 | [Acta No. 4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S2_04_2026-11-14.pdf) |
 
 ## Retrospectiva
-<enlace o resumen>
+Se entrega al inicio de la iteración 3, según el enunciado del curso.
 
 ---
 

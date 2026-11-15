@@ -86,7 +86,7 @@ El diseño implementado en el Sprint 1 está documentado en [Arquitectura del Si
 | [Decisión de arquitectura](Arquitectura-del-Sistema#2-decisión-de-arquitectura-mvvm--repository--service-adapter) | Capas, patrones y clases responsables de cada una |
 | [Diagrama de componentes](Arquitectura-del-Sistema#3-diagrama-de-componentes) | UI, ViewModels, Repository, Service Adapter, librerías y BackVynils |
 | [Diagrama de paquetes](Arquitectura-del-Sistema#4-diagrama-de-paquetes) | Paquetes de `co.edu.uniandes.vinilos` y sus dependencias |
-| [Diagrama de clases](Arquitectura-del-Sistema#5-diagrama-de-clases-hu01-y-hu02) | Clases de HU01 y HU02, con el flujo de cada historia |
+| [Diagrama de clases](Arquitectura-del-Sistema#5-diagramas-de-clases) | Clases de HU01 y HU02, con el flujo de cada historia |
 | [Modelo de datos](Arquitectura-del-Sistema#6-modelo-de-datos) | Entidades de BackVynils y cuáles usa la app |
 | [Decisiones y alternativas](Arquitectura-del-Sistema#7-decisiones-y-alternativas-descartadas) | Compose, StateFlow, Retrofit, inyección manual, minSdk y permisos |
 
