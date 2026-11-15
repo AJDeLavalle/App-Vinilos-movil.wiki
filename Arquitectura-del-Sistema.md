@@ -285,7 +285,7 @@ classDiagram
 
 ```mermaid
 classDiagram
-  direction LR
+  direction TB
 
   class AlbumRepository {
     <<interface>>
