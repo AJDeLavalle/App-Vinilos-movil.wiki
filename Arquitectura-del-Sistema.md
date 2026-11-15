@@ -80,6 +80,8 @@ flowchart LR
   COIL -- "HTTPS (portadas e imágenes)" --> IMG["Servidores de imágenes"]
 ```
 
+[Ver diagrama completo (imagen)](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/arquitectura/componentes.png)
+
 ## 4. Diagrama de paquetes
 
 Paquete raíz: `co.edu.uniandes.vinilos`. Las flechas indican "depende de".
@@ -148,6 +150,8 @@ flowchart TB
   DI --> RREPO
   DI --> REMOTE
 ```
+
+[Ver diagrama completo (imagen)](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/arquitectura/paquetes.png)
 
 Para no saturar el diagrama no se dibujan las dependencias de detalle (por ejemplo, `ui.detail` usa componentes de `ui.albums` y `ui.collectors` abre pantallas de artistas y álbumes mediante `ui.navigation`).
 
@@ -281,6 +285,8 @@ classDiagram
   AssociateTrackUiState --> TrackSubmission
 ```
 
+[Ver diagrama completo (imagen)](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/arquitectura/clases-presentacion.png)
+
 ### 5.2 Datos: repositorios, caché, adapters y servicios
 
 ```mermaid
@@ -388,6 +394,8 @@ classDiagram
   AppContainer ..> CollectorRepositoryImpl : crea
 ```
 
+[Ver diagrama completo (imagen)](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/arquitectura/clases-datos.png)
+
 ### 5.3 Dominio
 
 ```mermaid
@@ -476,6 +484,8 @@ classDiagram
   Collector "1" *-- "0..*" Performer : favoritePerformers
   Collector "1" *-- "0..*" Album : albums
 ```
+
+[Ver diagrama completo (imagen)](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/arquitectura/clases-dominio.png)
 
 ### Flujo de HU01 (catálogo)
 
@@ -586,6 +596,8 @@ classDiagram
   Prize "1" --> "0..*" PerformerPrize : performerPrizes
   Performer "1" --> "0..*" PerformerPrize : performerPrizes
 ```
+
+[Ver diagrama completo (imagen)](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/arquitectura/modelo-backend.png)
 
 ### Cobertura en la app
 
