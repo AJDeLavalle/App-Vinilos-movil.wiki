@@ -101,9 +101,10 @@ Por historia de usuario (HU01 a HU08) y por pantalla:
 
 ### 6.2 Cómo se mide
 
+- **Android Studio Profiler** (herramienta del codelab del curso): *Live Telemetry* para CPU, hilos y memoria por categoría, y *App Inspection → Network Inspector* para las peticiones HTTP. Se usó en API 29 y 37 con los APK de depuración de cada versión, recorriendo HU01–HU04 y HU07 y capturando la ventana al terminar cada una ([capturas](https://github.com/AJDeLavalle/App-Vinilos-movil/tree/develop/docs/desempeno/sprint-2/profiler)). En API 22 no se puede: el Profiler exige API 26 o superior.
 - **Script por HU:** [`docs/desempeno/perfilar-hu.sh`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/desempeno/perfilar-hu.sh) lleva la app a la pantalla de cada HU y registra las métricas anteriores. La primera medición del sprint (T20) usó [`docs/desempeno/medir-desempeno.sh`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/desempeno/medir-desempeno.sh).
 - **Build `perfil`:** es un build release (con R8) apuntando a BackVynils local, para que mida el código que se entrega y no dependa de la latencia de un servidor remoto.
-- **Repeticiones:** el arranque se mide varias veces y se reporta la mediana, el mínimo y el máximo.
+- **Repeticiones:** el arranque en frío y en caliente se mide 5 veces y se reporta la mediana. El resto de métricas es de una corrida por versión y dispositivo; por eso la memoria, que es la más estable, es la medida principal.
 - **Antes y después:** se mide el mismo recorrido con el mismo script, el mismo emulador y los mismos datos, una vez sobre el código anterior a las optimizaciones (commit `8fc05b9`) y otra con todas aplicadas ([PR #74](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/74) Lint y Kotlin, [#76](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/76) ANR, [#78](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/78) memoria, [#79](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/79) R8). La comparación se hace métrica por métrica y las conclusiones se limitan a lo que el emulador permite afirmar.
 - **Línea base:** [`docs/desempeno/sprint-2/analisis-desempeno.md`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/desempeno/sprint-2/analisis-desempeno.md) (2026-11-04, API 37, sin R8, Firebase).
 

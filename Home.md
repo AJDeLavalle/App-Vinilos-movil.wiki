@@ -103,7 +103,7 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 - **User Story Map:** [Tablero Miro - User Story Map](https://miro.com/app/board/uXjVHyCgK4g=/?share_link_id=312835533653)
 
 ## Documentación
-- **Cálculo de Velocidad:** [Cálculo de la velocidad](./Cálculo-de-la-velocidad)
+- **Cálculo de Velocidad:** [Gráfica y cálculo de la velocidad (Retrospectiva del Sprint 1)](./Retrospectiva-del-Sprint-1-—-Iteración-No.-1)
 - **Documento de Arquitectura:** [Arquitectura del Sistema](./Arquitectura-del-Sistema)
 - **Matriz de Identificación de Riesgos:** [Gestión de Riesgos](./Gestion-de-Riesgos)
 - **Guía para la organización de la documentación del proyecto:** [Guía para la organización de la documentación](./Guia-de-documentacion)

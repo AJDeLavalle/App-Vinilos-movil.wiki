@@ -32,7 +32,7 @@
 | Variante | `release` con R8 (~1,7 MB), firmada con la llave de debug e instalable directamente |
 | Backend | BackVynils en Heroku: `https://vinilos-oozma-kappa-b117aeae2e73.herokuapp.com/`. No requiere levantar el backend local. |
 | Android mínimo / target SDK | minSdk 22 (Android 5.1 Lollipop) / targetSdk 37 |
-| Validación | APK release instalado en Android 5.1 (API 22): catálogo, detalle de álbum, artista y coleccionista, sin cierres ([#79](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/79), [#81](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/81)) |
+| Validación | APK descargado del release e instalado en emuladores Android 5.1, 10 y 17 contra Heroku: catálogo, detalle de álbum, artista, coleccionista y formulario de crear álbum, sin cierres |
 | Versión anterior | [`v1.2-sprint1`](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/tag/v1.2-sprint1) |
 
 **Instalación:** descargar el APK en el teléfono y abrirlo (permitir orígenes desconocidos), o con `adb install`.
@@ -144,7 +144,7 @@ Resumen; el detalle está en [Estrategia de Pruebas — Sprint 2](Estrategia-de-
 | Integración HTTP | MockWebServer |
 | UI / E2E automatizada | Espresso y Compose UI Test (43 pruebas) |
 | Exploratoria / recorrido manual | Las 8 HU en API 37, con video y capturas |
-| Rendimiento / perfilamiento | `adb`, `dumpsys` y scripts del repositorio, en 3 emuladores |
+| Rendimiento / perfilamiento | Android Studio Profiler (Live Telemetry y Network Inspector) en API 29 y 37; script con `adb` y `dumpsys` en 3 emuladores |
 | Análisis estático | Android Lint con `checkAllWarnings` |
 
 Ambientes: emuladores API 22 (Pixel 2), API 29 (Pixel 4) y API 37 (Medium Phone); BackVynils local en Docker y en Heroku. Contra daños colaterales, la regresión completa corre en cada PR y en las tres APIs.
