@@ -88,9 +88,6 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 - **Sprint No.2:** [Retrospectiva Sprint No. 2]()
 - **Sprint No.3:** [Retrospectiva Sprint No. 3]()
 
-## Refactorización
-- **Refactorización:** [Refactorización](./Refactorización-Sprint-1-‐-Bad-Smell)
-
 
 # Enlaces Rápidos del Proyecto
 ## Aplicación
@@ -105,8 +102,6 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 ## Documentación
 - **Cálculo de Velocidad:** [Gráfica y cálculo de la velocidad (Retrospectiva del Sprint 1)](./Retrospectiva-del-Sprint-1-—-Iteración-No.-1)
 - **Documento de Arquitectura:** [Arquitectura del Sistema](./Arquitectura-del-Sistema)
-- **Matriz de Identificación de Riesgos:** [Gestión de Riesgos](./Gestion-de-Riesgos)
-- **Guía para la organización de la documentación del proyecto:** [Guía para la organización de la documentación](./Guia-de-documentacion)
 
 ## Repositorios
 - **Firebase:** [Firebase](https://console.firebase.google.com/project/vinilos-backend-app/overview?hl=es)
