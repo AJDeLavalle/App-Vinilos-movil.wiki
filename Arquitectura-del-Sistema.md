@@ -26,7 +26,7 @@ Vinilos es una app Android nativa en **Kotlin** con **Jetpack Compose** que cons
 | debug | `http://10.0.2.2:3000/` | BackVynils local en Docker (desde el emulador) |
 | release | `https://vinilos-oozma-kappa-b117aeae2e73.herokuapp.com/` | BackVynils en Heroku ([PR #81](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/81)) |
 
-El backend de Firebase, usado en el Sprint 1, dejó de responder el 14 de noviembre ([DEF-07](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/80)) y se reemplazó por Heroku. Las URLs se pueden sobrescribir con `-Pvinilos.apiUrl=...` (debug) y `-Pvinilos.apiUrl.release=...`.
+Desde el Sprint 2 el release usa BackVynils desplegado en Heroku. Las URLs se pueden sobrescribir con `-Pvinilos.apiUrl=...` (debug) y `-Pvinilos.apiUrl.release=...`.
 
 ## 2. Decisión de arquitectura: MVVM + Repository + Service Adapter
 
@@ -628,7 +628,7 @@ Cada nueva historia sigue el mismo esquema: un DTO y su `toDomain()` en `data.re
 | Un solo `Retrofit` y `OkHttpClient` | Un pool de conexiones y de hilos en lugar de tres, y la conexión se reutiliza entre pantallas. | Un cliente por servicio. |
 | Peticiones independientes en paralelo (`async` en `coroutineScope`) | Una sola ida y vuelta de espera; si una falla o la pantalla se cierra, la otra se cancela. | Peticiones en serie. |
 | R8 activado en release con regla para los DTO | APK de 8,2 MB a 1,7 MB; los DTO se conservan porque Gson los llena por reflexión. | Release sin optimizar. |
-| BackVynils en Heroku para el release | El backend de Firebase dejó de responder (DEF-07). | Volver a Firebase; Render (descartado). |
+| BackVynils en Heroku para el release | Backend administrado por el equipo, con Postgres y los mismos datos semilla. | Firebase (Sprint 1); Render (descartado). |
 | Permiso `ACCESS_LOCAL_NETWORK` solo en debug | Android 17 lo exige para llegar al backend local (`10.0.2.2`); producción usa un servidor público. | Bajar `targetSdk` a 36: evita el permiso, pero deja la app en modo de compatibilidad. |
 
 ## Historial
@@ -636,5 +636,5 @@ Cada nueva historia sigue el mismo esquema: un DTO y su `toDomain()` en `data.re
 | Sprint | Cambio |
 |--------|--------|
 | 1 | Diagramas de componentes, paquetes y clases de HU01/HU02; modelo de datos del backend y su cobertura en la app |
-| 2 | Diagramas de componentes, paquetes y clases ampliados a HU01 a HU08 (artistas, crear álbum, coleccionistas, asociar tracks); `data.cache.MemoryCache`; un solo cliente HTTP; backend de producción en Heroku (reemplaza a Firebase); modelo de datos y decisiones actualizados |
+| 2 | Diagramas de componentes, paquetes y clases ampliados a HU01 a HU08 (artistas, crear álbum, coleccionistas, asociar tracks); `data.cache.MemoryCache`; un solo cliente HTTP; backend de producción en Heroku; modelo de datos y decisiones actualizados |
 | 3 | Versión final |

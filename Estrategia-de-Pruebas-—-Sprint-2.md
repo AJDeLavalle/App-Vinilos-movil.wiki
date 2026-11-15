@@ -69,7 +69,7 @@ Cada caso es una prueba con el identificador `cpNN` en su nombre. Los casos CP-0
 | BackVynils local en Docker | debug | `http://10.0.2.2:3000/` |
 | BackVynils en Heroku | release | `https://vinilos-oozma-kappa-b117aeae2e73.herokuapp.com/` |
 
-El backend de Firebase, usado en el Sprint 1, dejó de responder el 14 de noviembre y se reportó como DEF-07 ([#80](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/80)). Las herramientas son Android Studio, JDK 17 y el Gradle wrapper del repositorio.
+Las herramientas son Android Studio, JDK 17 y el Gradle wrapper del repositorio.
 
 ## 5. Estrategia contra daños colaterales
 
@@ -158,8 +158,7 @@ Cada defecto es un issue con la etiqueta `bug` y la HU afectada.
 | DEF-04 | HU08 | Media | Al asociar un track el detalle volvía arriba y el track nuevo quedaba fuera de la vista; lo mismo en el catálogo al crear un álbum | [#70](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/70) | Corregido en [PR #68](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/68) (`refresh()` sin pasar por `Loading`) |
 | DEF-05 | HU08 | Baja | La duración aceptaba minutos de tres cifras (`999:59`) | [#71](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/71) | Corregido en [PR #68](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/68) (`m:ss` o `mm:ss`) |
 | DEF-06 | HU08 | Baja | Un 200 sin id en el cuerpo se mostraba como error e invitaba a reintentar, duplicando el track | [#72](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/72) | Corregido en [PR #68](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/68) |
-| DEF-07 | Transversal | Crítica | El backend de Firebase respondía 500 o no respondía desde el 14-nov hacia las 19:35; el APK release quedaba sin datos | [#80](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/80) | Corregido en [PR #81](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/81): BackVynils en Heroku |
-| DEF-08 | Transversal | Baja | Imágenes alojadas en Wikimedia responden 403 y se vuelven a pedir en cada visita (encontrado con el Network Inspector) | [#83](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/83) | Abierto: datos del backend |
+| DEF-07 | Transversal | Baja | Imágenes alojadas en Wikimedia responden 403 y se vuelven a pedir en cada visita (encontrado con el Network Inspector) | [#83](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/83) | Abierto: datos del backend |
 
 DEF-01 y DEF-02 son del [Sprint 1](Sprint-No.1-‐-Iteración-No.-1-de-Desarrollo#8-reporte-de-defectos). Los DEF-03 a DEF-06 los encontró el code review de la pila del Sprint 2.
 
@@ -173,6 +172,6 @@ DEF-01 y DEF-02 son del [Sprint 1](Sprint-No.1-‐-Iteración-No.-1-de-Desarroll
 | Lint (`checkAllWarnings`) | 0 advertencias (antes: 36) | [Reportes antes/después](https://github.com/AJDeLavalle/App-Vinilos-movil/tree/develop/docs/desempeno/sprint-2/lint) |
 | Recorrido manual de las 8 HU | Sin fallas; álbum y track creados existen en el backend | [Capturas y videos](https://github.com/AJDeLavalle/App-Vinilos-movil/tree/develop/docs/evidencias/sprint-2) |
 | Perfilamiento (3 emuladores) | Memoria −13 % a −24 % (PSS, API 29 y 37) y −33 % a −48 % (heap, API 22); arranque en frío −13 % a −19 % | [Reporte de Perfilamiento — Sprint 2](Reporte-de-Perfilamiento-—-Sprint-2) |
-| Defectos | 6 nuevos (DEF-03 a DEF-08): 5 corregidos, 1 abierto | Sección 10 |
+| Defectos | 5 nuevos (DEF-03 a DEF-07): 4 corregidos, 1 abierto | Sección 10 |
 
 Resumen en el repositorio: [`docs/pruebas/sprint-2/resultados.md`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/pruebas/sprint-2/resultados.md).
