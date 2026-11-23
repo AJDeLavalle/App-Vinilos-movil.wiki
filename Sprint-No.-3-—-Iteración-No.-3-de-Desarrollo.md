@@ -38,23 +38,22 @@ Criterios de aceptación de HU01…HU08; PR aprobado por otro integrante; **43/4
 
 - **Eje X:** 17 al 27-nov. **Eje Y:** SP pendientes.
 - **Ideal:** 15 → 0, paso de 1,5 SP por día.
-- **Real:** solo baja cuando la tarea cumple la DoD.
 - **Lectura:** real sobre la ideal = retraso; real bajo la ideal = adelanto.
-- **Capacidad corregida:** 15 SP, no 20, porque 10 SP del Sprint 2 fueron un adelanto.
+
 
 | Fecha | Ideal | Real | Registro |
 |---|---:|---:|---|
-| 17-nov | 15,0 | 15 | Planning |
-| 18-nov | 13,5 | 15 | Sin DoD nuevo |
-| 19-nov | 12,0 | 14 | HU05 cerrada |
-| 20-nov | 10,5 | 13 | HU06 en integración |
-| 21-nov | 9,0 | 12 | HU08 cerrada |
-| 22-nov | 7,5 | 10 | Regresión y Monkey |
-| 23-nov | 6,0 | 9 | DEF-07 mitigado |
-| 24-nov | 4,5 | 7 | Corte 1 de perfilamiento |
-| 25-nov | 3,0 | 4 | Robo y accesibilidad |
-| 26-nov | 1,5 | 2 | Regresión y corte final |
-| 27-nov | 0,0 | 0 | Release final |
+| 17-nov | 15,0 | | Planning |
+| 18-nov | 13,5 | | Sin DoD nuevo |
+| 19-nov | 12,0 | | HU05 cerrada |
+| 20-nov | 10,5 | | HU06 en integración |
+| 21-nov | 9,0 | | HU08 cerrada |
+| 22-nov | 7,5 | | Regresión |
+| 23-nov | 6,0 | | DEF-07 mitigado |
+| 24-nov | 4,5 | | Corte 1 de perfilamiento |
+| 25-nov | 3,0 | | Robo y accesibilidad |
+| 26-nov | 1,5 | | Regresión y corte final |
+| 27-nov | 0,0 | | Release final |
 
 ```mermaid
 xychart-beta
@@ -62,7 +61,6 @@ xychart-beta
     x-axis ["17-nov","18-nov","19-nov","20-nov","21-nov","22-nov","23-nov","24-nov","25-nov","26-nov","27-nov"]
     y-axis "Story Points pendientes" 0 --> 15
     line "Ideal (15 SP)" [15,13.5,12,10.5,9,7.5,6,4.5,3,1.5,0]
-    line "Real" [15,15,14,13,12,10,9,7,4,2,0]
 ```
 
 ## 6. Arquitectura
