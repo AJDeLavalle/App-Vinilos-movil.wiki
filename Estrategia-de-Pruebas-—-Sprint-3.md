@@ -46,10 +46,12 @@ Si una corrección del sprint (por ejemplo, la mitigación de DEF-07 o un ajuste
 | Emulador Pixel 2 | API 22 (Android 5.1.1) | Versión mínima: regresión E2E |
 | Emulador Pixel 4 | API 29 (Android 10) | Regresión E2E |
 | Emulador Medium Phone | API 37 (Android 17) | Versión objetivo: regresión E2E, Monkey |
-| Dispositivo físico 1 | `<modelo / versión de Android>` | Perfilamiento, accesibilidad, regresión E2E |
-| Dispositivo físico 2 | `<modelo / versión de Android>` | Perfilamiento, exploratorias |
-| Dispositivo físico 3 | `<modelo / versión de Android>` | Perfilamiento |
+| Dispositivo físico 1 | Por definir | Perfilamiento, accesibilidad, regresión E2E |
+| Dispositivo físico 2 | Por definir | Perfilamiento, exploratorias |
+| Dispositivo físico 3 | Por definir | Perfilamiento |
 | Firebase Test Lab | Dispositivos virtuales y físicos del catálogo | Exploración sistemática (Robo) |
+
+El equipo define pronto los tres dispositivos físicos y los registra en esta tabla.
 
 | Backend | Build | URL |
 |---|---|---|
@@ -136,11 +138,11 @@ Resultados en el reporte de perfilamiento del Sprint 3 en la wiki y datos crudos
 
 | Recurso | Costo | Observación |
 |---|---|---|
-| Horas del equipo dedicadas a pruebas | 42 h (sección 9.2) | 28 % de la capacidad del sprint: 4 integrantes a media jornada (21 h por semana, la mitad de la jornada legal de 42 h en Colombia) durante 9 días hábiles, unas 151 h |
+| Horas del equipo | 42 h en total | Repartidas entre los 4 integrantes (sección 9.2) |
 | Android Studio, Espresso, Monkey, Accessibility Scanner, TalkBack | $0 | Herramientas gratuitas |
 | Firebase Test Lab | $0 | Plan gratuito (Spark), con cuota diaria limitada de pruebas en dispositivos físicos y virtuales |
 | Dispositivos físicos | $0 | Teléfonos propios de los integrantes |
-| Backend en Heroku | `<costo o $0>` | Ya desplegado para el release del Sprint 2 |
+| Backend en Heroku | Hasta $12 USD/mes | Dyno Basic ($7/mes) y Postgres Essential-0 ($5/mes) |
 
 ### 9.2 Distribución del esfuerzo por actividad y por integrante (horas)
 
