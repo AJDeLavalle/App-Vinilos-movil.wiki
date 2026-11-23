@@ -56,7 +56,6 @@ xychart-beta
     y-axis "Story Points pendientes" 0 --> 20
     line "Ideal (10 SP)" [10, 9.17, 8.33, 7.5, 6.67, 5.83, 5, 4.17, 3.33, 2.5, 1.67, 0.83, 0]
     line "Real comprometido" [10, 9.5, 9, 8, 7.5, 6.5, 6, 5, 4.5, 3.5, 2.5, 1, 0]
-    line "Real con adelanto (20 SP)" [10, 10, 12, 14, 16, 18, 18, 16, 13, 10, 7, 3, 0]
 ```
 
 *Series, en orden: 1) Ideal (10 SP), 2) Real comprometido, 3) Real con adelanto (20 SP).*
