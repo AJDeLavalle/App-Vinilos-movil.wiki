@@ -53,14 +53,13 @@ La estimación del alcance comprometido fue acertada (10/10 SP). La desviación 
 xychart-beta
     title "Burndown Chart - Sprint 2 (Oozma Kappa)"
     x-axis ["03-nov","04-nov","05-nov","06-nov","07-nov","08-nov","09-nov","10-nov","11-nov","12-nov","13-nov","14-nov","15-nov"]
-    y-axis "Story Points pendientes" 0 --> 20
+    y-axis "Story Points pendientes" 0 --> 10
     line "Ideal (10 SP)" [10, 9.17, 8.33, 7.5, 6.67, 5.83, 5, 4.17, 3.33, 2.5, 1.67, 0.83, 0]
     line "Real comprometido" [10, 9.5, 9, 8, 7.5, 6.5, 6, 5, 4.5, 3.5, 2.5, 1, 0]
 ```
 
-*Series, en orden: 1) Ideal (10 SP), 2) Real comprometido, 3) Real con adelanto (20 SP).*
+*Series, en orden: 1) Ideal (10 SP), 2) Real comprometido*
 
-**Lectura del gráfico:** la línea «Real comprometido» se mantuvo cerca de la ideal y llegó a cero el último día, confirmando que la estimación fue acertada. La línea «Real con adelanto» sube entre el 05 y el 08-nov porque el alcance creció de 10 a 20 SP con la aceptación de HU05, HU06 y HU08; ese cambio no se registró en el acta ni en el tablero en su momento, que es precisamente la mejora A1/A2.
 
 ### 3.3 Cómo crear y mantener el burndown
 
