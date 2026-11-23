@@ -136,7 +136,7 @@ Resultados en el reporte de perfilamiento del Sprint 3 en la wiki y datos crudos
 
 | Recurso | Costo | Observación |
 |---|---|---|
-| Horas del equipo dedicadas a pruebas | 42 h (sección 9.2) | De un total aproximado de `<horas totales del sprint>` del equipo |
+| Horas del equipo dedicadas a pruebas | 42 h (sección 9.2) | 28 % de la capacidad del sprint: 4 integrantes a media jornada (21 h por semana, la mitad de la jornada legal de 42 h en Colombia) durante 9 días hábiles, unas 151 h |
 | Android Studio, Espresso, Monkey, Accessibility Scanner, TalkBack | $0 | Herramientas gratuitas |
 | Firebase Test Lab | $0 | Plan gratuito (Spark), con cuota diaria limitada de pruebas en dispositivos físicos y virtuales |
 | Dispositivos físicos | $0 | Teléfonos propios de los integrantes |
