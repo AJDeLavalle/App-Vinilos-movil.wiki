@@ -1,11 +1,11 @@
-**Equipo:** Oozma Kappa — Grupo 01 · **Sprint:** 2 (03 al 15 de noviembre de 2026)  
+**Equipo:** Oozma Kappa — Grupo 01 · **Sprint:** 2 (02 al 15 de noviembre de 2026)  
 **Fecha de la retrospectiva:** 17 de noviembre de 2026 · **Facilitador:** Leonardo Augusto Mora Salazar (Scrum Master)  
 **Participantes:** Antonio José De Lavalle (Product Owner), Diego Felipe Montoya (Developer), Juan Diego Trujillo (Developer), Leonardo Augusto Mora (Scrum Master)  
 **Metodología:** Retrospectiva Estrella de Mar (Starfish)
 
 ## 1. Objetivo
 
-Comparar la estimación del Sprint 2 con la ejecución real, valorar el comportamiento del equipo, consolidar la coevaluación de los cuatro integrantes y convertir esos hallazgos en decisiones verificables para el Sprint 3 y la Entrega de la iteración 3.
+Comparar la estimación del Sprint 2 con la ejecución real, valorar el comportamiento del equipo y convertir los hallazgos en decisiones verificables para el Sprint 3. Antes de la retrospectiva cada integrante diligenció la auto y coevaluación del curso.
 
 ## 2. Estimación frente a ejecución real
 
@@ -15,134 +15,75 @@ Comparar la estimación del Sprint 2 con la ejecución real, valorar el comporta
 | HU04 | Detalle de artista | 3 | 3 | PR #60, CP-12 a CP-16 | Done |
 | HU07 | Crear álbum | 5 | 5 | PR #62/#65, CP-21 a CP-29, CP-37 | Done |
 | **Compromiso** | **3 HU** | **10** | **10** | 43/43 E2E, 100/100 unitarias, Lint 0 | **100 %** |
+| HU05 | Listado de coleccionistas | 0 | 2 | PR #63, CP-30 a CP-32 | Adelantada |
+| HU06 | Detalle de coleccionista | 0 | 3 | PR #63, CP-33 a CP-36 | Adelantada |
+| HU08 | Asociar tracks | 0 | 5 | PR #66, CP-38 a CP-43 | Adelantada |
+| **Adelanto** | **3 HU** | **0** | **10** | Release `v2.0-sprint2` | **+10 SP** |
+| **Total** | **6 HU en el sprint** | **10** | **20** | Merge #87 sobre `main` | **200 %** |
 
-La estimación del alcance comprometido fue acertada (10/10 SP). La desviación positiva se originó en la decisión de adelantar HU05, HU06 y HU08 del Sprint 3, no en una mejoría invisible de productividad. 
+La estimación del alcance comprometido fue acertada (10/10 SP). La desviación positiva se originó en la decisión de adelantar HU05, HU06 y HU08 del Sprint 3, no en una mejora de productividad. Ese trabajo extra no se registró en el tablero ni se renegoció con el Product Owner en un acta.
 
-## 3. Velocidad y burndown (reconstruido a partir de PRs y actas)
+## 3. Gráfica de velocidad — Burndown Chart
 
-### 3.1 Datos diarios
-
-| Fecha | Ideal (SP) | Real comprometido (SP) | Real con adelanto (SP) | Comentario |
-|---|---:|---:|---:|---|
-| 03-nov | 10,00 | 10,0 | 10 | Sprint Planning: 10 SP comprometidos |
-| 04-nov | 9,17 | 9,5 | 10 | T13/T14 en implementación |
-| 05-nov | 8,33 | 9,0 | 12 | El PO acepta adelantar HU05 (+2 SP) |
-| 06-nov | 7,50 | 8,0 | 14 | PR #60 y #61; se acepta HU06 (+3 SP) |
-| 07-nov | 6,67 | 7,5 | 16 | Integración de artistas |
-| 08-nov | 5,83 | 6,5 | 18 | Se acepta HU08 (+5 SP): alcance total 20 SP |
-| 09-nov | 5,00 | 6,0 | 18 | Formulario de crear álbum y tracks |
-| 10-nov | 4,17 | 5,0 | 16 | PR #63 y #65; defectos del code review |
-| 11-nov | 3,33 | 4,5 | 13 | Correcciones DEF-03 a DEF-06 |
-| 12-nov | 2,50 | 3,5 | 10 | Micro-optimizaciones (PR #74, #76) |
-| 13-nov | 1,67 | 2,5 | 7 | Caché, cliente HTTP único y R8 |
-| 14-nov | 0,83 | 1,0 | 3 | Release `v2.0-sprint2` preparada |
-| 15-nov | 0,00 | 0,0 | 0 | Merge #87 sobre `main`: 20 SP aceptados |
-
-- Velocidad Sprint 1: **6 SP**. Velocidad Sprint 2: **10 SP comprometidos / 20 SP entregados**.
-- **Capacidad acordada para el Sprint 3: 15 SP**, inferior a los 20 SP reales porque 10 SP fueron un adelanto no repetible.
-- Los valores intermedios se **reconstruyeron** de PRs y actas; deben contrastarse con el tablero del proyecto antes de la entrega final.
-
-### 3.2 Gráfico (Mermaid)
+Una HU cuenta como terminada el día en que su PR entra a `develop` (Definición de Done). Las fechas salen de los PRs del repositorio.
 
 ```mermaid
 xychart-beta
     title "Burndown Chart - Sprint 2 (Oozma Kappa)"
-    x-axis ["03-nov","04-nov","05-nov","06-nov","07-nov","08-nov","09-nov","10-nov","11-nov","12-nov","13-nov","14-nov","15-nov"]
+    x-axis ["02/11", "03/11", "04/11", "05/11", "06/11", "07/11", "08/11", "09/11", "10/11", "11/11", "12/11", "13/11", "14/11", "15/11"]
     y-axis "Story Points pendientes" 0 --> 10
-    line "Ideal (10 SP)" [10, 9.17, 8.33, 7.5, 6.67, 5.83, 5, 4.17, 3.33, 2.5, 1.67, 0.83, 0]
-    line "Real comprometido" [10, 9.5, 9, 8, 7.5, 6.5, 6, 5, 4.5, 3.5, 2.5, 1, 0]
+    line [10, 9.23, 8.46, 7.69, 6.92, 6.15, 5.38, 4.62, 3.85, 3.08, 2.31, 1.54, 0.77, 0]
+    line [10, 10, 10, 10, 7, 7, 7, 7, 7, 7, 7, 7, 0, 0]
 ```
 
-*Series, en orden: 1) Ideal (10 SP), 2) Real comprometido.*
+*Primera línea: ideal. Segunda línea: real.*
 
-**Lectura del gráfico:** la línea «Real comprometido» se mantuvo cerca de la ideal y llegó a cero el último día, confirmando que la estimación fue acertada. La línea «Real con adelanto» sube entre el 05 y el 08-nov porque el alcance creció de 10 a 10 SP con la aceptación de HU05, HU06 y HU08; ese cambio no se registró en el acta ni en el tablero en su momento, que es precisamente la mejora A1/A2.
+| Fecha | HU terminada | Evidencia | SP pendientes |
+|---|---|---|---:|
+| 02/11 | — | Inicio del sprint | 10 |
+| 06/11 | HU04 (3 SP) | PR #60 a `develop` | 7 |
+| 14/11 | HU03 (2 SP) y HU07 (5 SP) | PR #63 y PR #65 a `develop` | 0 |
+| 14/11 | Fuera del compromiso: HU05, HU06 y HU08 (10 SP) | PR #63 y PR #66 a `develop` | — |
 
-### 3.3 Cómo crear y mantener el burndown
+**Velocidad:** Sprint 1 = 6 SP. Sprint 2 = 10 SP comprometidos y aceptados (100 %), más 10 SP adelantados del Sprint 3.
 
-1. Suma los puntos del sprint en la planeación: `HU03 (2) + HU04 (3) + HU07 (5) = 10 SP`.
-2. Cada día calcula `Pendiente = SP comprometidos − SP de historias que cumplen la DoD`. No restes tareas «en progreso», solo DoD.
-3. Calcula la línea ideal: `SP_totales × (1 − día / (días_del_sprint − 1))`. Para 10 SP en 13 días el paso diario es `10/12 = 0,83`.
-4. Si entra trabajo nuevo, **aumenta** el pendiente en esos SP y registra la decisión en el acta.
-5. Publica el bloque `mermaid` anterior en la wiki; GitHub renderiza `xychart-beta`.
-6. Alternativa sin código: columnas `Fecha | Ideal | Real` en Excel/Google Sheets, gráfico de líneas e imagen exportada.
-7. En el Sprint 3 se exigen **11 cortes diarios** (17 al 27-nov), uno por día de la iteración, y la gráfica debe quedar enlazada desde la retrospectiva.
+**Lectura de la gráfica:** la línea real se quedó en 7 SP durante ocho días y cayó a cero el 14 de noviembre. Las HU03 y HU07 estaban desarrolladas antes, pero sus PRs dependían unos de otros y se integraron juntos en la noche del 14, junto con las HU adelantadas y las micro-optimizaciones (PR #74 a #79). El equipo cumplió el compromiso, pero repitió lo que la retrospectiva del Sprint 1 pedía evitar: concentrar la integración al final del sprint y no actualizar el burndown durante el sprint.
 
 ## 4. Retrospectiva Estrella de Mar
 
 | Categoría | Valoración del grupo | Decisión derivada |
 |---|---|---|
-| **Seguir haciendo** | Revisión de código entre pares: PR #68 detectó DEF-03 a DEF-06 antes del release. GitFlow con release etiquetada y 43/43 pruebas en API 22, 29 y 37. | Mantener PR aprobado y la matriz de tres APIs. |
-| **Dejar de hacer** | Aceptar trabajo de otro sprint sin acta de renegociación; dejar enlaces de retrospectiva apuntando a la raíz del wiki; medir velocidad solo con las HU "del sprint". | Toda expansión requiere acta PO + SM y actualización del burndown. |
-| **Empezar a hacer** | Registrar SP reales por día y publicar el burndown en cada reunión. | Gráfica con un corte por día del Sprint 3. |
-| **Hacer más** | Pruebas exploratorias y accesibilidad desde el día 1; comunicación anticipada de bloqueos. | 20 casos exploratorios y checklist de 48 dp/contraste. |
-| **Hacer menos** | Concentrar optimizaciones y correcciones al final (PR #74 a #79). | Perfilamiento en dos cortes: día 4 y día 10. |
+| **Seguir haciendo** | Revisión de código entre pares: PR #68 corrigió DEF-03 a DEF-06 antes del release. GitFlow con release etiquetada y 43/43 pruebas en API 22, 29 y 37. | Mantener PR aprobado y la matriz de tres APIs. |
+| **Dejar de hacer** | Aceptar trabajo de otro sprint sin acta de renegociación; dejar enlaces de retrospectiva apuntando a la raíz del wiki. | Toda expansión requiere acta PO + SM y actualización del burndown. |
+| **Empezar a hacer** | Registrar los SP pendientes por día y revisar el burndown en cada reunión. | Burndown del Sprint 3 con un corte por día. |
+| **Hacer más** | Integrar PRs pequeños a `develop` durante el sprint; pruebas exploratorias y accesibilidad desde el inicio; comunicación anticipada de bloqueos. | Cada HU se integra apenas cumple la DoD, sin esperar al cierre. |
+| **Hacer menos** | Concentrar integración, optimizaciones y correcciones en el último día (PR #63 a #79 el 14-nov). | Perfilamiento en dos cortes durante el sprint, no solo al cierre. |
 
 ## 5. Seguimiento de acuerdos del Sprint 1
 
 | Acuerdo | Resultado en Sprint 2 | Conclusión |
 |---|---|---|
-| Actualizar issues al cambiar de estado | Parcial: defects sí registrados; columnas irregulares | Mejorar |
-| Revisar PR antes de integrar | Cumplido: 4 defectos detectados en PR #68 | Mantener |
+| Actualizar issues al cambiar de estado | Parcial: defectos sí registrados; columnas irregulares | Mejorar |
+| Revisar PR antes de integrar | Cumplido: 4 defectos corregidos en PR #68 | Mantener |
 | Ejecutar pruebas durante el desarrollo | Cumplido: 43/43 en tres APIs | Mantener |
-| Actualizar el burndown durante el sprint | No cumplido: sin serie publicada | Acción A1 |
-| Revisar estimaciones contra backlog | Cumplido en el compromiso; falló al adelantar 3 HU | Acción A2 |
+| Actualizar el burndown durante el sprint | No cumplido: la gráfica se reconstruyó al final | Acción A1 |
+| Revisar estimaciones contra backlog | Cumplido en el compromiso; no se renegoció el adelanto de 3 HU | Acción A2 |
 | Comunicar bloqueos anticipadamente | Parcial: DEF-07 documentado al cierre | Acción A5 |
 
-## 6. Coevaluación del equipo
-
-Cada integrante evaluó a sus **tres compañeros** (12 evaluaciones) en compromiso (C), comunicación (Co), solidaridad (S), ética (E) y uso de herramientas (H), escala 1 a 5. Los valores son los resultados asumidos para esta retrospectiva; se sustituirían por los formularios reales si están disponibles.
-
-| Evaluador \ Evaluado | AJ | DM | JT | LM |
-|---|:--:|:--:|:--:|:--:|
-| AJ (PO) | X | ✓ | ✓ | ✓ |
-| DM (Dev) | ✓ | X | ✓ | ✓ |
-| JT (Dev) | ✓ | ✓ | X | ✓ |
-| LM (SM) | ✓ | ✓ | ✓ | X |
-
-| Evaluado | C | Co | S | E | H | Prom. | Fortaleza | Oportunidad |
-|---|---:|---:|---:|---:|---:|---:|---|---|
-| Antonio J. De Lavalle (PO) | 4,7 | 4,0 | 4,3 | 5,0 | 4,3 | 4,46 | Definición y priorización del producto | Comunicar cambios de alcance antes de que afecten el tablero |
-| Diego F. Montoya (Dev) | 4,7 | 3,7 | 4,3 | 4,7 | 4,7 | 4,42 | Integración API y optimizaciones | Documentar integraciones y avisar bloqueos antes |
-| Juan D. Trujillo (Dev) | 4,3 | 4,0 | 4,7 | 4,7 | 4,0 | 4,34 | UI, navegación y 43 casos E2E | Actualizar tablero y reforzar revisiones |
-| Leonardo A. Mora (SM) | 5,0 | 4,3 | 4,7 | 5,0 | 4,7 | 4,74 | Organización, actas y seguimiento | Verificar evidencia de DoD y cerrar acuerdos |
-
-La oportunidad de Antonio alimenta A2; la de Diego, A3 y A5; la de Juan, A1 y A4; la de Leonardo, A1, A6 y A7.
-
-## 7. Decisiones y plan de acción
+## 6. Decisiones y plan de acción
 
 | ID | Acción | Responsable | Indicador | Fecha |
 |---|---|---|---|---|
-| A1 | Registrar SP reales por día y publicar el burndown del Sprint 3 | LM / JT | Gráfica con 11 cortes, sin celdas vacías | Diario |
-| A2 | Renegociar por escrito cualquier expansión de alcance | AJ | Acta con decisión y link al issue | Desde el planning |
+| A1 | Registrar SP pendientes por día y publicar el burndown del Sprint 3 | LM / JT | Gráfica con un corte por día | Diario |
+| A2 | Renegociar por escrito cualquier expansión de alcance | AJ | Acta con decisión y enlace al issue | Desde el planning |
 | A3 | Checklist obligatorio de revisión de PR | DM / JT | 100 % de PRs aprobados; 0 defectos altos nuevos | Continuo |
-| A4 | Pruebas exploratorias y accesibilidad desde el día 1 | JT / AJ | 20 casos y checklist diligenciado | 26-nov |
-| A5 | Mitigar/cerrar DEF-07 y escalarlo al backend | DM | Issue #83 cerrado o excepción aceptada por PO | 29-nov |
-| A6 | Preparar retrospectiva y planeación y proponer enlaces a corregir | LM | 3 enlaces propuestos y verificables | 17-nov |
-| A7 | Rotar la facilitación de las reuniones | LM + equipo | 4 actas con 2 facilitadores distintos | 29-nov |
+| A4 | Pruebas exploratorias y accesibilidad desde el inicio del sprint | JT / AJ | 20 casos y checklist diligenciado | 26-nov |
+| A5 | Mitigar o cerrar DEF-07 y escalarlo al backend | DM | Issue #83 cerrado o excepción aceptada por PO | 28-nov |
+| A6 | Publicar la retrospectiva y la planeación, arreglar enlaces del wiki | LM | Enlaces activos desde la página del Sprint 3 | 22-nov |
+| A7 | Rotar la facilitación de las reuniones | LM + equipo | Actas con dos facilitadores distintos | 28-nov |
 
-## 8. Planeación del Sprint 3 (ceremonia de cierre)
+## 7. Conclusión
 
-**Sprint Goal:** cerrar el producto con evidencia verificable — regresión de las 8 HU, aceptación formal de las HU adelantadas, pruebas exploratorias, accesibilidad, desempeño final y APK final, sin rehacer historias ya entregadas.
-
-**Capacidad acordada:** 15 SP. Se incluyen tres tareas planeadas de HU que hacen falta por cerrar formalmente (T22–T26, ejecutadas en Sprint 2 pero sin acta de aceptación propia):
-
-| Tarea | Descripción | SP | Responsable |
-|---|---|---:|---|
-| T22/T23 (HU05) | Cierre y aceptación del listado de coleccionistas (CP-30 a CP-32) | 2 | JT |
-| T24 (HU06) | Cierre y aceptación del detalle de coleccionista (CP-33 a CP-36) | 2 | AJ |
-| T25/T26 (HU08) | Cierre y aceptación de asociar tracks (CP-38 a CP-43 y regresión de DEF-04 a DEF-06) | 2 | DM |
-| T28 | Pruebas aleatorias y exploración sistemática (20 casos) | 3 | JT |
-| T29 | Revisión de accesibilidad (48 dp, contraste, navegación) | 2 | AJ |
-| T30 | Desempeño final + APK final + documentación de cierre | 3 | LM |
-| DEF-07 | Mitigación/cierre del defecto de imágenes 403 | 1 | DM |
-| **Total** | | **15** | |
-
-**DoD:** criterios de aceptación de HU01 a HU08; PR aprobado; **43/43 E2E y 100/100 unitarias**; Lint 0; defectos registrados; wiki actualizada; APK release etiquetado sobre `main`; cuatro actas de reunión.
-
-**Cadencia:** 7:00 p. m. (UTC−5), sesiones del 17, 20, 24 y 27-nov con acta; columnas TO-DO · Diseño · Implementación · Integración · Pruebas · Done; milestone `Sprint 3`; `feature/* → develop` con squash y `develop → main` con merge commit.
-
-## 9. Conclusión
-
-El equipo valora que el Sprint 2 cumplió el 100 % de lo comprometido y que la revisión entre pares evitó defectos de alto impacto antes del release. La desviación positiva (+10 SP) evidencia capacidad, pero también una debilidad: el trabajo adelantado no quedó registrado ni renegociado, de modo que la velocidad real quedó subestimada y el Sprint 3 llega con sus historias ya implementadas. Con base en la coevaluación (promedio general 4,49/5) y en la Estrella de Mar, el equipo decide mejorar el registro diario del burndown, formalizar los cambios de alcance, adelantar accesibilidad y pruebas exploratorias, cerrar DEF-07, rotar la facilitación y dejar formalmente aceptadas HU05, HU06 y HU08. Estas acciones son verificables en la Entrega de la iteración 3.
+El Sprint 2 cumplió el 100 % de lo comprometido y la revisión entre pares evitó defectos antes del release. El adelanto de 10 SP muestra capacidad, pero también dos debilidades: ese trabajo no se renegoció ni se registró, y la integración se concentró en el último día, lo que dejó el burndown sin uso durante el sprint. Para el Sprint 3 el equipo decide llevar el burndown a diario, formalizar los cambios de alcance, integrar cada HU apenas cumpla la DoD y adelantar accesibilidad y pruebas exploratorias.
 
 **Participantes:** Antonio José De Lavalle Ospino, Diego Felipe Montoya Carpintero, Juan Diego Trujillo Montoya, Leonardo Augusto Mora Salazar.
