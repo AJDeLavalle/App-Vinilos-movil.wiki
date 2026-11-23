@@ -64,6 +64,7 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 
 ## Sprint No.2 - Iteración 2
 ### [Sprint No. 2](./Sprint-No.2-‐-Iteración-No.-2-de-Desarrollo)
+### [Retrospectiva Sprint No. 2](./Retrospectiva-del-Sprint-2-%E2%80%94-Iteraci%C3%B3n-No.-2)
 - [Estrategia de Pruebas — Sprint 2](./Estrategia-de-Pruebas-—-Sprint-2)
 - [Micro‐optimizaciones — Sprint 2](./Micro‐optimizaciones-—-Sprint-2)
 - [Reporte de Perfilamiento — Sprint 2](./Reporte-de-Perfilamiento-—-Sprint-2)
@@ -77,15 +78,15 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 - **Todas las actas de la semana 6:** [Evidencia de reuniones (PDF)](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Evidencia_Reuniones_Semana_6.pdf)
 
 ## Sprint No.3 - Iteración 3
-- **Daily No.1:**[Daily <xx-nov-2026 / Sprint 3>]()
-- **Daily No.2:** [Daily <xx-nov-2026 / Sprint 3>]()
+- **Daily No.1:**[Daily <17-nov-2026 / Sprint 3>](https://github.com/user-attachments/files/35248233/Acta_01_2026-11-17.pdf)
+- **Daily No.2:** [Daily <20-nov-2026 / Sprint 3>](https://github.com/user-attachments/files/35248261/Acta_02_2026-11-20.pdf)
 - **Daily No.3:** [Daily <xx-nov-2026 / Sprint 3>]()
 - **Daily No.4:** [Daily <xx-nov-2026 / Sprint 3>]()
 
 ## Retrospectiva
 - **Inception:** [Retrospectiva Inception](./Retrospectiva-Sprint-No.-0--%E2%80%90-Inception)
 - **Sprint No.1:** [Retrospectiva Sprint No. 1](./Retrospectiva-del-Sprint-1-%E2%80%94-Iteraci%C3%B3n-No.-1)
-- **Sprint No.2:** [Retrospectiva Sprint No. 2]()
+- **Sprint No.2:** [Retrospectiva Sprint No. 2](./Retrospectiva-del-Sprint-2-%E2%80%94-Iteraci%C3%B3n-No.-2)
 - **Sprint No.3:** [Retrospectiva Sprint No. 3]()
 
 
