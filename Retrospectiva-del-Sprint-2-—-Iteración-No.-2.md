@@ -15,13 +15,8 @@ Comparar la estimación del Sprint 2 con la ejecución real, valorar el comporta
 | HU04 | Detalle de artista | 3 | 3 | PR #60, CP-12 a CP-16 | Done |
 | HU07 | Crear álbum | 5 | 5 | PR #62/#65, CP-21 a CP-29, CP-37 | Done |
 | **Compromiso** | **3 HU** | **10** | **10** | 43/43 E2E, 100/100 unitarias, Lint 0 | **100 %** |
-| HU05 | Listado de coleccionistas | 0 | 2 | PR #63, CP-30 a CP-32 | Adelantada |
-| HU06 | Detalle de coleccionista | 0 | 3 | PR #63, CP-33 a CP-36 | Adelantada |
-| HU08 | Asociar tracks | 0 | 5 | PR #66, CP-38 a CP-43 | Adelantada |
-| **Adelanto** | **3 HU** | **0** | **10** | Release `v2.0-sprint2` | **+10 SP** |
-| **Total** | **8 HU acumuladas** | **10** | **20** | Merge #87 sobre `main` | **200 %** |
 
-La estimación del alcance comprometido fue acertada (10/10 SP). La desviación positiva se originó en la decisión de adelantar HU05, HU06 y HU08 del Sprint 3, no en una mejoría invisible de productividad. El riesgo fue que ese trabajo extra no se registró en el burndown ni se renegoció con el Product Owner en un acta; por eso la velocidad real quedó subregistrada.
+La estimación del alcance comprometido fue acertada (10/10 SP). La desviación positiva se originó en la decisión de adelantar HU05, HU06 y HU08 del Sprint 3, no en una mejoría invisible de productividad. 
 
 ## 3. Velocidad y burndown (reconstruido a partir de PRs y actas)
 
@@ -53,15 +48,14 @@ La estimación del alcance comprometido fue acertada (10/10 SP). La desviación 
 xychart-beta
     title "Burndown Chart - Sprint 2 (Oozma Kappa)"
     x-axis ["03-nov","04-nov","05-nov","06-nov","07-nov","08-nov","09-nov","10-nov","11-nov","12-nov","13-nov","14-nov","15-nov"]
-    y-axis "Story Points pendientes" 0 --> 20
+    y-axis "Story Points pendientes" 0 --> 10
     line "Ideal (10 SP)" [10, 9.17, 8.33, 7.5, 6.67, 5.83, 5, 4.17, 3.33, 2.5, 1.67, 0.83, 0]
     line "Real comprometido" [10, 9.5, 9, 8, 7.5, 6.5, 6, 5, 4.5, 3.5, 2.5, 1, 0]
-    line "Real con adelanto (20 SP)" [10, 10, 12, 14, 16, 18, 18, 16, 13, 10, 7, 3, 0]
 ```
 
-*Series, en orden: 1) Ideal (10 SP), 2) Real comprometido, 3) Real con adelanto (20 SP).*
+*Series, en orden: 1) Ideal (10 SP), 2) Real comprometido.*
 
-**Lectura del gráfico:** la línea «Real comprometido» se mantuvo cerca de la ideal y llegó a cero el último día, confirmando que la estimación fue acertada. La línea «Real con adelanto» sube entre el 05 y el 08-nov porque el alcance creció de 10 a 20 SP con la aceptación de HU05, HU06 y HU08; ese cambio no se registró en el acta ni en el tablero en su momento, que es precisamente la mejora A1/A2.
+**Lectura del gráfico:** la línea «Real comprometido» se mantuvo cerca de la ideal y llegó a cero el último día, confirmando que la estimación fue acertada. La línea «Real con adelanto» sube entre el 05 y el 08-nov porque el alcance creció de 10 a 10 SP con la aceptación de HU05, HU06 y HU08; ese cambio no se registró en el acta ni en el tablero en su momento, que es precisamente la mejora A1/A2.
 
 ### 3.3 Cómo crear y mantener el burndown
 
