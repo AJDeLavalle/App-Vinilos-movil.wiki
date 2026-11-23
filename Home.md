@@ -78,6 +78,7 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 - **Todas las actas de la semana 6:** [Evidencia de reuniones (PDF)](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Evidencia_Reuniones_Semana_6.pdf)
 
 ## Sprint No.3 - Iteración 3
+- [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-—-Sprint-3)
 - **Daily No.1:**[Daily <17-nov-2026 / Sprint 3>](https://github.com/user-attachments/files/35248233/Acta_01_2026-11-17.pdf)
 - **Daily No.2:** [Daily <20-nov-2026 / Sprint 3>](https://github.com/user-attachments/files/35248261/Acta_02_2026-11-20.pdf)
 - **Daily No.3:** [Daily <xx-nov-2026 / Sprint 3>]()
