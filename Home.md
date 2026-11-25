@@ -82,7 +82,7 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 - [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-—-Sprint-3)
 - **Daily No.1:**[Daily <17-nov-2026 / Sprint 3>](https://github.com/user-attachments/files/35251584/Acta_01_2026-11-17.pdf)
 - **Daily No.2:** [Daily <20-nov-2026 / Sprint 3>](https://github.com/user-attachments/files/35251593/Acta_02_2026-11-20.pdf)
-- **Daily No.3:** [Daily <xx-nov-2026 / Sprint 3>]()
+- **Daily No.3:** [Daily <24-nov-2026 / Sprint 3>](https://github.com/user-attachments/files/35437817/Acta_03_2026-11-24.pdf)
 - **Daily No.4:** [Daily <xx-nov-2026 / Sprint 3>]()
 
 ## Retrospectiva
