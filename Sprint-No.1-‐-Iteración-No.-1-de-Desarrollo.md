@@ -1,5 +1,3 @@
-# Sprint 1 — Iteración 1 | App Vinilos Móvil
-
 > **Equipo:** Oozma Kappa — Grupo 01  
 > **Producto:** Aplicación móvil nativa Android para Vinilos  
 > **Tecnología:** Kotlin, Jetpack Compose, MVVM, Repository y Service Adapter  
