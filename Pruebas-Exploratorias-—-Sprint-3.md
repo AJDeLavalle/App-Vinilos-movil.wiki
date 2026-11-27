@@ -32,9 +32,9 @@
 | EX01 | EX02 | EX03 | EX04 |
 |---|---|---|---|
 | https://github.com/user-attachments/assets/7cb73e75-3c9e-435a-89ea-d23324d65ea3 | https://github.com/user-attachments/assets/9e482413-60b6-49c5-b0f8-81e9583cf6b7 | https://github.com/user-attachments/assets/f3b5f6fc-948a-469b-8591-a17fab224a41 | https://github.com/user-attachments/assets/1707fab7-ca52-4d05-9d86-83da666ceca3 |
-| EX05 | EX06 | EX07 | EX08 · EX08 |
+| EX05 | EX06 | EX07 | EX08 |
 | https://github.com/user-attachments/assets/dec97599-ca59-4ced-8383-f9c07d18997b | https://github.com/user-attachments/assets/f676505e-0c0a-487b-a35d-4bdda15b0c9b | https://github.com/user-attachments/assets/f4acece3-3651-4009-b91c-47b21c7c56d8 | https://github.com/user-attachments/assets/aca1d5ec-6d53-4a84-a2d7-64f5b7c79a76 |
-| EX08 · EX08b_icono | EX08 · EX08c_icono_real | EX09 | EX10 |
+| EX08b (ícono) | EX08c (ícono real) | EX09 | EX10 |
 | https://github.com/user-attachments/assets/ab05b798-bb9f-4d7d-8f28-8b0d00a12959 | https://github.com/user-attachments/assets/f8e289af-2e98-419f-bf8e-70798b4348d3 | https://github.com/user-attachments/assets/76aeca09-04d7-4bf2-9588-0fcc9c8f37fe | https://github.com/user-attachments/assets/69c8a98e-1f4e-4bf9-a0e4-7080e8ac8005 |
 | EX11 | EX12 | EX13 | EX14 |
 | https://github.com/user-attachments/assets/956a0563-16eb-4e32-8ae4-57c4190db31b | https://github.com/user-attachments/assets/2ddf1d22-5425-44e8-873e-934e0c3f73ea | https://github.com/user-attachments/assets/2d98911f-73eb-4d35-bbee-51fea1ff5125 | https://github.com/user-attachments/assets/05383e3a-4850-4041-872b-a9076fc3286d |
