@@ -1,0 +1,1196 @@
+{
+ "antes": {
+  "repeticiones": 3,
+  "filas": {
+   "arranque": {
+    "arranque_frio_ms": {
+     "mediana": 387.0,
+     "min": 379.0,
+     "max": 687.0,
+     "n": 3
+    },
+    "arranque_caliente_ms": {
+     "mediana": 116.0,
+     "min": 81.0,
+     "max": 121.0,
+     "n": 3
+    }
+   },
+   "HU01": {
+    "pss_mb": {
+     "mediana": 49.9,
+     "min": 49.3,
+     "max": 53.1,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 3.7,
+     "min": 3.7,
+     "max": 3.7,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 45.1,
+     "min": 45.1,
+     "max": 49.5,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 66.0,
+     "min": 63.0,
+     "max": 76.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 54.55,
+     "min": 53.95,
+     "max": 57.14,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 24.0,
+     "min": 21.0,
+     "max": 30.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 46.0,
+     "min": 40.0,
+     "max": 48.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 690.0,
+     "min": 600.0,
+     "max": 820.0,
+     "n": 3
+    }
+   },
+   "HU02": {
+    "pss_mb": {
+     "mediana": 54.9,
+     "min": 54.5,
+     "max": 58.5,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.3,
+     "min": 4.2,
+     "max": 4.3,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 47.0,
+     "min": 47.0,
+     "max": 51.5,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 35.0,
+     "min": 34.0,
+     "max": 36.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 54.29,
+     "min": 50.0,
+     "max": 55.88,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 29.0,
+     "min": 27.0,
+     "max": 31.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 44.0,
+     "min": 38.0,
+     "max": 48.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 410.0,
+     "min": 400.0,
+     "max": 440.0,
+     "n": 3
+    }
+   },
+   "HU03": {
+    "pss_mb": {
+     "mediana": 54.4,
+     "min": 54.0,
+     "max": 58.0,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 3.8,
+     "min": 3.7,
+     "max": 4.0,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 47.5,
+     "min": 47.5,
+     "max": 52.0,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 6.0,
+     "min": 5.0,
+     "max": 6.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 66.67,
+     "min": 40.0,
+     "max": 66.67,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 53.0,
+     "min": 34.0,
+     "max": 125.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 57.0,
+     "min": 44.0,
+     "max": 129.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 130.0,
+     "min": 110.0,
+     "max": 220.0,
+     "n": 3
+    }
+   },
+   "HU04": {
+    "pss_mb": {
+     "mediana": 55.5,
+     "min": 53.9,
+     "max": 57.9,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 3.8,
+     "min": 3.8,
+     "max": 4.1,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 48.2,
+     "min": 47.3,
+     "max": 51.7,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 37.0,
+     "min": 34.0,
+     "max": 37.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 48.65,
+     "min": 43.24,
+     "max": 58.82,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 32.0,
+     "min": 21.0,
+     "max": 36.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 46.0,
+     "min": 32.0,
+     "max": 48.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 380.0,
+     "min": 250.0,
+     "max": 390.0,
+     "n": 3
+    }
+   },
+   "HU05": {
+    "pss_mb": {
+     "mediana": 55.1,
+     "min": 53.4,
+     "max": 57.4,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 3.7,
+     "min": 3.6,
+     "max": 3.9,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 48.2,
+     "min": 47.2,
+     "max": 51.7,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 6.0,
+     "min": 6.0,
+     "max": 6.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 50.0,
+     "min": 50.0,
+     "max": 83.33,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 32.0,
+     "min": 22.0,
+     "max": 34.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 34.0,
+     "min": 32.0,
+     "max": 48.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 110.0,
+     "min": 100.0,
+     "max": 130.0,
+     "n": 3
+    }
+   },
+   "HU06": {
+    "pss_mb": {
+     "mediana": 55.2,
+     "min": 53.7,
+     "max": 57.7,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 3.8,
+     "min": 3.8,
+     "max": 4.0,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 48.2,
+     "min": 47.2,
+     "max": 51.7,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 6.0,
+     "min": 6.0,
+     "max": 6.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 66.67,
+     "min": 66.67,
+     "max": 66.67,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 32.0,
+     "min": 23.0,
+     "max": 32.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 44.0,
+     "min": 32.0,
+     "max": 46.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 100.0,
+     "min": 100.0,
+     "max": 110.0,
+     "n": 3
+    }
+   },
+   "HU07": {
+    "pss_mb": {
+     "mediana": 55.4,
+     "min": 52.9,
+     "max": 55.5,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.5,
+     "min": 4.4,
+     "max": 4.6,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 47.0,
+     "min": 43.5,
+     "max": 47.0,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 28.0,
+     "min": 27.0,
+     "max": 29.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 86.21,
+     "min": 85.19,
+     "max": 89.29,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 32.0,
+     "min": 32.0,
+     "max": 34.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 73.0,
+     "min": 65.0,
+     "max": 77.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 360.0,
+     "min": 350.0,
+     "max": 400.0,
+     "n": 3
+    }
+   },
+   "HU08": {
+    "pss_mb": {
+     "mediana": 49.8,
+     "min": 46.9,
+     "max": 50.0,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.6,
+     "min": 4.6,
+     "max": 4.7,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 41.6,
+     "min": 37.7,
+     "max": 41.7,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 59.0,
+     "min": 55.0,
+     "max": 61.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 60.66,
+     "min": 52.54,
+     "max": 72.73,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 29.0,
+     "min": 25.0,
+     "max": 31.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 48.0,
+     "min": 42.0,
+     "max": 48.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 530.0,
+     "min": 470.0,
+     "max": 600.0,
+     "n": 3
+    }
+   },
+   "vuelta-1": {
+    "pss_mb": {
+     "mediana": 43.2,
+     "min": 42.6,
+     "max": 43.5,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.5,
+     "min": 4.4,
+     "max": 4.6,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 31.9,
+     "min": 31.4,
+     "max": 32.0,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    }
+   },
+   "vuelta-2": {
+    "pss_mb": {
+     "mediana": 43.6,
+     "min": 43.5,
+     "max": 45.3,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.4,
+     "min": 4.4,
+     "max": 4.6,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 31.5,
+     "min": 31.5,
+     "max": 32.7,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    }
+   },
+   "vuelta-3": {
+    "pss_mb": {
+     "mediana": 44.0,
+     "min": 43.6,
+     "max": 44.4,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.4,
+     "min": 4.4,
+     "max": 4.6,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 31.7,
+     "min": 31.4,
+     "max": 31.9,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    }
+   },
+   "vuelta-4": {
+    "pss_mb": {
+     "mediana": 44.0,
+     "min": 43.7,
+     "max": 44.5,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.5,
+     "min": 4.4,
+     "max": 4.6,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 31.5,
+     "min": 31.5,
+     "max": 32.0,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    }
+   },
+   "vuelta-5": {
+    "pss_mb": {
+     "mediana": 44.0,
+     "min": 43.6,
+     "max": 45.7,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.4,
+     "min": 4.4,
+     "max": 4.6,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 31.6,
+     "min": 31.5,
+     "max": 32.8,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    }
+   }
+  }
+ },
+ "despues": {
+  "repeticiones": 3,
+  "filas": {
+   "arranque": {
+    "arranque_frio_ms": {
+     "mediana": 361.0,
+     "min": 353.0,
+     "max": 403.0,
+     "n": 3
+    },
+    "arranque_caliente_ms": {
+     "mediana": 135.0,
+     "min": 99.0,
+     "max": 152.0,
+     "n": 3
+    }
+   },
+   "HU01": {
+    "pss_mb": {
+     "mediana": 47.9,
+     "min": 47.8,
+     "max": 55.9,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 3.5,
+     "min": 3.5,
+     "max": 3.5,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 44.3,
+     "min": 44.3,
+     "max": 53.4,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 66.0,
+     "min": 66.0,
+     "max": 74.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 65.15,
+     "min": 64.86,
+     "max": 66.67,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 28.0,
+     "min": 25.0,
+     "max": 34.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 61.0,
+     "min": 48.0,
+     "max": 65.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 820.0,
+     "min": 790.0,
+     "max": 980.0,
+     "n": 3
+    }
+   },
+   "HU02": {
+    "pss_mb": {
+     "mediana": 53.0,
+     "min": 52.9,
+     "max": 61.1,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.1,
+     "min": 4.1,
+     "max": 4.1,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 46.1,
+     "min": 46.1,
+     "max": 55.1,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 37.0,
+     "min": 34.0,
+     "max": 38.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 47.37,
+     "min": 45.95,
+     "max": 58.82,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 27.0,
+     "min": 26.0,
+     "max": 32.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 44.0,
+     "min": 36.0,
+     "max": 46.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 420.0,
+     "min": 420.0,
+     "max": 440.0,
+     "n": 3
+    }
+   },
+   "HU03": {
+    "pss_mb": {
+     "mediana": 53.7,
+     "min": 53.6,
+     "max": 61.6,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 3.8,
+     "min": 3.8,
+     "max": 3.8,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 47.0,
+     "min": 46.9,
+     "max": 56.0,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 6.0,
+     "min": 5.0,
+     "max": 6.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 60.0,
+     "min": 50.0,
+     "max": 66.67,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 40.0,
+     "min": 34.0,
+     "max": 53.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 61.0,
+     "min": 42.0,
+     "max": 65.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 160.0,
+     "min": 130.0,
+     "max": 160.0,
+     "n": 3
+    }
+   },
+   "HU04": {
+    "pss_mb": {
+     "mediana": 53.4,
+     "min": 53.4,
+     "max": 61.3,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 3.8,
+     "min": 3.8,
+     "max": 3.8,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 47.1,
+     "min": 47.0,
+     "max": 56.1,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 33.0,
+     "min": 32.0,
+     "max": 33.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 60.61,
+     "min": 57.58,
+     "max": 62.5,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 30.0,
+     "min": 28.0,
+     "max": 32.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 44.0,
+     "min": 38.0,
+     "max": 46.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 320.0,
+     "min": 300.0,
+     "max": 360.0,
+     "n": 3
+    }
+   },
+   "HU05": {
+    "pss_mb": {
+     "mediana": 53.1,
+     "min": 53.1,
+     "max": 61.2,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 3.6,
+     "min": 3.6,
+     "max": 3.7,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 47.2,
+     "min": 47.2,
+     "max": 56.2,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 6.0,
+     "min": 4.0,
+     "max": 6.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 66.67,
+     "min": 50.0,
+     "max": 100.0,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 32.0,
+     "min": 31.0,
+     "max": 73.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 44.0,
+     "min": 34.0,
+     "max": 81.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 130.0,
+     "min": 90.0,
+     "max": 350.0,
+     "n": 3
+    }
+   },
+   "HU06": {
+    "pss_mb": {
+     "mediana": 53.1,
+     "min": 53.1,
+     "max": 61.2,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 3.8,
+     "min": 3.7,
+     "max": 3.8,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 47.1,
+     "min": 47.1,
+     "max": 56.2,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 6.0,
+     "min": 6.0,
+     "max": 6.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 66.67,
+     "min": 66.67,
+     "max": 83.33,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 25.0,
+     "min": 25.0,
+     "max": 34.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 40.0,
+     "min": 40.0,
+     "max": 42.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 100.0,
+     "min": 80.0,
+     "max": 110.0,
+     "n": 3
+    }
+   },
+   "HU07": {
+    "pss_mb": {
+     "mediana": 54.7,
+     "min": 54.7,
+     "max": 58.7,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.4,
+     "min": 4.4,
+     "max": 4.5,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 46.7,
+     "min": 46.7,
+     "max": 51.2,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 28.0,
+     "min": 28.0,
+     "max": 28.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 85.71,
+     "min": 85.71,
+     "max": 92.86,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 34.0,
+     "min": 32.0,
+     "max": 36.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 65.0,
+     "min": 65.0,
+     "max": 117.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 370.0,
+     "min": 350.0,
+     "max": 380.0,
+     "n": 3
+    }
+   },
+   "HU08": {
+    "pss_mb": {
+     "mediana": 49.2,
+     "min": 45.5,
+     "max": 49.6,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.6,
+     "min": 4.6,
+     "max": 4.6,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 41.4,
+     "min": 37.0,
+     "max": 41.5,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    },
+    "fotogramas": {
+     "mediana": 54.0,
+     "min": 50.0,
+     "max": 55.0,
+     "n": 3
+    },
+    "tirones_pct": {
+     "mediana": 75.93,
+     "min": 74.55,
+     "max": 86.0,
+     "n": 3
+    },
+    "p50_ms": {
+     "mediana": 34.0,
+     "min": 23.0,
+     "max": 42.0,
+     "n": 3
+    },
+    "p90_ms": {
+     "mediana": 69.0,
+     "min": 65.0,
+     "max": 85.0,
+     "n": 3
+    },
+    "cpu_ms": {
+     "mediana": 600.0,
+     "min": 440.0,
+     "max": 790.0,
+     "n": 3
+    }
+   },
+   "vuelta-1": {
+    "pss_mb": {
+     "mediana": 42.4,
+     "min": 39.4,
+     "max": 43.0,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.4,
+     "min": 4.4,
+     "max": 4.5,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 31.2,
+     "min": 27.3,
+     "max": 31.8,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    }
+   },
+   "vuelta-2": {
+    "pss_mb": {
+     "mediana": 43.1,
+     "min": 39.7,
+     "max": 43.5,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.5,
+     "min": 4.4,
+     "max": 4.5,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 31.4,
+     "min": 27.1,
+     "max": 31.5,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    }
+   },
+   "vuelta-3": {
+    "pss_mb": {
+     "mediana": 43.1,
+     "min": 39.7,
+     "max": 44.0,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.4,
+     "min": 4.4,
+     "max": 4.4,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 31.3,
+     "min": 27.0,
+     "max": 31.7,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    }
+   },
+   "vuelta-4": {
+    "pss_mb": {
+     "mediana": 43.5,
+     "min": 40.0,
+     "max": 44.4,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.4,
+     "min": 4.4,
+     "max": 4.5,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 31.5,
+     "min": 26.9,
+     "max": 31.7,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    }
+   },
+   "vuelta-5": {
+    "pss_mb": {
+     "mediana": 39.8,
+     "min": 39.6,
+     "max": 43.7,
+     "n": 3
+    },
+    "java_heap_mb": {
+     "mediana": 4.4,
+     "min": 4.4,
+     "max": 4.4,
+     "n": 3
+    },
+    "native_heap_mb": {
+     "mediana": 26.9,
+     "min": 26.6,
+     "max": 31.6,
+     "n": 3
+    },
+    "graficos_mb": {
+     "mediana": 0.0,
+     "min": 0.0,
+     "max": 0.0,
+     "n": 3
+    }
+   }
+  }
+ }
+}

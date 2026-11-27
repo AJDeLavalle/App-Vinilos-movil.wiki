@@ -1,0 +1,9 @@
+etiqueta,dispositivo,api,hu,pss_mb,java_heap_mb,native_heap_mb,graficos_mb,fotogramas,tirones_pct,p50_ms,p90_ms,cpu_ms,arranque_frio_ms,arranque_caliente_ms
+antes,Android SDK built for arm64,29,HU01,45.1,3.0,41.0,0.0,161,96.27,31,40,3360,,
+antes,Android SDK built for arm64,29,HU02,44.7,3.5,41.7,0.0,99,94.95,29,44,2000,,
+antes,Android SDK built for arm64,29,HU03,43.6,3.1,42.6,0.0,5,100.00,20,32,230,,
+antes,Android SDK built for arm64,29,HU04,44.9,3.2,43.2,0.0,99,93.94,31,42,1870,,
+antes,Android SDK built for arm64,29,HU05,43.9,3.0,43.2,0.0,6,83.33,25,32,160,,
+antes,Android SDK built for arm64,29,HU06,45.4,3.1,43.2,0.0,6,66.67,27,31,230,,
+antes,Android SDK built for arm64,29,HU07,48.4,3.7,38.8,0.0,76,90.79,25,36,1560,,
+antes,Android SDK built for arm64,29,HU08,46.8,3.9,37.2,0.0,122,88.52,27,40,2170,,

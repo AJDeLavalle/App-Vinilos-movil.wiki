@@ -37,6 +37,12 @@ Reportes: [JUnit API 37](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-
 | Contraste de color | Prueba unitaria `ColorContrastTest` sobre las paletas clara y oscura (4,5:1 en los pares de texto y fondo evaluados), agregada en [PR #105](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/105) | [Estrategia de Pruebas — Sprint 3, sección 6](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3) |
 | Objetivos táctiles de 48 dp | Constante `MinTouchTarget = 48.dp` y aserciones `assertHeightIsAtLeast(48.dp)` en `AccessibilitySemanticsTest` ([PR #105](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/105)) | [Chequeos automáticos de accesibilidad — Sprint 3](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3) |
 
+## Desempeño
+
+| Revisión | Resultado | Detalle |
+|---|---|---|
+| Perfilamiento de las 8 HU en API 22, 29 y 37 (antes y después del Sprint 3, 3 rondas, mediana) | Sin fugas de memoria ni regresiones grandes; arranque en frío −7 % en API 29 y 37. En API 29 la memoria sube 3–10 % porque las portadas de Wikimedia ahora sí cargan (DEF-07) | [Reporte de Perfilamiento — Sprint 3](./Reporte-de-Perfilamiento-%E2%80%94-Sprint-3) |
+
 ## Defectos del sprint
 
 Todos quedan abiertos como pendientes; ninguno es bloqueante ni de severidad alta.

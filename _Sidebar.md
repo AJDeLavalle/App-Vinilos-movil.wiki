@@ -13,6 +13,7 @@
 - [Chequeos automáticos de accesibilidad](Chequeos-Automaticos-de-Accesibilidad-—-Sprint-3)
 - [Accessibility Scanner](Accessibility-Scanner-—-Sprint-3)
 - [Reporte de Accesibilidad](Reporte-de-Accesibilidad-—-Sprint-3)
+- [Reporte de Perfilamiento](Reporte-de-Perfilamiento-—-Sprint-3)
 
 **Referencia del proyecto**
 - [Visión del Proyecto](Vision-del-Proyecto)

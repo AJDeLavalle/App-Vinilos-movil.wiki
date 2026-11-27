@@ -1,0 +1,9 @@
+etiqueta,dispositivo,api,hu,pss_mb,java_heap_mb,native_heap_mb,graficos_mb,fotogramas,tirones_pct,p50_ms,p90_ms,cpu_ms,arranque_frio_ms,arranque_caliente_ms
+despues,sdk_gphone64_arm64,37,HU01,51.9,3.5,48.8,0.0,69,21.74,19,34,670,,
+despues,sdk_gphone64_arm64,37,HU02,57.2,4.1,50.6,0.0,38,28.95,23,34,420,,
+despues,sdk_gphone64_arm64,37,HU03,57.6,3.9,51.5,0.0,6,33.33,29,36,130,,
+despues,sdk_gphone64_arm64,37,HU04,57.6,3.8,51.6,0.0,36,25.00,21,29,340,,
+despues,sdk_gphone64_arm64,37,HU05,53.0,3.7,47.1,0.0,6,50.00,19,28,90,,
+despues,sdk_gphone64_arm64,37,HU06,53.2,3.8,47.1,0.0,6,50.00,26,31,100,,
+despues,sdk_gphone64_arm64,37,HU07,46.7,4.5,37.6,0.0,28,50.00,28,48,380,,
+despues,sdk_gphone64_arm64,37,HU08,37.0,4.6,27.8,0.0,54,42.59,21,34,440,,

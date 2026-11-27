@@ -1,0 +1,12 @@
+api22 antes r1 inicio 00:22:16 carga: 3.04 5.28 6.89
+api22 antes r1 fin exit 0 00:27:59 carga: 8.31 6.30 6.82
+api22 despues r1 inicio 00:27:59 carga: 8.31 6.30 6.82
+api22 despues r1 fin exit 0 00:33:43 carga: 5.32 6.20 6.71
+api22 antes r2 inicio 00:33:43 carga: 5.32 6.20 6.71
+api22 antes r2 fin exit 0 00:39:30 carga: 8.49 7.91 7.33
+api22 despues r2 inicio 00:39:30 carga: 8.49 7.91 7.33
+api22 despues r2 fin exit 0 00:45:12 carga: 5.09 6.37 6.81
+api22 antes r3 inicio 00:45:12 carga: 5.09 6.37 6.81
+api22 antes r3 fin exit 0 00:50:54 carga: 11.38 9.92 8.25
+api22 despues r3 inicio 00:50:54 carga: 11.38 9.92 8.25
+api22 despues r3 fin exit 0 00:56:38 carga: 15.12 13.64 10.59

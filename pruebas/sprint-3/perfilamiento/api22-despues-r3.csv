@@ -1,0 +1,15 @@
+etiqueta,dispositivo,api,hu,pss_mb,java_heap_mb,native_heap_mb,graficos_mb,fotogramas,tirones_pct,p50_ms,p90_ms,cpu_ms,arranque_frio_ms,arranque_caliente_ms
+despues,Android SDK built for arm64,22,arranque,,,,,,,,,,251,63
+despues,Android SDK built for arm64,22,HU01,,7.3,16.1,,,,,,490,,
+despues,Android SDK built for arm64,22,HU02,,6.1,16.6,,,,,,250,,
+despues,Android SDK built for arm64,22,HU03,,7.4,16.7,,,,,,40,,
+despues,Android SDK built for arm64,22,HU04,,8.2,16.6,,,,,,240,,
+despues,Android SDK built for arm64,22,HU05,,6.9,16.6,,,,,,40,,
+despues,Android SDK built for arm64,22,HU06,,7.6,16.7,,,,,,60,,
+despues,Android SDK built for arm64,22,HU07,,9.0,17.1,,,,,,270,,
+despues,Android SDK built for arm64,22,HU08,,7.2,17.2,,,,,,350,,
+despues,Android SDK built for arm64,22,vuelta-1,,9.0,17.0,,,,,,,,
+despues,Android SDK built for arm64,22,vuelta-2,,10.4,17.2,,,,,,,,
+despues,Android SDK built for arm64,22,vuelta-3,,10.5,17.2,,,,,,,,
+despues,Android SDK built for arm64,22,vuelta-4,,10.4,17.2,,,,,,,,
+despues,Android SDK built for arm64,22,vuelta-5,,10.4,17.1,,,,,,,,

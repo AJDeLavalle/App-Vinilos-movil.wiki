@@ -1,0 +1,50 @@
+Applications Memory Usage (in Kilobytes):
+Uptime: 31099166 Realtime: 31099166
+
+** MEMINFO in pid 18357 [co.edu.uniandes.vinilos] **
+                   Pss  Private  Private     Swap     Heap     Heap     Heap
+                 Total    Dirty    Clean    Dirty     Size    Alloc     Free
+                ------   ------   ------   ------   ------   ------   ------
+  Native Heap    15190    15068        0        0    40440    33844     6595
+  Dalvik Heap     3845     3752        0        0     5960     2980     2980
+ Dalvik Other     1788     1780        0        0                           
+        Stack      132      132        0        0                           
+       Ashmem       25       20        0        0                           
+    Other dev       16        0       16        0                           
+     .so mmap     2940      168      132        0                           
+    .jar mmap     1493        0       16        0                           
+    .apk mmap      937        0        0        0                           
+    .ttf mmap      195        0        0        0                           
+    .dex mmap     2913        4     2908        0                           
+    .oat mmap      937        0        0        0                           
+    .art mmap     1699     1092        4        0                           
+   Other mmap      285       84        0        0                           
+      Unknown     1363     1328        0        0                           
+        TOTAL    33758    23428     3076        0    46400    36824     9575
+ 
+ App Summary
+                       Pss(KB)
+                        ------
+           Java Heap:     4848
+         Native Heap:    15068
+                Code:     3228
+               Stack:      132
+            Graphics:        0
+       Private Other:     3228
+              System:     7254
+ 
+               TOTAL:    33758      TOTAL SWAP (KB):        0
+ 
+ Objects
+               Views:        7         ViewRootImpl:        1
+         AppContexts:        5           Activities:        1
+              Assets:        2        AssetManagers:        0
+       Local Binders:       10        Proxy Binders:       30
+       Parcel memory:        3         Parcel count:       12
+    Death Recipients:        0      OpenSSL Sockets:        4
+            WebViews:        0
+ 
+ SQL
+         MEMORY_USED:        0
+  PAGECACHE_OVERFLOW:        0          MALLOC_SIZE:        0
+ 
