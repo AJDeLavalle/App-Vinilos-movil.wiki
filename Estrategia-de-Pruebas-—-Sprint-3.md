@@ -150,6 +150,7 @@ Cada caso registra precondición, pasos, resultado esperado, resultado obtenido 
 | Contraste | Accessibility Scanner | 4,5:1 para texto normal y 3:1 para texto grande |
 | Lector de pantalla | Recorrido de las 8 HU con TalkBack | Cada flujo se completa sin ver la pantalla; el orden de lectura es lógico |
 | Escala de fuente | Tamaño de fuente del sistema al máximo | Sin textos cortados ni superpuestos |
+| Chequeos automáticos | ATF activado en las pruebas E2E y en una suite que recorre las 8 pantallas en todos sus estados (API ≥ 34) | Ningún resultado de severidad error; resultados en [Chequeos automáticos de accesibilidad — Sprint 3](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3) |
 
 Los resultados y las capturas del Accessibility Scanner (antes y después de las correcciones) se publican en el reporte de accesibilidad de la wiki.
 
