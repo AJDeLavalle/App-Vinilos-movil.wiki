@@ -1,4 +1,4 @@
-> **Estado:** Sprint 2. Refleja el código de la rama `develop` con las historias de las iteraciones 1 y 2 (HU01 catálogo, HU02 detalle de álbum, HU03 listado de artistas, HU04 detalle de artista y HU07 crear álbum) y las adelantadas del Sprint 3 (HU05 listado de coleccionistas, HU06 detalle de coleccionista y HU08 asociar tracks a un álbum).
+> **Estado:** Sprint 3 (versión final). Refleja el código de la rama `develop` con las 8 historias del MVP (HU01 catálogo, HU02 detalle de álbum, HU03 listado de artistas, HU04 detalle de artista, HU05 listado de coleccionistas, HU06 detalle de coleccionista, HU07 crear álbum y HU08 asociar tracks a un álbum).
 
 ## 1. Contexto
 
@@ -513,10 +513,22 @@ classDiagram
 4. El estado `Submission` pasa por `Sending` (botón deshabilitado), `Saved` o `Failed`. Un segundo toque no repite el envío (DEF-03).
 5. El repositorio invalida las cachés de catálogo, artistas y coleccionistas. Al volver, el catálogo se recarga con `refresh()`, sin pasar por `Loading` (DEF-04).
 
-### Flujo de HU05, HU06 y HU08 (adelantadas del Sprint 3)
+### Flujo de HU05, HU06 y HU08
 
 - **HU05 y HU06:** `CollectorListScreen` pide `GET /collectors`. El detalle pide el coleccionista y sus álbumes (`/collectors/{id}/albums`) en paralelo; si no tiene colección, ignora esa respuesta. Desde el detalle se abre un artista favorito o un álbum de la colección.
 - **HU08:** el detalle de álbum tiene "+ Asociar track". `AssociateTrackScreen` valida nombre y duración (`m:ss` o `mm:ss`) y hace `POST /albums/{id}/tracks`. Al guardar, invalida el detalle de ese álbum y el catálogo, y el detalle se recarga con `refresh()`.
+
+### Ajustes del Sprint 3
+
+El Sprint 3 no agregó componentes nuevos. Los cambios técnicos fueron estos:
+
+| Ajuste | Qué cambió | PR |
+|---|---|---|
+| Semántica de accesibilidad | Las 8 pantallas usan `contentDescription`, `heading()`, `mergeDescendants`, `onClickLabel`, `liveRegion` y `Role.Button`, y los objetivos táctiles miden al menos 48 dp (`MinTouchTarget`). | [#105](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/105) |
+| User-Agent para Wikimedia (DEF-07) | Un `UserAgentInterceptor` pone el User-Agent de la app en el `OkHttpClient` compartido; Wikimedia respondía 403 al User-Agent por defecto de OkHttp. | [#103](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/103) |
+| Barra inferior con fuente al 200 % | La barra limita la escala de fuente de sus etiquetas (`MAX_NAV_LABEL_FONT_SCALE`) para no partir «Coleccionistas». | [#113](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/113) |
+| `testTag` como `resource-id` | `Modifier.exposeTestTagsAsResourceId()` expone los `testTag` a uiautomator y Firebase Robo. | [#112](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/112) |
+| Ruta de arranque `start_route` | `MainActivity` abre una pantalla interna con el extra `start_route`, solo cuando `BuildConfig.DEBUG` es verdadero; sirve para el Monkey mejorado. | [#106](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/106) |
 
 ## 6. Modelo de datos
 
@@ -607,7 +619,7 @@ classDiagram
 | `Performer` | `Performer` | Parcial: `id`, `name` e `image`, para el intérprete del álbum y los favoritos del coleccionista. |
 | `Band`, `Musician` | `Artist` con `ArtistType` | HU03 y HU04. `date` es la fecha de nacimiento (músico) o de creación (banda). |
 | `Prize`, `PerformerPrize` | `ArtistPrize` | HU04. El backend entrega las premiaciones dentro del artista y el nombre del premio en `/prizes`; el adapter las une. |
-| `Collector` | `Collector` | HU05 y HU06 (adelantadas). Los favoritos son `favoritePerformers`. |
+| `Collector` | `Collector` | HU05 y HU06. Los favoritos son `favoritePerformers`. |
 | `CollectorAlbum` | — (se usa el `Album` de cada registro) | HU06. Precio y estado del álbum aún no se muestran. |
 
 Cada nueva historia sigue el mismo esquema: un DTO y su `toDomain()` en `data.remote`, un modelo en `domain.model`, una interfaz de repositorio en `domain.repository` con su implementación en `data.repository`, y un ViewModel con su pantalla en `ui`.
@@ -635,4 +647,4 @@ Cada nueva historia sigue el mismo esquema: un DTO y su `toDomain()` en `data.re
 |--------|--------|
 | 1 | Diagramas de componentes, paquetes y clases de HU01/HU02; modelo de datos del backend y su cobertura en la app |
 | 2 | Diagramas de componentes, paquetes y clases ampliados a HU01 a HU08 (artistas, crear álbum, coleccionistas, asociar tracks); `data.cache.MemoryCache`; un solo cliente HTTP; backend de producción en Heroku; modelo de datos y decisiones actualizados |
-| 3 | Versión final |
+| 3 | Versión final; ajustes de accesibilidad, DEF-07 y ganchos de prueba (sección «Ajustes del Sprint 3») |
