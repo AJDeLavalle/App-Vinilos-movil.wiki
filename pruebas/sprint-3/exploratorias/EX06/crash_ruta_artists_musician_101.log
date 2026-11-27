@@ -1,0 +1,4 @@
+11-26 20:37:06.720 26107 26107 E AndroidRuntime: FATAL EXCEPTION: main
+11-26 20:37:06.720 26107 26107 E AndroidRuntime: java.lang.IllegalArgumentException: No enum constant co.edu.uniandes.vinilos.domain.model.ArtistType.musician
+11-26 20:37:06.720 26107 26107 E AndroidRuntime: 	at co.edu.uniandes.vinilos.ui.artists.ArtistDetailViewModel.<init>(ArtistDetailViewModel.kt:35)
+11-26 20:37:06.720 26107 26107 E AndroidRuntime: 	at co.edu.uniandes.vinilos.ui.artists.ArtistDetailViewModel$Companion.factory$lambda$1$lambda$0(ArtistDetailViewModel.kt:62)

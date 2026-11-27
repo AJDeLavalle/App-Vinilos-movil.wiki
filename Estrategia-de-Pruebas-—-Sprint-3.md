@@ -23,7 +23,7 @@ Las HU05, HU06 y HU08 se implementaron en el Sprint 2. En este sprint solo se ve
 | Reconocimiento aleatorio | Robustez ante eventos aleatorios (toques, gestos, rotación, teclas del sistema) | Monkey de Android (`adb shell monkey`) | JT | **Nueva** |
 | Reconocimiento aleatorio dirigido | Que el Monkey pase por las 8 pantallas, también las que no alcanza solo | Monkey mejorado: `adb shell am start` + ráfagas de Monkey | JT | **Nueva** (técnica adicional) |
 | Reconocimiento por exploración sistemática | Recorrido automático de todas las pantallas alcanzables | Firebase Test Lab, prueba Robo | JT | **Nueva** |
-| Exploratoria manual | 20 casos guiados por la matriz de la sección 5.6 | APK release y backend real | JT | **Nueva** |
+| Exploratoria asistida por agente | 20 casos guiados por la matriz de la sección 5.6 | Agente de IA que maneja el emulador por `adb`; APK debug y backend local | JT | **Nueva** |
 | Accesibilidad | Etiquetas, tamaño de objetivos táctiles, contraste, lector de pantalla, escala de fuente | Accessibility Scanner, TalkBack, checklist | AJ | **Nueva** |
 | Desempeño | Memoria, arranque, fluidez y CPU por HU | Android Studio Profiler y `docs/desempeno/perfilar-hu.sh` | LM | Se mide en dispositivos físicos |
 | Análisis estático | Defectos de calidad y compatibilidad con API 22 | Android Lint (`checkAllWarnings`, `abortOnError`) | Quien abre el PR | Se mantiene |
@@ -130,7 +130,7 @@ Detalle por semilla y por pantalla, con la salida completa de Monkey y el logcat
 - **Criterio de éxito:** sin crashes y con las 8 pantallas principales visitadas. Las pantallas no alcanzadas se cubren con la exploración manual.
 - **Resultados:** 3 corridas (sin guion, con datos y con guion) en un teléfono físico con Android 8.1 y un virtual con Android 17, sin crashes de la app: [Resultados de Robo — Sprint 3](./Resultados-de-Robo-%E2%80%94-Sprint-3).
 
-### 5.6 Exploración manual (20 casos)
+### 5.6 Exploración asistida por agente (20 casos)
 
 Una matriz de 20 casos que combina las 8 HU con situaciones que las pruebas automatizadas no cubren:
 - Pérdida y recuperación de la red a mitad de un flujo.
@@ -140,6 +140,7 @@ Una matriz de 20 casos que combina las 8 HU con situaciones que las pruebas auto
 - Doble toque en botones de navegación y de guardar.
 
 Cada caso registra precondición, pasos, resultado esperado, resultado obtenido y evidencia.
+- **Ejecución:** un agente de IA diseñó y ejecutó los 20 casos manejando el emulador por `adb` como lo haría una persona, con video de cada caso. Resultados y fallos: [Pruebas Exploratorias — Sprint 3](./Pruebas-Exploratorias-%E2%80%94-Sprint-3).
 
 ## 6. Revisión de accesibilidad
 
