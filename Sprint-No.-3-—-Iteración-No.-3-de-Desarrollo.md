@@ -3,6 +3,20 @@
 **Product Owner:** Antonio José De Lavalle · **Scrum Master:** Leonardo Augusto Mora  
 **Developers:** Diego Felipe Montoya, Juan Diego Trujillo
 
+## Índice de la entrega (rúbrica)
+
+| Elemento de la rúbrica | Dónde está |
+|---|---|
+| Arquitectura del sistema | [Arquitectura del Sistema](./Arquitectura-del-Sistema) |
+| Estrategia de pruebas | [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3) |
+| Resultados de pruebas | [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3) |
+| Retrospectiva del Sprint 2 (estimación y velocidad) | [Retrospectiva del Sprint 2](./Retrospectiva-del-Sprint-2-%E2%80%94-Iteraci%C3%B3n-No.-2) |
+| Micro-optimizaciones (memoria y ANR) | [Micro-optimizaciones — Sprint 2](./Micro%E2%80%90optimizaciones-%E2%80%94-Sprint-2) |
+| Reporte de perfilamiento | [Reporte de Perfilamiento — Sprint 3](./Reporte-de-Perfilamiento-%E2%80%94-Sprint-3) |
+| Reporte de accesibilidad | [Reporte de Accesibilidad — Sprint 3](./Reporte-de-Accesibilidad-%E2%80%94-Sprint-3) |
+| Actas, semana 7 | [17-nov](https://github.com/user-attachments/files/35251584/Acta_01_2026-11-17.pdf) · [20-nov](https://github.com/user-attachments/files/35251593/Acta_02_2026-11-20.pdf) |
+| Actas, semana 8 | [24-nov](https://github.com/user-attachments/files/35437817/Acta_03_2026-11-24.pdf) · [26-nov](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S3_04_2026-11-26.pdf) |
+
 ## 1. Sprint Goal
 
 > Cerrar el MVP con evidencia verificable: aceptar formalmente las HU05, HU06 y HU08, ejecutar la regresión completa de las 8 HU, incorporar pruebas de reconocimiento y exploración sistemática, revisar accesibilidad, medir desempeño en dispositivos físicos, mitigar DEF-07 y entregar el APK final —sin rehacer historias ya implementadas.
@@ -21,18 +35,18 @@
 
 | Tarea | Descripción | HU | SP | Responsable |
 |---|---|---|:--:|---|
-| T22/T23 | Cierre y aceptación del listado de coleccionistas (CP-30…CP-32) | HU05 | 2 | `juan-trimo` |
+| T22/T23 | Cierre y aceptación del listado de coleccionistas (CP-30…CP-32) | HU05 | 2 | `juan-trumo` |
 | T24 | Cierre y aceptación del detalle de coleccionista (CP-33…CP-36) | HU06 | 2 | `AJDeLavalle` |
-| T25/T26 | Cierre y aceptación de asociar tracks (CP-38…CP-43, DEF-04…DEF-06) | HU08 | 2 | `diegomotoca` |
-| T28 | Pruebas aleatorias y exploración sistemática (20 casos) | Transversal | 3 | `juan-trimo` |
+| T25/T26 | Cierre y aceptación de asociar tracks (CP-38…CP-43, DEF-04…DEF-06) | HU08 | 2 | `diegomontoca` |
+| T28 | Pruebas aleatorias y exploración sistemática (20 casos) | Transversal | 3 | `juan-trumo` |
 | T29 | Revisión de accesibilidad (48 dp, contraste, TalkBack) | Transversal | 2 | `AJDeLavalle` |
 | T30 | Desempeño final, APK final y documentación | Transversal | 3 | `Augustomoras` |
-| DEF-07 | Mitigación/cierre de imágenes 403 | Transversal | 1 | `diegomotoca` |
+| DEF-07 | Mitigación/cierre de imágenes 403 | Transversal | 1 | `diegomontoca` |
 | **Total** | | | **15** | |
 
 ## 4. Definition of Done
 
-Criterios de aceptación de HU01…HU08; PR aprobado por otro integrante; **43/43 E2E + 100/100 unitarias** en API 22, 29, 37 y dispositivo físico; Lint 0; defectos como issues; wiki actualizada; APK release etiquetado sobre `main`; cuatro actas.
+Criterios de aceptación de HU01…HU08; PR aprobado por otro integrante; **77 E2E (43 base + 34 nuevas) + 105 unitarias** en API 22, 29, 37 y dispositivo físico; Lint 0; defectos como issues; wiki actualizada; APK release etiquetado sobre `main`; cuatro actas.
 
 ## 5. Burndown y velocidad
 
@@ -65,17 +79,17 @@ xychart-beta
 
 ## 6. Arquitectura
 
-Se conserva **MVVM + Repository + Service Adapter + MemoryCache + AppContainer**, documentado en `Arquitectura-del-Sistema`. No hay nuevos componentes: solo semántica de accesibilidad, fallback de imagen para DEF-07 y build final.
+Se conserva **MVVM + Repository + Service Adapter + MemoryCache + AppContainer**, documentado en [Arquitectura del Sistema](./Arquitectura-del-Sistema). No hay nuevos componentes: solo semántica de accesibilidad, fallback de imagen para DEF-07 y build final.
 
 ## 7. Estrategia de pruebas
 
 | Tipo | Herramienta | Responsable |
 |---|---|---|
 | Unitaria e integración HTTP | JUnit, MockWebServer | Quien abre el PR |
-| E2E de 8 HU | Espresso + Compose UI Test, 43 casos | JT, AJ, DM |
+| E2E de 8 HU | Espresso + Compose UI Test, 77 casos (43 base + 34 nuevas) | JT, AJ, DM |
 | Aleatoria | Monkey, 3 semillas × 5.000 eventos | JT |
 | Sistemática | Firebase Test Lab — Robo | JT |
-| Exploratoria | 20 casos | JT, DM |
+| Exploratoria | 20 casos, exploración asistida por agente en emulador API 29 | JT |
 | Accesibilidad | Accessibility Scanner, TalkBack | AJ |
 | Desempeño | Profiler, 3 físicos, 2 cortes | LM |
 | Estático | Android Lint | Quien abre el PR |
@@ -84,12 +98,12 @@ Sin daños colaterales: regresión completa en cada PR, API 22/29/37 + físico, 
 
 ## 8. Ceremonias
 
-| Fecha | Acta | Facilitador |
-|---|---|---|
-| 17-nov | Acta 01 | Leonardo |
-| 20-nov | Acta 02 | Diego |
-| 24-nov | Acta 03 | Juan |
-| 27-nov | Acta 04 | Antonio |
+| Semana | Fecha | Acta | Facilitador |
+|---|---|---|---|
+| 7 | 17-nov | [Acta 01](https://github.com/user-attachments/files/35251584/Acta_01_2026-11-17.pdf) | Leonardo |
+| 7 | 20-nov | [Acta 02](https://github.com/user-attachments/files/35251593/Acta_02_2026-11-20.pdf) | Diego |
+| 8 | 24-nov | [Acta 03](https://github.com/user-attachments/files/35437817/Acta_03_2026-11-24.pdf) | Juan |
+| 8 | 26-nov | [Acta 04](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S3_04_2026-11-26.pdf) | Antonio |
 
 ## 9. Trazabilidad de la rúbrica
 
@@ -98,5 +112,5 @@ Sin daños colaterales: regresión completa en cada PR, API 22/29/37 + físico, 
 | Prácticas ágiles | 8 | Retrospectiva, coevaluación, planning, 4 actas, tablero, burndown |
 | Documentación | 12 | Wiki, arquitectura, estrategia, reportes, README, actas |
 | Diseño y construcción | 48 | 8 HU, wireframe Figma, implementación MVVM, APK |
-| Calidad | 32 | 100/100 unitarias, 43/43 E2E, Monkey/Robo, accesibilidad, desempeño, defectos |
+| Calidad | 32 | 105 unitarias, 77 E2E (43 base + 34 nuevas), Monkey/Robo, accesibilidad, desempeño, defectos |
 | **Total** | **100** | Entrega de la iteración 3 |
