@@ -21,8 +21,9 @@ Las HU05, HU06 y HU08 se implementaron en el Sprint 2. En este sprint solo se ve
 | Unitaria e integración HTTP | ViewModels, validaciones, caché y contrato REST | JUnit, coroutines-test, MockWebServer | Quien abre el PR | Se mantiene |
 | UI / E2E automatizada | Flujos de las 8 HU, estados vacío, error y carga | Espresso y Compose UI Test (43 casos) | JT, AJ, DM | Se ejecuta en un dispositivo físico además de los emuladores |
 | Reconocimiento aleatorio | Robustez ante eventos aleatorios (toques, gestos, rotación, teclas del sistema) | Monkey de Android (`adb shell monkey`) | JT | **Nueva** |
+| Reconocimiento aleatorio dirigido | Que el Monkey pase por las 8 pantallas, también las que no alcanza solo | Monkey mejorado: `adb shell am start` + ráfagas de Monkey | JT | **Nueva** (técnica adicional) |
 | Reconocimiento por exploración sistemática | Recorrido automático de todas las pantallas alcanzables | Firebase Test Lab, prueba Robo | JT | **Nueva** |
-| Exploratoria manual | 20 casos guiados por la matriz de la sección 5.3 | APK release y backend real | JT | **Nueva** |
+| Exploratoria manual | 20 casos guiados por la matriz de la sección 5.6 | APK release y backend real | JT | **Nueva** |
 | Accesibilidad | Etiquetas, tamaño de objetivos táctiles, contraste, lector de pantalla, escala de fuente | Accessibility Scanner, TalkBack, checklist | AJ | **Nueva** |
 | Desempeño | Memoria, arranque, fluidez y CPU por HU | Android Studio Profiler y `docs/desempeno/perfilar-hu.sh` | LM | Se mide en dispositivos físicos |
 | Análisis estático | Defectos de calidad y compatibilidad con API 22 | Android Lint (`checkAllWarnings`, `abortOnError`) | Quien abre el PR | Se mantiene |
@@ -64,24 +65,71 @@ Los dispositivos físicos y Firebase Test Lab usan el APK release contra Heroku,
 
 ### 5.1 Aleatorias con Monkey
 
+Script: [`docs/pruebas/sprint-3/monkey/monkey.sh`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/pruebas/sprint-3/monkey/monkey.sh). Por cada semilla limpia los datos de la app (`pm clear`) y corre:
+
 ```bash
 adb shell monkey -p co.edu.uniandes.vinilos -s <semilla> --throttle 200 \
-  --pct-touch 50 --pct-motion 20 --pct-nav 10 --pct-majornav 10 --pct-syskeys 5 --pct-rotation 5 \
-  -v -v 5000 > docs/pruebas/sprint-3/monkey/monkey-<semilla>.txt
+  --pct-touch 55 --pct-motion 20 --pct-nav 10 --pct-majornav 10 --pct-syskeys 0 --pct-rotation 5 \
+  -v -v 5000
 ```
 
-- **Corridas:** 3 semillas distintas × 5.000 eventos en el emulador API 37 y en un dispositivo físico.
+- **Corridas:** 3 semillas fijas (9401, 9402 y 9403) × 5.000 eventos.
 - **Semilla registrada:** permite repetir exactamente la secuencia que produjo una falla.
-- **Falla:** cualquier `CRASH` o `ANR` en el registro de Monkey. Cada falla se reproduce con la misma semilla y se reporta como issue.
+- **Falla:** cualquier `CRASH` o `ANR`, detectado en la salida de Monkey y en logcat. Cada falla se reproduce con la misma semilla y se reporta como issue.
+- **Teclas del sistema en 0 %:** con `--pct-syskeys` Monkey pulsa Inicio y sale de la app, y gasta la corrida fuera de ella.
 
-### 5.2 Exploración sistemática con Firebase Test Lab (Robo)
+### 5.2 Monkey mejorado (técnica adicional)
+
+El Monkey se queda dando vueltas en las pantallas que alcanza y nunca llega a algunas: en nuestras corridas, ninguna semilla abrió **Crear álbum (HU07)**. El Monkey mejorado ([`monkey-mejorado.sh`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/pruebas/sprint-3/monkey/monkey-mejorado.sh)) abre a la fuerza cada una de las 8 pantallas y en cada una lanza una ráfaga de Monkey:
+
+```bash
+adb shell am start -n co.edu.uniandes.vinilos/.MainActivity --es start_route <ruta>
+adb shell monkey -p co.edu.uniandes.vinilos -s <semilla> --throttle 200 ... -v -v 625
+```
+
+- Por semilla: 8 pantallas × 625 eventos = 5.000 eventos, igual que el Monkey normal.
+- El extra `start_route` y el registro de pantallas visitadas (etiqueta `VinilosNav` en logcat) solo existen en el APK debug. En release no cambia nada.
+
+### 5.3 Resultados (emulador API 29, Android 10)
+
+Sin crashes ni ANR en las 6 corridas de 5.000 eventos. Pantallas visitadas por las 3 semillas:
+
+| Pantalla | Monkey | Monkey mejorado |
+|---|---|---|
+| HU01 Catálogo de álbumes | 3/3 | 3/3 |
+| HU02 Detalle de álbum | 3/3 | 3/3 |
+| HU03 Listado de artistas | 3/3 | 3/3 |
+| HU04 Detalle de artista | 3/3 | 3/3 |
+| HU05 Listado de coleccionistas | 3/3 | 3/3 |
+| HU06 Detalle de coleccionista | 3/3 | 3/3 |
+| HU07 Crear álbum | **0/3** | 3/3 |
+| HU08 Asociar track | 3/3 | 3/3 |
+| **Total** | **7/8** | **8/8** |
+
+Registros completos (salida de Monkey, logcat y resúmenes por semilla): [`docs/pruebas/sprint-3/monkey/resultados/`](https://github.com/AJDeLavalle/App-Vinilos-movil/tree/develop/docs/pruebas/sprint-3/monkey/resultados).
+
+### 5.4 Cómo validarlo
+
+1. **Ver los videos** (semilla 9401, corridas cortas con los toques visibles):
+   - [Monkey normal, 600 eventos](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/videos/monkey-normal.mp4): recorre la app y nunca entra a Crear álbum.
+   - [Monkey mejorado, 75 eventos por pantalla](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/videos/monkey-mejorado.mp4): salta a cada una de las 8 pantallas, incluida Crear álbum.
+2. **Revisar los resultados:** la tabla de la sección 5.3 y los resúmenes `resumen-monkey.md` y `resumen-mejorado.md`.
+3. **Repetirlo:** con un emulador encendido y el backend local en `localhost:3000`:
+   ```bash
+   ./gradlew installDebug
+   EVENTOS=600 SEMILLAS=9401 docs/pruebas/sprint-3/monkey/monkey.sh
+   EVENTOS_POR_PANTALLA=75 SEMILLAS=9401 docs/pruebas/sprint-3/monkey/monkey-mejorado.sh
+   ```
+   Con la misma semilla se repite la misma secuencia de eventos. Cada script imprime `RESULTADO: OK` o `FALLA` y las pantallas visitadas. Detalle en el [README de Monkey](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/pruebas/sprint-3/monkey/README.md).
+
+### 5.5 Exploración sistemática con Firebase Test Lab (Robo)
 
 - **Prueba Robo** sobre el APK release, que recorre la interfaz de forma sistemática y registra capturas, video y el mapa de pantallas visitadas.
 - **Dispositivos:** 1 físico y 1 virtual del catálogo de Test Lab, uno con la API más baja disponible y otro con la más reciente.
 - **Guion de Robo:** se graba un guion para llenar los formularios de HU07 y HU08 con datos válidos, porque Robo no inventa datos que pasen las validaciones.
 - **Criterio de éxito:** sin crashes y con las 8 pantallas principales visitadas. Las pantallas no alcanzadas se cubren con la exploración manual.
 
-### 5.3 Exploración manual (20 casos)
+### 5.6 Exploración manual (20 casos)
 
 Una matriz de 20 casos que combina las 8 HU con situaciones que las pruebas automatizadas no cubren:
 - Pérdida y recuperación de la red a mitad de un flujo.
