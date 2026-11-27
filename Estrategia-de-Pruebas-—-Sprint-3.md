@@ -17,7 +17,7 @@ Las HU05, HU06 y HU08 se implementaron en el Sprint 2. En este sprint solo se ve
 | Tipo | Qué cubre | Herramienta | Responsable | Novedad del sprint |
 |---|---|---|---|---|
 | Unitaria e integración HTTP | ViewModels, validaciones, caché y contrato REST | JUnit, coroutines-test, MockWebServer | Quien abre el PR | Se mantiene |
-| UI / E2E automatizada | Flujos de las 8 HU, estados vacío, error y carga | Espresso y Compose UI Test (43 casos) | JT, AJ, DM | Se ejecuta en un dispositivo físico además de los emuladores |
+| UI / E2E automatizada | Flujos de las 8 HU, estados vacío, error y carga | Espresso y Compose UI Test (43 E2E base + 34 nuevas = 77; 105 unitarias) | JT, AJ, DM | Se ejecuta en un dispositivo físico además de los emuladores |
 | Reconocimiento aleatorio | Robustez ante eventos aleatorios (toques, gestos, rotación, teclas del sistema) | Monkey de Android (`adb shell monkey`) | JT | **Nueva** |
 | Reconocimiento aleatorio dirigido | Que el Monkey pase por las 8 pantallas, también las que no alcanza solo | Monkey mejorado: `adb shell am start` + ráfagas de Monkey | JT | **Nueva** (técnica adicional) |
 | Reconocimiento por exploración sistemática | Recorrido automático de todas las pantallas alcanzables | Firebase Test Lab, prueba Robo | JT | **Nueva** |
@@ -28,7 +28,7 @@ Las HU05, HU06 y HU08 se implementaron en el Sprint 2. En este sprint solo se ve
 
 ## 3. Pruebas E2E automatizadas
 
-El inventario completo de los 43 casos (CP-01 a CP-43) está en la [estrategia del Sprint 2, sección 3](Estrategia-de-Pruebas-—-Sprint-2#3-pruebas-e2e-automatizadas-por-historia). En este sprint:
+El inventario completo de los 43 casos (CP-01 a CP-43) está en la [estrategia del Sprint 2, sección 3](Estrategia-de-Pruebas-—-Sprint-2#3-pruebas-e2e-automatizadas-por-historia). En este sprint la regresión final suma 34 pruebas nuevas (accesibilidad, apertura directa de pantallas para Monkey e ids para herramientas de exploración): 43 E2E base + 34 nuevas = 77 E2E, además de 105 unitarias. Resultados en [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3). Los casos base se usan así:
 
 | HU | Archivo | Casos | Uso en el Sprint 3 |
 |---|---|---|---|
@@ -43,14 +43,13 @@ Si una corrección del sprint (por ejemplo, la mitigación de DEF-07 o un ajuste
 | Ambiente | API / Android | Uso |
 |---|---|---|
 | Emulador Pixel 2 | API 22 (Android 5.1.1) | Versión mínima: regresión E2E |
-| Emulador Pixel 4 | API 29 (Android 10) | Regresión E2E |
-| Emulador Medium Phone | API 37 (Android 17) | Versión objetivo: regresión E2E, Monkey |
-| Dispositivo físico 1 | Por definir | Perfilamiento, accesibilidad, regresión E2E |
-| Dispositivo físico 2 | Por definir | Perfilamiento, exploratorias |
-| Dispositivo físico 3 | Por definir | Perfilamiento |
-| Firebase Test Lab | Dispositivos virtuales y físicos del catálogo | Exploración sistemática (Robo) |
+| Emulador Pixel 4 | API 29 (Android 10) | Regresión E2E, Monkey y exploratorias (Monkey se ejecutó aquí en lugar de en API 37) |
+| Emulador Medium Phone | API 37 (Android 17) | Versión objetivo: regresión E2E |
+| Motorola Edge 40 | Android 15 | Teléfono físico del Accessibility Scanner ([Accessibility Scanner — Sprint 3](./Accessibility-Scanner-%E2%80%94-Sprint-3)) |
+| Fujitsu F01L | Android 8.1 (API 27) | Teléfono físico de Firebase Test Lab (Robo) |
+| MediumPhone virtual | API 37 (Android 17) | Dispositivo virtual de Firebase Test Lab (Robo) |
 
-El equipo define pronto los tres dispositivos físicos y los registra en esta tabla.
+El perfilamiento y la regresión E2E se hicieron en los 3 emuladores (sin teléfonos físicos propios), como en el Sprint 2. Los teléfonos físicos se usaron en el Accessibility Scanner y en Robo.
 
 | Backend | Build | URL |
 |---|---|---|
@@ -202,7 +201,7 @@ Resultados en el reporte de perfilamiento del Sprint 3 en la wiki y datos crudos
 | Regresión E2E (3 emuladores + 1 físico) | 1 | 1 | 1 | 1 | 4 | 10 % |
 | Reconocimiento aleatorio (Monkey) | 2 | — | — | — | 2 | 5 % |
 | Exploración sistemática (Robo) | 2 | — | — | — | 2 | 5 % |
-| Exploración manual (20 casos) | 4 | — | 2 | — | 6 | 14 % |
+| Exploración asistida por agente (20 casos; emulador API 29, responsable JT) | 4 | — | 2 | — | 6 | 14 % |
 | Accesibilidad (escaneo, TalkBack, correcciones) | — | 6 | — | — | 6 | 14 % |
 | Perfilamiento en 3 dispositivos físicos (2 cortes) | — | — | — | 6 | 6 | 14 % |
 | Corrección y verificación de defectos (incluye DEF-07) | 1 | 1 | 3 | — | 5 | 12 % |
