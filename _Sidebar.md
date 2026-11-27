@@ -14,6 +14,7 @@
 - [Accessibility Scanner](Accessibility-Scanner-—-Sprint-3)
 - [Reporte de Accesibilidad](Reporte-de-Accesibilidad-—-Sprint-3)
 - [Reporte de Perfilamiento](Reporte-de-Perfilamiento-—-Sprint-3)
+- [Retrospectiva](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Retrospectiva-del-Sprint-3-%E2%80%94-Iteraci%C3%B3n-No.-3)
 
 **Referencia del proyecto**
 - [Visión del Proyecto](Vision-del-Proyecto)
