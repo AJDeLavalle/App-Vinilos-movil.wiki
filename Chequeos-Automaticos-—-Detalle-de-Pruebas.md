@@ -1,5 +1,7 @@
 Resultado de cada prueba en los tres emuladores. Volver a [Chequeos automáticos de accesibilidad](./Chequeos-Automaticos-de-Accesibilidad-—-Sprint-3).
 
+Las cifras de esta página (66 pruebas) son de la corrida del [PR #107](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/107). La regresión final tiene 77 pruebas: ver [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3).
+
 ✅ pasa · ⏭️ omitida a propósito (el canario solo corre donde ATF revisa, API ≥ 34)
 
 | | API 37 | API 29 | API 22 |

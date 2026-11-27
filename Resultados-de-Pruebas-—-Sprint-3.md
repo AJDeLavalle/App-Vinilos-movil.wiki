@@ -1,15 +1,17 @@
-Resumen de todas las pruebas del Sprint 3 sobre el código final de `develop` (commit `6326c89`, 26-nov), según la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3). Cada sección enlaza a su página con el detalle y la evidencia.
+Resumen de todas las pruebas del Sprint 3, según la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3). La regresión automatizada (unitarias, E2E, ATF y Lint) corresponde al código final de `develop` (commit `6326c89`, 26-nov). Las corridas de reconocimiento y de accesibilidad (Monkey, TalkBack, exploratorias y Accessibility Scanner) se hicieron en commits previos del sprint, indicados en cada reporte, y desde entonces no hubo cambios funcionales salvo la corrección de la barra inferior con fuente al 200 % ([PR #113](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/113)). Cada sección enlaza a su página con el detalle y la evidencia.
 
 ## Regresión automatizada (contra daños colaterales)
 
+Verificaciones independientes del dispositivo, sobre `6326c89`: **unitarias (JUnit) 105/105** y **Android Lint (`checkAllWarnings`) 0 issues**.
+
 | Nivel | API 22 (Android 5.1, mínima) | API 29 (Android 10) | API 37 (Android 17) |
 |---|---|---|---|
-| Unitarias (JUnit) | 105/105 | | |
-| E2E (Espresso y Compose UI Test) | **77/77** | **77/77** | **77/77** |
+| E2E (Espresso y Compose UI Test) | **76/77, 1 omitida** | **76/77, 1 omitida** | **77/77** |
 | Chequeos automáticos de accesibilidad (ATF) | no aplica (solo API ≥ 34) | no aplica | activos en todas las E2E |
-| Android Lint (`checkAllWarnings`) | 0 issues | | |
 
-Las 77 E2E incluyen las 43 de los sprints anteriores sin cambios en sus aserciones, más las nuevas de este sprint: accesibilidad (14 de semántica y 10 de chequeos automáticos), apertura directa de pantallas para Monkey (7) e ids para herramientas de exploración (3).
+La prueba omitida en API 22 y API 29 es el canario de ATF (`canario_elementoInteractivoSinEtiqueta_fallaConAtf`), que solo aplica en API ≥ 34; en las salidas de instrumentación aparece con `STATUS_CODE: -4` y las otras 76 con `STATUS_CODE: 0`.
+
+Las 77 E2E son las 43 de los sprints anteriores (sin cambios en sus aserciones) más 34 nuevas de este sprint (43 + 34 = 77): accesibilidad (14 de semántica y 10 de chequeos automáticos), apertura directa de pantallas para Monkey (7) e ids para herramientas de exploración (3).
 
 Reportes: [JUnit API 37](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/regresion/junit-api37.xml) · [salida API 29](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/regresion/instrument-api29.txt) · [salida API 22](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/regresion/instrument-api22.txt) · [Lint](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/regresion/lint.txt).
 
@@ -19,7 +21,7 @@ Reportes: [JUnit API 37](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-
 |---|---|---|
 | Aleatoria: Monkey (3 semillas × 5.000 eventos) | Sin crashes ni ANR; 7/8 pantallas | [Resultados de Monkey — Sprint 3](./Resultados-de-Monkey-%E2%80%94-Sprint-3) |
 | Aleatoria dirigida: Monkey mejorado | Sin crashes ni ANR; 8/8 pantallas | [Resultados de Monkey — Sprint 3](./Resultados-de-Monkey-%E2%80%94-Sprint-3) |
-| Exploración sistemática: Firebase Robo (3 corridas, teléfono físico Android 8.1 y virtual Android 17) | Sin crashes de la app; con guion crea un álbum y asocia tracks | [Resultados de Robo — Sprint 3](./Resultados-de-Robo-%E2%80%94-Sprint-3) |
+| Exploración sistemática: Firebase Robo (3 corridas, teléfono físico Android 8.1 y virtual Android 17) | Sin crashes de la app; con guion crea un álbum y asocia tracks (en API 27 el guion se detuvo en el paso 8/12 por la pantalla pequeña, sin crash) | [Resultados de Robo — Sprint 3](./Resultados-de-Robo-%E2%80%94-Sprint-3) |
 | Exploración asistida por agente (20 casos) | 17 OK, 3 fallos | [Pruebas Exploratorias — Sprint 3](./Pruebas-Exploratorias-%E2%80%94-Sprint-3) |
 
 ## Accesibilidad
@@ -28,7 +30,10 @@ Reportes: [JUnit API 37](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-
 |---|---|---|
 | Chequeos automáticos (ATF) en las 8 pantallas | 0 errores; 1 falso positivo suprimido y justificado | [Chequeos automáticos de accesibilidad — Sprint 3](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3) |
 | Recorrido con TalkBack de las 8 pantallas | Todo alcanzable y etiquetado; 3 hallazgos de severidad media y varios de baja | [Recorrido con TalkBack — Sprint 3](./Recorrido-con-TalkBack-%E2%80%94-Sprint-3) |
-| Accessibility Scanner (antes y después de T31, teléfono físico) | De 14 a 22 sugerencias: las 8 nuevas son «Texto no expuesto: Ver detalles» en las tarjetas; se corrigen en [#117](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/117) | [Accessibility Scanner — Sprint 3](./Accessibility-Scanner-%E2%80%94-Sprint-3) |
+| Accessibility Scanner (antes y después de las mejoras de accesibilidad, T31, [PR #105](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/105); teléfono físico) | De 14 a 22 sugerencias: las 8 nuevas son «Texto no expuesto: Ver detalles» en las tarjetas; se corrigen en [#117](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/117) | [Accessibility Scanner — Sprint 3](./Accessibility-Scanner-%E2%80%94-Sprint-3) |
+| Escala de fuente al 200 % | La barra inferior partía «Coleccionistas» con fuente al 200 %; se corrigió en [PR #113](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/113) y quedó cubierto por la prueba `barraInferior_conFuenteAl200_noPartePalabrasEnAncho360` | [Defectos del sprint](#defectos-del-sprint) |
+| Contraste de color | Prueba unitaria `ColorContrastTest` sobre las paletas clara y oscura (4,5:1 en los pares de texto y fondo evaluados), agregada en [PR #105](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/105) | [Estrategia de Pruebas — Sprint 3, sección 6](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3) |
+| Objetivos táctiles de 48 dp | Constante `MinTouchTarget = 48.dp` y aserciones `assertHeightIsAtLeast(48.dp)` en `AccessibilitySemanticsTest` ([PR #105](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/105)) | [Chequeos automáticos de accesibilidad — Sprint 3](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3) |
 
 ## Defectos del sprint
 
@@ -45,4 +50,4 @@ Todos quedan abiertos como pendientes; ninguno es bloqueante ni de severidad alt
 | [#117 T45](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/117) | Ajustes por los hallazgos del Accessibility Scanner («Ver detalles» oculto a TalkBack y descripciones repetidas) | Baja | Accessibility Scanner |
 | [#116 DEF-13](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/116) | El formulario Crear álbum se pierde si Android cierra la app | Baja/media | Exploratorias |
 
-Corregidos durante el sprint: la barra inferior que partía «Coleccionistas» con fuente al 200 % ([#104](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/104), PR #113) y las imágenes de Wikimedia que respondían 403 ([#83](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/83), DEF-07).
+Corregidos durante el sprint: la barra inferior que partía «Coleccionistas» con fuente al 200 % ([#104](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/104), [PR #113](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/113)) y las imágenes de Wikimedia que respondían 403 ([#83](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/83), DEF-07).

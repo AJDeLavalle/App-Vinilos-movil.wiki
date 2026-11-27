@@ -2,6 +2,8 @@ Las pruebas de UI revisan la accesibilidad de cada pantalla con **Accessibility 
 
 **En resumen:** 66 pruebas en verde en API 37, 29 y 22. ATF revisa 41 estados de las 8 pantallas y la barra inferior, y detectó cada una de las mutaciones que le metimos a propósito. No encontró defectos nuevos después de T31.
 
+**Corte de las cifras:** las 66 pruebas (13 en `AccessibilitySemanticsTest`) son de la corrida del [PR #107](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/107). La regresión final sobre `6326c89` tiene 77 pruebas (14 en `AccessibilitySemanticsTest`, más las de `StartRouteTest` y `TestTagsResourceIdTest`); ver [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3).
+
 ## Cómo funciona
 
 | Pieza | Qué hace | Código |
