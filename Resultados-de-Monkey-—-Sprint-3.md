@@ -10,7 +10,6 @@ Videos de una corrida corta con la semilla 9401: [Monkey normal](https://github.
 |---|---|
 | https://github.com/user-attachments/assets/18af27f1-46ad-4d6a-947f-e729545c2c60 | https://github.com/user-attachments/assets/9591f552-e0af-4ffd-a9e3-449dccc7d90f |
 
-<video src="https://github.com/user-attachments/assets/18af27f1-46ad-4d6a-947f-e729545c2c60" width="260" controls></video>
 
 
 ## Cobertura: Monkey frente a Monkey mejorado
