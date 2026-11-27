@@ -235,7 +235,7 @@ Se entrega al inicio de la iteración 3, según el enunciado del curso.
 ## Dailies / reuniones
 | Fecha | Evidencia |
 |-------|-----------|
-| | |
+| 26-nov-2026 | [Acta No. 1](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S3_01_2026-11-26.pdf) |
 
 ## Retrospectiva
 <enlace o resumen>
