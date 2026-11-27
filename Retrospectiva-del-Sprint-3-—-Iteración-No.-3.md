@@ -1,10 +1,11 @@
 
 **Equipo:** Oozma Kappa — Grupo 01 · **Sprint:** 3 (17 al 27 de noviembre de 2026)
-**Fecha de la retrospectiva:** 27 de noviembre de 2026 · **Facilitador:** Antonio José De Lavalle Ospino (Product Owner) · **Secretario:** Leonardo Augusto Mora Salazar (Scrum Master)
+**Fecha de la retrospectiva:** 27 de noviembre de 2026 
+**Facilitador:** Antonio José De Lavalle Ospino (Product Owner) · 
+**Secretario:** Leonardo Augusto Mora Salazar (Scrum Master)
 **Participantes:** Antonio José De Lavalle Ospino (PO), Diego Felipe Montoya Carpintero (Developer), Juan Diego Trujillo Montoya (Developer), Leonardo Augusto Mora Salazar (Scrum Master)
-**Metodología:** Retrospectiva Estrella de Mar (Starfish), ampliando el Start/Stop/Continue del acta de cierre del 27-nov-2026.
+**Metodología:** Retrospectiva Estrella de Mar (Starfish), ampliando el Start/Stop/Continue 
 
-> **Alcance de esta revisión.** Verificación documental del repositorio [`AJDeLavalle/App-Vinilos-movil`](https://github.com/AJDeLavalle/App-Vinilos-movil) en `main` (`d9b68fa`, 27-nov-2026), del release [`v3.0-sprint3`](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/tag/v3.0-sprint3), de la wiki y del acta local `Acta_Cierre_Retrospectiva_Sprint3_Completa.docx`. No se re-ejecutaron pruebas: las cifras se reconcilian con los XML y logs publicados en la wiki.
 
 ---
 
@@ -258,4 +259,4 @@ El proyecto se cierra con un MVP funcional, un APK instalable y una deuda conoci
 - Estrategia de Pruebas — Sprint 3: [wiki](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Estrategia-de-Pruebas-%E2%80%94-Sprint-3).
 - Reporte de Accesibilidad — Sprint 3: [wiki](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Reporte-de-Accesibilidad-%E2%80%94-Sprint-3).
 - Reporte de Perfilamiento — Sprint 3: [wiki](https://github.com/AJDeLavalle/App-Vinilos-movil/wiki/Reporte-de-Perfilamiento-%E2%80%94-Sprint-3).
-- Acta de cierre y retrospectiva del Sprint 3: `Acta_Cierre_Retrospectiva_Sprint3_Completa.docx` (27-nov-2026).
+
