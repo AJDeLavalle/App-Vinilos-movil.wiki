@@ -111,10 +111,11 @@ Detalle por semilla y por pantalla, con la salida completa de Monkey y el logcat
 ### 5.4 Cómo validarlo
 
 1. **Ver los videos** (semilla 9401, corridas cortas con los toques visibles):
-   - [Monkey normal, 600 eventos](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/videos/monkey-normal.mp4): recorre la app y nunca entra a Crear álbum.
-   - [Monkey mejorado, 75 eventos por pantalla](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/videos/monkey-mejorado.mp4): salta a cada una de las 8 pantallas, incluida Crear álbum.
+   - [Monkey normal, 600 eventos](https://github.com/user-attachments/assets/18af27f1-46ad-4d6a-947f-e729545c2c60): recorre la app y nunca entra a Crear álbum.
+   - [Monkey mejorado, 75 eventos por pantalla](https://github.com/user-attachments/assets/9591f552-e0af-4ffd-a9e3-449dccc7d90f): salta a cada una de las 8 pantallas, incluida Crear álbum.
 2. **Revisar los resultados:** la tabla de la sección 5.3 y la página [Resultados de Monkey — Sprint 3](./Resultados-de-Monkey-%E2%80%94-Sprint-3).
 3. **Repetirlo** en macOS, Linux o Windows (desde Git Bash o WSL; en PowerShell no corren), con un emulador encendido y el backend local en `localhost:3000`:
+
    ```bash
    ./gradlew installDebug
    EVENTOS=600 SEMILLAS=9401 docs/pruebas/sprint-3/monkey/monkey.sh

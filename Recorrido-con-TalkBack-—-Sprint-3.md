@@ -42,7 +42,12 @@ Evidencia de la prueba de accesibilidad con lector de pantalla de las 8 pantalla
 
 ## HU01 · Catálogo de álbumes
 
-Pantalla abierta con ruta: sin extra (pantalla inicial). Video del recorrido: [videos/HU01.mp4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/videos/HU01.mp4) · elementos enfocables: [logs/HU01_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU01_elementos.txt) · árbol completo: [logs/HU01_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU01_arbol.txt)
+Pantalla abierta con ruta: sin extra (pantalla inicial). Video del recorrido: [videos/HU01.mp4](https://github.com/user-attachments/assets/7c0159d2-dc9d-41b9-978d-af3c7dbeac6a) · elementos enfocables: [logs/HU01_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU01_elementos.txt) · árbol completo: [logs/HU01_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU01_arbol.txt)
+
+*HU01.mp4*
+
+https://github.com/user-attachments/assets/7c0159d2-dc9d-41b9-978d-af3c7dbeac6a
+
 
 ### Navegación lineal
 
@@ -82,7 +87,12 @@ Pantalla abierta con ruta: sin extra (pantalla inicial). Video del recorrido: [v
 
 ## HU02 · Detalle del álbum
 
-Pantalla abierta con `albums/100`. Video del recorrido: [videos/HU02.mp4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/videos/HU02.mp4) · elementos enfocables: [logs/HU02_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU02_elementos.txt) · árbol completo: [logs/HU02_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU02_arbol.txt)
+Pantalla abierta con `albums/100`. Video del recorrido: [videos/HU02.mp4](https://github.com/user-attachments/assets/3ea1af4f-8c44-434a-98c5-aba30564c16f) · elementos enfocables: [logs/HU02_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU02_elementos.txt) · árbol completo: [logs/HU02_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU02_arbol.txt)
+
+*HU02.mp4*
+
+https://github.com/user-attachments/assets/3ea1af4f-8c44-434a-98c5-aba30564c16f
+
 
 ### Navegación lineal
 
@@ -129,7 +139,12 @@ Pantalla abierta con `albums/100`. Video del recorrido: [videos/HU02.mp4](https:
 
 ## HU03 · Lista de artistas
 
-Pantalla abierta con `artists_tab`. Video del recorrido: [videos/HU03.mp4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/videos/HU03.mp4) · elementos enfocables: [logs/HU03_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU03_elementos.txt) · árbol completo: [logs/HU03_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU03_arbol.txt)
+Pantalla abierta con `artists_tab`. Video del recorrido: [videos/HU03.mp4](https://github.com/user-attachments/assets/a7fa949f-80b7-4a0b-9ca5-d5c52d167d0e) · elementos enfocables: [logs/HU03_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU03_elementos.txt) · árbol completo: [logs/HU03_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU03_arbol.txt)
+
+*HU03.mp4*
+
+https://github.com/user-attachments/assets/a7fa949f-80b7-4a0b-9ca5-d5c52d167d0e
+
 
 ### Navegación lineal
 
@@ -164,7 +179,12 @@ Pantalla abierta con `artists_tab`. Video del recorrido: [videos/HU03.mp4](https
 
 ## HU04 · Detalle del artista
 
-Pantalla abierta con `artists/BAND/101`. Video del recorrido: [videos/HU04.mp4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/videos/HU04.mp4) · elementos enfocables: [logs/HU04_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU04_elementos.txt) · árbol completo: [logs/HU04_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU04_arbol.txt)
+Pantalla abierta con `artists/BAND/101`. Video del recorrido: [videos/HU04.mp4](https://github.com/user-attachments/assets/5fb22d92-c35d-4e48-8f8c-3a485874fa9f) · elementos enfocables: [logs/HU04_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU04_elementos.txt) · árbol completo: [logs/HU04_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU04_arbol.txt)
+
+*HU04.mp4*
+
+https://github.com/user-attachments/assets/5fb22d92-c35d-4e48-8f8c-3a485874fa9f
+
 
 ### Navegación lineal
 
@@ -208,7 +228,12 @@ Pantalla abierta con `artists/BAND/101`. Video del recorrido: [videos/HU04.mp4](
 
 ## HU05 · Lista de coleccionistas
 
-Pantalla abierta con `collectors_tab`. Video del recorrido: [videos/HU05.mp4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/videos/HU05.mp4) · elementos enfocables: [logs/HU05_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU05_elementos.txt) · árbol completo: [logs/HU05_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU05_arbol.txt)
+Pantalla abierta con `collectors_tab`. Video del recorrido: [videos/HU05.mp4](https://github.com/user-attachments/assets/78889a29-ac53-45e1-b2d4-142f743c1d15) · elementos enfocables: [logs/HU05_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU05_elementos.txt) · árbol completo: [logs/HU05_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU05_arbol.txt)
+
+*HU05.mp4*
+
+https://github.com/user-attachments/assets/78889a29-ac53-45e1-b2d4-142f743c1d15
+
 
 ### Navegación lineal
 
@@ -243,7 +268,12 @@ Pantalla abierta con `collectors_tab`. Video del recorrido: [videos/HU05.mp4](ht
 
 ## HU06 · Detalle del coleccionista
 
-Pantalla abierta con `collectors/100`. Video del recorrido: [videos/HU06.mp4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/videos/HU06.mp4) · elementos enfocables: [logs/HU06_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU06_elementos.txt) · árbol completo: [logs/HU06_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU06_arbol.txt)
+Pantalla abierta con `collectors/100`. Video del recorrido: [videos/HU06.mp4](https://github.com/user-attachments/assets/9366c475-bab9-4145-ae6b-f6d87d944514) · elementos enfocables: [logs/HU06_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU06_elementos.txt) · árbol completo: [logs/HU06_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU06_arbol.txt)
+
+*HU06.mp4*
+
+https://github.com/user-attachments/assets/9366c475-bab9-4145-ae6b-f6d87d944514
+
 
 ### Navegación lineal
 
@@ -284,7 +314,12 @@ Pantalla abierta con `collectors/100`. Video del recorrido: [videos/HU06.mp4](ht
 
 ## HU07 · Crear álbum
 
-Pantalla abierta con `create_album`. Video del recorrido: [videos/HU07.mp4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/videos/HU07.mp4) · elementos enfocables: [logs/HU07_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU07_elementos.txt) · árbol completo: [logs/HU07_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU07_arbol.txt)
+Pantalla abierta con `create_album`. Video del recorrido: [videos/HU07.mp4](https://github.com/user-attachments/assets/e6decf4e-1ec5-448e-98f3-850283b539e8) · elementos enfocables: [logs/HU07_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU07_elementos.txt) · árbol completo: [logs/HU07_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU07_arbol.txt)
+
+*HU07.mp4*
+
+https://github.com/user-attachments/assets/e6decf4e-1ec5-448e-98f3-850283b539e8
+
 
 ### Navegación lineal
 
@@ -318,7 +353,12 @@ Pantalla abierta con `create_album`. Video del recorrido: [videos/HU07.mp4](http
 
 ### Mensajes temporales (validación)
 
-Video: [videos/mensajes_hu07.mp4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/videos/mensajes_hu07.mp4) · datos crudos: [logs/mensajes_hu07.tsv](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/mensajes_hu07.tsv). Se hacen dos pruebas: enviar el formulario vacío y enviarlo con datos inválidos; después se recorre la pantalla con "siguiente" para ver cómo se leen los errores.
+Video: [videos/mensajes_hu07.mp4](https://github.com/user-attachments/assets/a8674033-d7c3-4ae2-bea2-0427157d5618) · datos crudos: [logs/mensajes_hu07.tsv](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/mensajes_hu07.tsv). Se hacen dos pruebas: enviar el formulario vacío y enviarlo con datos inválidos; después se recorre la pantalla con "siguiente" para ver cómo se leen los errores.
+
+*mensajes_hu07.mp4*
+
+https://github.com/user-attachments/assets/a8674033-d7c3-4ae2-bea2-0427157d5618
+
 
 | # | Momento | Lo que dice TalkBack | Captura |
 |---|---|---|---|
@@ -369,7 +409,12 @@ Video: [videos/mensajes_hu07.mp4](https://raw.githubusercontent.com/wiki/AJDeLav
 
 ## HU08 · Asociar track a un álbum
 
-Pantalla abierta con `albums/100/tracks/new`. Video del recorrido: [videos/HU08.mp4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/videos/HU08.mp4) · elementos enfocables: [logs/HU08_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU08_elementos.txt) · árbol completo: [logs/HU08_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU08_arbol.txt)
+Pantalla abierta con `albums/100/tracks/new`. Video del recorrido: [videos/HU08.mp4](https://github.com/user-attachments/assets/0c0f53b0-9f62-47d1-9127-0cb2933a0fce) · elementos enfocables: [logs/HU08_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU08_elementos.txt) · árbol completo: [logs/HU08_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU08_arbol.txt)
+
+*HU08.mp4*
+
+https://github.com/user-attachments/assets/0c0f53b0-9f62-47d1-9127-0cb2933a0fce
+
 
 ### Navegación lineal
 
@@ -401,7 +446,12 @@ Pantalla abierta con `albums/100/tracks/new`. Video del recorrido: [videos/HU08.
 
 ### Mensajes temporales (validación)
 
-Video: [videos/mensajes_hu08.mp4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/videos/mensajes_hu08.mp4) · datos crudos: [logs/mensajes_hu08.tsv](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/mensajes_hu08.tsv). Se hacen dos pruebas: enviar el formulario vacío y enviarlo con datos inválidos; después se recorre la pantalla con "siguiente" para ver cómo se leen los errores.
+Video: [videos/mensajes_hu08.mp4](https://github.com/user-attachments/assets/d0171e4d-1077-487b-9b4e-5c7875500ea7) · datos crudos: [logs/mensajes_hu08.tsv](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/mensajes_hu08.tsv). Se hacen dos pruebas: enviar el formulario vacío y enviarlo con datos inválidos; después se recorre la pantalla con "siguiente" para ver cómo se leen los errores.
+
+*mensajes_hu08.mp4*
+
+https://github.com/user-attachments/assets/d0171e4d-1077-487b-9b4e-5c7875500ea7
+
 
 | # | Momento | Lo que dice TalkBack | Captura |
 |---|---|---|---|
@@ -448,7 +498,12 @@ Video: [videos/mensajes_hu08.mp4](https://raw.githubusercontent.com/wiki/AJDeLav
 
 ## Estado de error de carga (aplica a HU01, HU03 y HU02)
 
-Se activa el modo avión solo en el emulador (`adb shell cmd connectivity airplane-mode enable`, y `disable` al final; el backend local no se tocó). Video: [videos/mensajes_carga.mp4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/videos/mensajes_carga.mp4) · datos crudos: [logs/mensajes_carga.tsv](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/mensajes_carga.tsv).
+Se activa el modo avión solo en el emulador (`adb shell cmd connectivity airplane-mode enable`, y `disable` al final; el backend local no se tocó). Video: [videos/mensajes_carga.mp4](https://github.com/user-attachments/assets/cda7b0b6-719b-4fc0-bbda-408df4a20a0f) · datos crudos: [logs/mensajes_carga.tsv](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/mensajes_carga.tsv).
+
+*mensajes_carga.mp4*
+
+https://github.com/user-attachments/assets/cda7b0b6-719b-4fc0-bbda-408df4a20a0f
+
 
 | # | Momento | Lo que dice TalkBack | Captura |
 |---|---|---|---|

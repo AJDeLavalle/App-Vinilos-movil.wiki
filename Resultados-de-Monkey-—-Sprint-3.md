@@ -4,7 +4,16 @@ Resultados de las pruebas de reconocimiento aleatorio de la [Estrategia de Prueb
 
 **En resumen:** 3 semillas × 5.000 eventos con cada técnica, en el emulador API 29 (Android 10) contra BackVynils local. Sin crashes ni ANR, así que no hubo defectos que reportar como issues. El Monkey normal visitó 7 de 8 pantallas (nunca Crear álbum); el mejorado, las 8.
 
-Videos de una corrida corta con la semilla 9401: [Monkey normal](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/videos/monkey-normal.mp4) · [Monkey mejorado](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/videos/monkey-mejorado.mp4).
+Videos de una corrida corta con la semilla 9401: [Monkey normal](https://github.com/user-attachments/assets/18af27f1-46ad-4d6a-947f-e729545c2c60) · [Monkey mejorado](https://github.com/user-attachments/assets/9591f552-e0af-4ffd-a9e3-449dccc7d90f).
+
+*Monkey normal*
+
+https://github.com/user-attachments/assets/18af27f1-46ad-4d6a-947f-e729545c2c60
+
+*Monkey mejorado*
+
+https://github.com/user-attachments/assets/9591f552-e0af-4ffd-a9e3-449dccc7d90f
+
 
 ## Cobertura: Monkey frente a Monkey mejorado
 

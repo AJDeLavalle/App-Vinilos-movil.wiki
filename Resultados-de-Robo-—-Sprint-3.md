@@ -28,9 +28,36 @@ Los álbumes y tracks con «Robo» en el nombre del backend de Heroku son de la 
 
 | Corrida | API 37 (virtual) | API 27 (físico) |
 |---|---|---|
-| 1. Sin guion | [video](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/sin-guion-mediumphone-api37.mp4) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/sin-guion-mediumphone-api37.png) | [video](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/sin-guion-f01l-api27.mp4) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/sin-guion-f01l-api27.png) |
-| 2. Con datos | [video](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guiado-mediumphone-api37.mp4) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guiado-mediumphone-api37.png) | [video](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guiado-f01l-api27.mp4) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guiado-f01l-api27.png) |
-| 3. Con guion | [video](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guion-mediumphone-api37.mp4) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guion-mediumphone-api37.png) | [video](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guion-f01l-api27.mp4) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guion-f01l-api27.png) |
+| 1. Sin guion | [video](https://github.com/user-attachments/assets/6a3ae0d7-9f04-410d-a98c-434fd679dbe6) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/sin-guion-mediumphone-api37.png) | [video](https://github.com/user-attachments/assets/1e17c8ee-972f-44d9-8e64-465245e3efbd) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/sin-guion-f01l-api27.png) |
+| 2. Con datos | [video](https://github.com/user-attachments/assets/9375cd94-4fca-4f12-8bf2-f7508b879ac9) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guiado-mediumphone-api37.png) | [video](https://github.com/user-attachments/assets/8515a246-3c75-4bf2-95d6-eee70458ea48) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guiado-f01l-api27.png) |
+| 3. Con guion | [video](https://github.com/user-attachments/assets/c4c5ac2c-4356-47bc-a5e7-80ec30dac5a3) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guion-mediumphone-api37.png) | [video](https://github.com/user-attachments/assets/b662bf75-d2eb-4ce4-91bf-c111b08d392c) · [pantallas](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/guion-f01l-api27.png) |
+
+**Videos (se reproducen en la página):**
+
+**1. Sin guion — sin-guion-mediumphone-api37.mp4**
+
+https://github.com/user-attachments/assets/6a3ae0d7-9f04-410d-a98c-434fd679dbe6
+
+**1. Sin guion — sin-guion-f01l-api27.mp4**
+
+https://github.com/user-attachments/assets/1e17c8ee-972f-44d9-8e64-465245e3efbd
+
+**2. Con datos — guiado-mediumphone-api37.mp4**
+
+https://github.com/user-attachments/assets/9375cd94-4fca-4f12-8bf2-f7508b879ac9
+
+**2. Con datos — guiado-f01l-api27.mp4**
+
+https://github.com/user-attachments/assets/8515a246-3c75-4bf2-95d6-eee70458ea48
+
+**3. Con guion — guion-mediumphone-api37.mp4**
+
+https://github.com/user-attachments/assets/c4c5ac2c-4356-47bc-a5e7-80ec30dac5a3
+
+**3. Con guion — guion-f01l-api27.mp4**
+
+https://github.com/user-attachments/assets/b662bf75-d2eb-4ce4-91bf-c111b08d392c
+
 
 «Pantallas» es la secuencia de capturas que tomó Robo en cada paso. Guion usado: [robo-script.json](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/robo/robo-script.json). Datos de la corrida 2: nombre «Robo prueba Sprint 3», fecha 15/06/2020, portada de Wikimedia y descripción; track «Pista Robo prueba», 03:45.
 
