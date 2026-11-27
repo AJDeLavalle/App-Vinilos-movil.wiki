@@ -36,6 +36,8 @@ Evidencia de la prueba de accesibilidad con lector de pantalla de las 8 pantalla
 - **Mensajes temporales**: "Cargando…" y el error de carga se anuncian solos; los errores de validación de HU07 se anuncian con salto de foco al primer campo con error; en HU08 el error de duración inválida **no se anuncia** al enviar.
 - Hallazgos concretos en la [tabla final](#tabla-de-hallazgos).
 
+> **Nota (T45, [#117](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/117)):** este recorrido es anterior a los ajustes que salieron del [Accessibility Scanner](./Accessibility-Scanner-%E2%80%94-Sprint-3). Desde T45, las tarjetas de Álbumes, Artistas y Coleccionistas también leen «Ver detalles» (sin el «›»); los títulos de las listas dicen «Catálogo de álbumes», «Lista de artistas» y «Lista de coleccionistas»; la sección de álbumes del detalle de artista se llama «Discografía», y el botón de HU08 dice «Guardar track» en lugar de «Asociar track». El comportamiento y el orden de recorrido no cambian, por eso no se repitió.
+
 ---
 
 ## HU01 · Catálogo de álbumes
