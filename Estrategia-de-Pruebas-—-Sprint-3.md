@@ -119,6 +119,7 @@ Resultados en el reporte de perfilamiento del Sprint 3 en la wiki y datos crudos
 | Firebase Test Lab | $0 | Plan gratuito (Spark), con cuota diaria limitada de pruebas en dispositivos físicos y virtuales |
 | Dispositivos físicos | $0 | Teléfonos propios de los integrantes |
 | Backend en Heroku | Hasta $12 USD/mes | Dyno Basic ($7/mes) y Postgres Essential-0 ($5/mes) |
+| **Total** | **42 h del equipo + hasta $12 USD/mes** | El único costo en dinero es el backend en Heroku; las herramientas, Firebase Test Lab y los dispositivos no tienen costo |
 
 ### 9.2 Distribución del esfuerzo por actividad y por integrante (horas)
 
@@ -130,7 +131,7 @@ Resultados en el reporte de perfilamiento del Sprint 3 en la wiki y datos crudos
 | Exploración sistemática (Robo) | 2 | — | — | — | 2 | 5 % |
 | Exploración asistida por agente (20 casos; emulador API 29, responsable JT) | 4 | — | 2 | — | 6 | 14 % |
 | Accesibilidad (escaneo, TalkBack, correcciones) | — | 6 | — | — | 6 | 14 % |
-| Perfilamiento en 3 dispositivos físicos (2 cortes) | — | — | — | 6 | 6 | 14 % |
+| Perfilamiento en 3 emuladores (antes y después) | — | — | — | 6 | 6 | 14 % |
 | Corrección y verificación de defectos (incluye DEF-07) | 1 | 1 | 3 | — | 5 | 12 % |
 | Reporte de resultados y issues | 1 | 1 | 1 | 2 | 5 | 12 % |
 | **Total** | **13** | **11** | **9** | **9** | **42** | **100 %** |
