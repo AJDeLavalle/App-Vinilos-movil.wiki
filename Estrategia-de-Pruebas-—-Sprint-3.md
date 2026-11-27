@@ -119,7 +119,15 @@ Resultados en el reporte de perfilamiento del Sprint 3 en la wiki y datos crudos
 | Firebase Test Lab | $0 | Plan gratuito (Spark), con cuota diaria limitada de pruebas en dispositivos físicos y virtuales |
 | Dispositivos físicos | $0 | Teléfonos propios de los integrantes |
 | Backend en Heroku | Hasta $12 USD/mes | Dyno Basic ($7/mes) y Postgres Essential-0 ($5/mes) |
-| **Total** | **42 h del equipo + hasta $12 USD/mes** | El único costo en dinero es el backend en Heroku; las herramientas, Firebase Test Lab y los dispositivos no tienen costo |
+
+**Costo total de las pruebas del sprint**
+
+| Concepto | Tiempo | Costo (USD) | Cálculo |
+|---|---:|---:|---|
+| Esfuerzo del equipo en pruebas | 42 h | 1.050 | 42 h × USD 25/h (tarifa de referencia de un desarrollador semi-senior/senior en Colombia) |
+| Backend en Heroku durante el sprint | — | 6 | USD 12/mes × medio mes (sprint del 17 al 28-nov) |
+| Herramientas, Firebase Test Lab y dispositivos | — | 0 | Gratuitos |
+| **Total** | **42 h** | **USD 1.056** | |
 
 ### 9.2 Distribución del esfuerzo por actividad y por integrante (horas)
 
