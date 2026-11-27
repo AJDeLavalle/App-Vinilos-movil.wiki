@@ -1,33 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Requerimientos</h1>
-<p>Historias de usuario, backlog, mockups y prototipos, organizados por sprint.</p>
-<ul>
-<li><a href="https://github.com/users/AJDeLavalle/projects/1/views/1">Backlog de Producto</a></li>
-<li><a href="https://www.figma.com/design/iR1ifp7jIwemmheLJ6gpa5/Vinilos-%E2%80%94-Wireframe-Android-UX-UI?node-id=0-1&p=f&t=N5C8hXB03T4HKqg1-0">Diseño UX/UI</a></li>
-</ul>
-<hr>
-<h1>Backlog de Producto</h1>
-<blockquote>
-<p><strong>Estado: PROPUESTA del Product Owner.</strong> Los puntos y la asignación deben validarse con el equipo en la reunión del lunes (Planning Poker). Verificar los endpoints contra la carpeta <code>collections/</code> de <a href="https://github.com/TheSoftwareDesignLab/BackVynils">BackVynils</a>.</p>
-</blockquote>
-<h2>1. Historias de usuario del MVP (HU01–HU08)</h2>
-
-Id | Historia | Rol | Puntos | Sprint
--- | -- | -- | -- | --
-HU01 | Consultar catálogo de álbumes | Visitante | 3 | 1
-HU02 | Consultar la información detallada de un álbum | Visitante | 3 | 1
-HU03 | Consultar el listado de artistas | Visitante | 2 | 2
-HU04 | Consultar la información detallada de un artista | Visitante | 3 | 2
-HU07 | Crear un álbum | Coleccionista | 5 | 2
-HU05 | Consultar listado de coleccionistas | Visitante | 2 | 3
-HU06 | Consultar la información detallada de coleccionista | Visitante | 3 | 3
-HU08 | Asociar tracks con un álbum | Coleccionista | 5 | 3
-  | Total |   | 26 |  
-
-</body></html><!--EndFragment-->
-</body>
-</html># Requerimientos
+# Requerimientos
 
 Historias de usuario, backlog, mockups y prototipos, organizados por sprint.
 
@@ -70,7 +41,7 @@ Escala de puntos: Fibonacci (1, 2, 3, 5, 8). Una HU de lectura con lista + detal
 
 Cada tarea se crea como *issue*, con el *milestone* del sprint y la *label* de su tipo. Columnas del tablero: TO-DO · Diseño · Implementación · Integración · Pruebas · Done.
 
-Responsables (propuesta): **AJ** = AJDeLavalle · **DM** = diegomotoca · **JT** = juan-trimo · **LM** = Augustomoras.
+Responsables (propuesta): **AJ** = AJDeLavalle · **DM** = diegomontoca · **JT** = juan-trumo · **LM** = Augustomoras.
 
 ### Sprint 1
 
@@ -193,5 +164,5 @@ Barra inferior (P00)
 
 | Versión | Fecha | Cambio | Autor |
 |---------|-------|--------|-------|
-| v0.1 | <fecha> | Primer wireframe | |
-| v1.0 | <fecha> | Ajustes tras comentarios del equipo Uniandes | |
+| v0.1 | — | Primer wireframe | |
+| v1.0 | — | Ajustes tras comentarios del equipo Uniandes | |

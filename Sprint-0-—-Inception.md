@@ -38,8 +38,8 @@ Durante estas dos primeras semanas, el equipo organiza el backlog del producto, 
 | Integrante | Usuario GitHub | Rol |
 |---|---|---|
 | Antonio José De Lavalle Ospino | [AJDeLavalle](https://github.com/AJDeLavalle) | Product Owner |
-| Diego Felipe Montoya Carpintero | [diegomotoca](https://github.com/diegomotoca) | Developer |
-| Juan Diego Trujillo Montoya | [juan-trumo](https://github.com/juan-trimo) | Developer |
+| Diego Felipe Montoya Carpintero | [diegomontoca](https://github.com/diegomontoca) | Developer |
+| Juan Diego Trujillo Montoya | [juan-trumo](https://github.com/juan-trumo) | Developer |
 | Leonardo Augusto Mora Salazar | [Augustomoras](https://github.com/Augustomoras)| Scrum Master |
 
 ### Responsabilidades propuestas
@@ -124,29 +124,29 @@ Cada tarea deberá registrarse en la herramienta de gestión correspondiente, in
 | ID | Tarea | Responsable |
 |---|---|---|
 | T01 | Crear proyecto Android, paquetes y dependencias | Augustomoras |
-| T02 | Configurar cliente HTTP y conexión al backend | diegomotoca |
-| T03 | Implementar navegación base | juan-trimo |
+| T02 | Configurar cliente HTTP y conexión al backend | diegomontoca |
+| T03 | Implementar navegación base | juan-trumo |
 | T04 | Documentar arquitectura | AJDeLavalle |
 | T05 | Definir estrategia de pruebas | Augustomoras |
 | T06 | Diseñar pantallas de álbumes | AJDeLavalle |
-| T07 | Implementar modelo, repositorio y ViewModel de álbumes | diegomotoca |
-| T08 | Implementar catálogo de álbumes | juan-trimo |
+| T07 | Implementar modelo, repositorio y ViewModel de álbumes | diegomontoca |
+| T08 | Implementar catálogo de álbumes | juan-trumo |
 | T09 | Implementar detalle de álbum | AJDeLavalle |
-| T10 | Integrar navegación, carga y errores | diegomotoca |
-| T11 | Ejecutar pruebas Espresso HU01 y HU02 | Augustomoras / juan-trimo |
+| T10 | Integrar navegación, carga y errores | diegomontoca |
+| T11 | Ejecutar pruebas Espresso HU01 y HU02 | Augustomoras / juan-trumo |
 | T12 | Generar APK y documentar configuración | Augustomoras |
 
 ### Sprint 2 — Artistas y creación
 
 | ID | Tarea | Responsable |
 |---|---|---|
-| T13 | Implementar modelo, repositorio y ViewModel de artistas | diegomotoca |
-| T14 | Implementar listado de artistas | juan-trimo |
+| T13 | Implementar modelo, repositorio y ViewModel de artistas | diegomontoca |
+| T14 | Implementar listado de artistas | juan-trumo |
 | T15 | Implementar detalle de artista | AJDeLavalle |
 | T16 | Diseñar formulario de creación de álbum | AJDeLavalle |
 | T17 | Implementar formulario y validaciones | Augustomoras |
-| T18 | Integrar creación de álbum con API | diegomotoca |
-| T19 | Ejecutar pruebas Espresso HU03, HU04 y HU07 | juan-trimo / Augustomoras |
+| T18 | Integrar creación de álbum con API | diegomontoca |
+| T19 | Ejecutar pruebas Espresso HU03, HU04 y HU07 | juan-trumo / Augustomoras |
 | T20 | Realizar medición inicial de desempeño | AJDeLavalle |
 | T21 | Actualizar estrategia de pruebas, APK y arquitectura | Augustomoras |
 
@@ -154,14 +154,14 @@ Cada tarea deberá registrarse en la herramienta de gestión correspondiente, in
 
 | ID | Tarea | Responsable |
 |---|---|---|
-| T22 | Implementar modelo, repositorio y ViewModel de coleccionistas | juan-trimo |
-| T23 | Implementar listado de coleccionistas | diegomotoca |
+| T22 | Implementar modelo, repositorio y ViewModel de coleccionistas | juan-trumo |
+| T23 | Implementar listado de coleccionistas | diegomontoca |
 | T24 | Implementar detalle de coleccionista | AJDeLavalle |
 | T25 | Diseñar e implementar formulario de tracks | Augustomoras |
-| T26 | Integrar asociación de tracks con API | diegomotoca |
-| T27 | Ejecutar pruebas Espresso HU05, HU06 y HU08 | juan-trimo / Augustomoras |
+| T26 | Integrar asociación de tracks con API | diegomontoca |
+| T27 | Ejecutar pruebas Espresso HU05, HU06 y HU08 | juan-trumo / Augustomoras |
 | T28 | Realizar pruebas exploratorias | AJDeLavalle |
-| T29 | Revisar accesibilidad | juan-trimo |
+| T29 | Revisar accesibilidad | juan-trumo |
 | T30 | Medir desempeño final, generar APK y documentación | Augustomoras |
 
 **Importante:** esta tabla corresponde a la propuesta de distribución registrada en Requerimientos. La asignación definitiva deberá coincidir con los issues y milestones publicados.
