@@ -1,5 +1,3 @@
-# Accessibility Scanner — Sprint 3
-
 Revisión con **Accessibility Scanner** en un teléfono físico de las 8 pantallas de la app, antes y después de los cambios de accesibilidad de T31 ([#105](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/105)). Tarea T33 ([#92](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/92)); complementa el [Recorrido con TalkBack](./Recorrido-con-TalkBack-%E2%80%94-Sprint-3) y los [Chequeos automáticos de accesibilidad](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3).
 
 **En resumen:** el Scanner pasó de **14 a 22 sugerencias**. Las 8 nuevas tienen una sola causa: el texto «Ver detalles» de las tarjetas de las tres listas se ocultó a TalkBack, pero sigue visible, y el Scanner lo marca como «Texto no expuesto». Las demás pantallas quedaron igual.

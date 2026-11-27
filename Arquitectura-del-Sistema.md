@@ -1,5 +1,3 @@
-# Arquitectura del Sistema
-
 > **Estado:** Sprint 2. Refleja el código de la rama `develop` con las historias de las iteraciones 1 y 2 (HU01 catálogo, HU02 detalle de álbum, HU03 listado de artistas, HU04 detalle de artista y HU07 crear álbum) y las adelantadas del Sprint 3 (HU05 listado de coleccionistas, HU06 detalle de coleccionista y HU08 asociar tracks a un álbum).
 
 ## 1. Contexto

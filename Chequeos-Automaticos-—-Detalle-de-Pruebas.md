@@ -1,5 +1,3 @@
-# Chequeos automáticos — detalle de pruebas
-
 Resultado de cada prueba en los tres emuladores. Volver a [Chequeos automáticos de accesibilidad](./Chequeos-Automaticos-de-Accesibilidad-—-Sprint-3).
 
 ✅ pasa · ⏭️ omitida a propósito (el canario solo corre donde ATF revisa, API ≥ 34)

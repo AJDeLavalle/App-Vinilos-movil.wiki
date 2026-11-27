@@ -1,5 +1,3 @@
-# Recorrido con TalkBack — Sprint 3
-
 Recorrido con lector de pantalla de las 8 pantallas (T33, #92), parte de la revisión de accesibilidad de la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3) (sección 6). Los hallazgos quedaron como issues pendientes: [#108 DEF-08](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/108), [#109 DEF-09](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/109), [#110 DEF-10](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/110) (severidad media) y [#111](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/111) (severidad baja).
 
 Evidencia de la prueba de accesibilidad con lector de pantalla de las 8 pantallas de la app (HU01–HU08). Todo lo que aparece como "lo que dice TalkBack" es texto real tomado del log de TalkBack (no se inventó ninguna lectura) y se ve también en los videos y las capturas, donde TalkBack muestra su salida de voz en pantalla.

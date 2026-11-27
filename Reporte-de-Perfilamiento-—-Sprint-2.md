@@ -1,5 +1,3 @@
-# Reporte de perfilamiento — Sprint 2
-
 Perfilamiento de las historias de usuario de las iteraciones 1 y 2 (HU01, HU02, HU03, HU04 y HU07), y de las adelantadas del Sprint 3 (HU05, HU06 y HU08), antes y después de las optimizaciones del Sprint 2.
 
 **Conclusión:** en el APK que se entrega, las optimizaciones reducen la memoria total (PSS) entre 13 % y 24 % en Android 10 y 17, y el heap de Java entre 33 % y 48 % en Android 5.1. Tras 5 vueltas seguidas la memoria se estabiliza más abajo que antes (Android 17: de 68 a 50 MB). La CPU baja en todas las historias en Android 10 y 17, y el arranque en frío mejora entre 13 % y 19 %. En Android 10 desaparecen los tirones del detalle de álbum y del listado de artistas. En la red, la caché evita repetir consultas al volver a una pantalla, y músicos y bandas se piden en paralelo.

@@ -1,5 +1,3 @@
-# Estrategia de Pruebas — Sprint 3
-
 > **Estado:** Sprint 3 (iteración 3), del 17 al 27 de noviembre de 2026. Extiende la [estrategia del Sprint 2](Estrategia-de-Pruebas-—-Sprint-2) con pruebas de reconocimiento (aleatorias y de exploración sistemática), revisión de accesibilidad y perfilamiento en dispositivos físicos. Agrega el presupuesto y la distribución del esfuerzo de pruebas (sección 9).
 
 ## 1. Objetivo y alcance

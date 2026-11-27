@@ -1,5 +1,3 @@
-# Micro-optimizaciones — Sprint 2
-
 > **Estado:** Sprint 2. Cada optimización indica qué cambia, dónde, por qué mejora, en qué PR entró y cómo se verificó. Las mediciones comparativas por HU están en el reporte de perfilamiento (ver [Estrategia de Pruebas, sección 6](Estrategia-de-Pruebas-—-Sprint-2#6-análisis-de-desempeño)).
 
 Ruta base del código: `app/src/main/java/co/edu/uniandes/vinilos/`. Los PR están en [AJDeLavalle/App-Vinilos-movil](https://github.com/AJDeLavalle/App-Vinilos-movil).

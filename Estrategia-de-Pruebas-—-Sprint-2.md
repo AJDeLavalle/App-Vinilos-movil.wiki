@@ -1,5 +1,3 @@
-# Estrategia de Pruebas — Sprint 2
-
 > **Estado:** Sprint 2 (iteración 2). Extiende la [estrategia del Sprint 1](Sprint-No.1-‐-Iteración-No.-1-de-Desarrollo#6-estrategia-de-pruebas) con HU03, HU04 y HU07, y con las HU05, HU06 y HU08 adelantadas del Sprint 3. Añade análisis de desempeño y análisis estático.
 
 ## 1. Objetivo y alcance

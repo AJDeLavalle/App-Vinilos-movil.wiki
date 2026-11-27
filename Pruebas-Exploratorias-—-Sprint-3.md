@@ -1,5 +1,3 @@
-# Pruebas Exploratorias — Sprint 3
-
 20 casos de exploración (T38, #97) sobre las 8 HU, según la sección 5.6 de la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3). La exploración fue **asistida por un agente**: un agente de IA diseñó cada caso, manejó el emulador por `adb` como lo haría una persona intentando romper la app (cortar la red, rotar, matar el proceso, datos extremos, toques repetidos) y juzgó el resultado. Cada caso quedó grabado.
 
 **Entorno:** APK debug de `develop` (1883105) en el emulador Android 10 (API 29), contra el backend local. **Resultado:** 17 casos OK y 3 fallos, registrados como issues pendientes: [DEF-11 #114](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/114) (baja), [DEF-12 #115](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/115) (media/baja) y [DEF-13 #116](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/116) (baja/media). Scripts reutilizables: [`scripts/`](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/exploratorias/scripts/lib.sh) (`lib.sh` y `exNN.sh`).

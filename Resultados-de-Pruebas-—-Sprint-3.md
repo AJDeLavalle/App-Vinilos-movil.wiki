@@ -1,5 +1,3 @@
-# Resultados de Pruebas — Sprint 3
-
 Resumen de todas las pruebas del Sprint 3 sobre el código final de `develop` (commit `6326c89`, 26-nov), según la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3). Cada sección enlaza a su página con el detalle y la evidencia.
 
 ## Regresión automatizada (contra daños colaterales)

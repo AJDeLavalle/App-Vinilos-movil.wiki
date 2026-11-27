@@ -1,5 +1,3 @@
-# Resultados de Monkey — Sprint 3
-
 Resultados de las pruebas de reconocimiento aleatorio de la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3) (secciones 5.1 a 5.4): Monkey (T35, #94) y Monkey mejorado (T36, #95). Los scripts que los generan están en el repositorio, en [`docs/pruebas/sprint-3/monkey/`](https://github.com/AJDeLavalle/App-Vinilos-movil/tree/develop/docs/pruebas/sprint-3/monkey).
 
 **En resumen:** 3 semillas × 5.000 eventos con cada técnica, en el emulador API 29 (Android 10) contra BackVynils local. Sin crashes ni ANR, así que no hubo defectos que reportar como issues. El Monkey normal visitó 7 de 8 pantallas (nunca Crear álbum); el mejorado, las 8.
