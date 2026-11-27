@@ -1,8 +1,8 @@
-> **Estado:** Sprint 3 (iteración 3), del 17 al 27 de noviembre de 2026. Extiende la [estrategia del Sprint 2](Estrategia-de-Pruebas-—-Sprint-2) con pruebas de reconocimiento (aleatorias y de exploración sistemática), revisión de accesibilidad y perfilamiento en dispositivos físicos. Agrega el presupuesto y la distribución del esfuerzo de pruebas (sección 9).
+> **Estado:** Sprint 3 (iteración 3), del 17 al 28 de noviembre de 2026 (cierre oficial de la entrega). Extiende la [estrategia del Sprint 2](Estrategia-de-Pruebas-—-Sprint-2) con pruebas de reconocimiento (aleatorias y de exploración sistemática), revisión de accesibilidad y perfilamiento en emuladores. Agrega el presupuesto y la distribución del esfuerzo de pruebas (sección 9).
 
 ## 1. Objetivo y alcance
 
-**Objetivo:** cerrar el MVP con evidencia de que las 8 historias de usuario cumplen sus criterios de aceptación, de que los cambios del sprint no rompen lo existente y de que la app es accesible y tiene un desempeño aceptable en teléfonos reales.
+**Objetivo:** cerrar el MVP con evidencia de que las 8 historias de usuario cumplen sus criterios de aceptación, de que los cambios del sprint no rompen lo existente y de que la app es accesible y tiene un desempeño aceptable (medido en emuladores; ver la limitación de la sección 4).
 
 | Alcance | Historias | Qué se prueba en este sprint |
 |---|---|---|
@@ -23,7 +23,7 @@ Las HU05, HU06 y HU08 se implementaron en el Sprint 2. En este sprint solo se ve
 | Reconocimiento por exploración sistemática | Recorrido automático de todas las pantallas alcanzables | Firebase Test Lab, prueba Robo | JT | **Nueva** |
 | Exploratoria asistida por agente | 20 casos guiados por la matriz de la sección 5 | Agente de IA que maneja el emulador por `adb`; APK debug y backend local | JT | **Nueva** |
 | Accesibilidad | Etiquetas, tamaño de objetivos táctiles, contraste, lector de pantalla, escala de fuente | Accessibility Scanner, TalkBack, checklist | AJ | **Nueva** |
-| Desempeño | Memoria, arranque, fluidez y CPU por HU | Android Studio Profiler y `docs/desempeno/perfilar-hu.sh` | LM | Se mide en dispositivos físicos |
+| Desempeño | Memoria, arranque, fluidez y CPU por HU | `docs/desempeno/perfilar-hu.sh` y trazas de Perfetto | LM | Se mide en los 3 emuladores, con un corte final antes/después; no se midió en teléfono físico (ver sección 4) |
 | Análisis estático | Defectos de calidad y compatibilidad con API 22 | Android Lint (`checkAllWarnings`, `abortOnError`) | Quien abre el PR | Se mantiene |
 
 ## 3. Pruebas E2E automatizadas
@@ -46,10 +46,11 @@ Si una corrección del sprint (por ejemplo, la mitigación de DEF-07 o un ajuste
 | Emulador Pixel 4 | API 29 (Android 10) | Regresión E2E, Monkey y exploratorias (Monkey se ejecutó aquí en lugar de en API 37) |
 | Emulador Medium Phone | API 37 (Android 17) | Versión objetivo: regresión E2E |
 | Motorola Edge 40 | Android 15 | Teléfono físico del Accessibility Scanner ([Accessibility Scanner — Sprint 3](./Accessibility-Scanner-%E2%80%94-Sprint-3)) |
+| POCO X7 Pro | Android 16 | Segundo teléfono físico del Accessibility Scanner (Antonio) |
 | Fujitsu F01L | Android 8.1 (API 27) | Teléfono físico de Firebase Test Lab (Robo) |
 | MediumPhone virtual | API 37 (Android 17) | Dispositivo virtual de Firebase Test Lab (Robo) |
 
-El perfilamiento y la regresión E2E se hicieron en los 3 emuladores (sin teléfonos físicos propios), como en el Sprint 2. Los únicos teléfonos físicos usados fueron el Motorola Edge 40 (Accessibility Scanner) y el Fujitsu F01L de Firebase Test Lab (Robo). **Limitación:** la regresión E2E no se ejecutó en dispositivo físico, porque el equipo no tuvo teléfonos propios conectables en esta iteración; se cubrió con los emuladores de API 22, 29 y 37 (76/77 con 1 omitida, 76/77 con 1 omitida y 77/77). El detalle está en [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3).
+El perfilamiento y la regresión E2E se hicieron en los 3 emuladores (sin teléfonos físicos propios), como en el Sprint 2. Los únicos teléfonos físicos usados fueron el Motorola Edge 40 y el POCO X7 Pro (Accessibility Scanner) y el Fujitsu F01L de Firebase Test Lab (Robo). **Limitación:** la regresión E2E no se ejecutó en dispositivo físico, porque el equipo no tuvo teléfonos propios conectables en esta iteración; se cubrió con los emuladores de API 22, 29 y 37 (76/77 con 1 omitida, 76/77 con 1 omitida y 77/77). El detalle está en [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3).
 
 | Backend | Build | URL |
 |---|---|---|
@@ -74,34 +75,34 @@ Los dispositivos físicos y Firebase Test Lab usan el APK release contra Heroku,
 | Escaneo automático | Accessibility Scanner sobre las 8 pantallas principales en un dispositivo físico | Cada sugerencia queda corregida o justificada |
 | Etiquetas | Revisión de `contentDescription` y semántica de Compose en imágenes e íconos | Todo elemento interactivo o informativo tiene etiqueta; las imágenes decorativas no |
 | Objetivos táctiles | Accessibility Scanner y revisión de código | Mínimo 48 × 48 dp |
-| Contraste | Accessibility Scanner | 4,5:1 para texto normal y 3:1 para texto grande |
+| Contraste | Accessibility Scanner y prueba unitaria `ColorContrastTest` (paletas clara y oscura) | 4,5:1 para texto normal y 3:1 para texto grande |
 | Lector de pantalla | Recorrido de las 8 HU con TalkBack | Cada flujo se completa sin ver la pantalla; el orden de lectura es lógico; resultados en [Recorrido con TalkBack — Sprint 3](./Recorrido-con-TalkBack-%E2%80%94-Sprint-3) |
 | Escala de fuente | Tamaño de fuente del sistema al máximo | Sin textos cortados ni superpuestos |
 | Chequeos automáticos | ATF activado en las pruebas E2E y en una suite que recorre las 8 pantallas en todos sus estados (API ≥ 34) | Ningún resultado de severidad error; resultados en [Chequeos automáticos de accesibilidad — Sprint 3](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3) |
 
-Resultados: [Accessibility Scanner — Sprint 3](./Accessibility-Scanner-%E2%80%94-Sprint-3) (antes y después, con capturas), [Recorrido con TalkBack — Sprint 3](./Recorrido-con-TalkBack-%E2%80%94-Sprint-3) y [Chequeos automáticos de accesibilidad — Sprint 3](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3).
+Resultados: [Accessibility Scanner — Sprint 3](./Accessibility-Scanner-%E2%80%94-Sprint-3) (antes y después, con capturas), [Recorrido con TalkBack — Sprint 3](./Recorrido-con-TalkBack-%E2%80%94-Sprint-3) y [Chequeos automáticos de accesibilidad — Sprint 3](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3). Resumen y buenas prácticas aplicadas: [Reporte de Accesibilidad — Sprint 3](./Reporte-de-Accesibilidad-%E2%80%94-Sprint-3).
 
 ## 7. Análisis de desempeño
 
 Se usa el mismo método del [Sprint 2, sección 6](Estrategia-de-Pruebas-—-Sprint-2#6-análisis-de-desempeño), con dos cambios:
 
-- **Dispositivos físicos:** se perfilan las 8 HU en los 3 teléfonos de la sección 4. Esto corrige la limitación del Sprint 2, que solo usó emuladores.
-- **Dos cortes:** uno intermedio (24-nov) y uno final sobre el APK que se entrega, para comparar antes y después de las correcciones del sprint.
+- **Emuladores, sin teléfonos físicos (limitación):** se perfilan las 8 HU en los 3 emuladores de la sección 4 (API 22, 29 y 37), como en el Sprint 2. No hubo teléfonos propios conectables en esta iteración, así que la limitación del Sprint 2 sigue pendiente.
+- **Un corte final con 3 rondas:** se compara el tag `v2.0-sprint2` (antes) con `develop` final (después), con 3 rondas por versión (se reporta la mediana) y trazas de Perfetto en lugar de capturas del Android Studio Profiler. No hubo corte intermedio.
 
 | Métrica | Fuente |
 |---|---|
-| Memoria: heap Java, heap nativo y PSS | Android Studio Profiler y `dumpsys meminfo` |
+| Memoria: heap Java, heap nativo y PSS | `dumpsys meminfo` |
 | Arranque en frío y en caliente (mediana de 5) | `am start -W` |
 | Fotogramas con tirones | `dumpsys gfxinfo` |
-| CPU en reposo y en uso | Android Studio Profiler |
+| CPU de la app | `/proc/<pid>/stat` y trazas de Perfetto |
 
-Resultados en el reporte de perfilamiento del Sprint 3 en la wiki y datos crudos en `docs/desempeno/sprint-3/`.
+Resultados y datos crudos en el [Reporte de Perfilamiento — Sprint 3](./Reporte-de-Perfilamiento-%E2%80%94-Sprint-3).
 
 ## 8. Estrategia contra daños colaterales
 
 | Medida | Cómo |
 |---|---|
-| Regresión completa en cada PR | Unitarias y 43 casos de UI antes de integrar a `develop` |
+| Regresión completa en cada PR | Unitarias y 77 casos de UI (43 base + 34 nuevas) antes de integrar a `develop` |
 | Varias versiones de Android | Regresión E2E en API 22, 29 y 37 (emuladores) antes del release; no se ejecutó en teléfono físico (sección 4) |
 | Checklist de revisión de PR (acción A3 de la retrospectiva) | Compila, pruebas en verde, DoD cumplida, sin duplicados; aprobado por otro integrante |
 | Lint sin advertencias | `abortOnError` rompe el build si aparece una advertencia nueva |
@@ -151,7 +152,7 @@ La distribución sigue las tareas asignadas en las actas del Sprint 3: T28 recon
 | Fecha | Hito |
 |---|---|
 | 23-nov | Aceptación de HU06 y HU08; mitigación de DEF-07 integrada |
-| 24-nov | Primer corte de perfilamiento; 12 de 20 casos exploratorios; checklist de accesibilidad ejecutado |
+| 24-nov | 12 de 20 casos exploratorios; checklist de accesibilidad ejecutado |
 | 25-nov | Monkey y Robo ejecutados; correcciones de accesibilidad en PR |
 | 26-nov | Regresión completa sobre `develop`; corte final de perfilamiento |
 | 27-nov | Release final etiquetado sobre `main` y resultados publicados |
@@ -164,7 +165,7 @@ La distribución sigue las tareas asignadas en las actas del Sprint 3: T28 recon
   - Monkey y Robo terminan sin crashes ni ANR, o cada falla tiene un issue.
   - Los 20 casos exploratorios están ejecutados y documentados.
   - El Accessibility Scanner no tiene sugerencias sin corregir ni justificar en las 8 pantallas.
-  - El perfilamiento de las 8 HU en 3 dispositivos físicos está publicado.
+  - El perfilamiento de las 8 HU en los 3 emuladores (API 22, 29 y 37), con un corte final antes/después, está publicado; no se hizo en teléfonos físicos (limitación de la sección 4).
   - No hay defectos bloqueantes ni altos abiertos.
 
 ## 11. Reporte de defectos y resultados

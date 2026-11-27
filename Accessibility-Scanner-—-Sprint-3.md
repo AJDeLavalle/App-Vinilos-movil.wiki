@@ -119,9 +119,9 @@ Por cada pantalla: el resumen del Scanner (pantalla con los elementos marcados e
 
 ## Ejecución Antonio
 
-Segunda ronda del Scanner en otro teléfono físico, para confirmar los resultados de la primera. Se usaron las mismas 8 pantallas y los mismos datos.
+Segunda ronda del Scanner en otro teléfono físico, para confirmar los resultados de la primera ronda con T31 (Motorola Edge 40: 22 sugerencias, 7 en Álbumes). Se usaron las mismas 8 pantallas y los mismos datos.
 
-**En resumen:** el Scanner pasó de **16 a 23 sugerencias**. Se confirma la causa de la primera ronda: las sugerencias nuevas son «Texto no expuesto: Ver detalles» en las tarjetas de Álbumes (4), Artistas (2) y Coleccionistas (2). La diferencia de totales con la primera ronda está solo en el texto que el Scanner reconoce dentro de las portadas de Álbumes, que varía entre teléfonos. Las otras 7 pantallas dieron exactamente lo mismo.
+**En resumen:** el Scanner pasó de **16 a 23 sugerencias**. Se confirma la causa de la primera ronda: las sugerencias nuevas son «Texto no expuesto: Ver detalles» en las tarjetas de Álbumes (4), Artistas (2) y Coleccionistas (2). La diferencia de totales con la primera ronda (estado con T31) está solo en el texto que el Scanner reconoce dentro de las portadas de Álbumes, que varía entre teléfonos. Las otras 7 pantallas dieron exactamente lo mismo.
 
 ### Entorno
 
@@ -165,7 +165,7 @@ Segunda ronda del Scanner en otro teléfono físico, para confirmar los resultad
 #### Comparación con la primera ronda
 
 - **Se confirma el hallazgo principal.** Las 8 sugerencias «Texto no expuesto: Ver detalles» salen igual en los dos teléfonos y tienen la causa descrita en el [Análisis](#análisis).
-- **Lo único que cambia es el texto dentro de las portadas.** El Scanner reconoce texto en la imagen (OCR) y el resultado depende del teléfono, la resolución y el tema: con T31, aquí Álbumes tuvo 8 sugerencias y en la primera ronda 7, por un texto de portada más. No depende del código de la app; esas portadas ya tienen su descripción.
+- **Lo único que cambia es el texto dentro de las portadas.** El Scanner reconoce texto en la imagen (OCR) y el resultado depende del teléfono, la resolución y el tema: con T31, aquí Álbumes tuvo 8 sugerencias y en la primera ronda (estado con T31 en el Motorola Edge 40) 7, por un texto de portada más. No depende del código de la app; esas portadas ya tienen su descripción.
 - **Nuevo en el después:** gracias a [#112](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/112), el Scanner identifica cada elemento por su `resource-id` (`album_item_100`, `nav_albums_tab`…) en lugar de solo coordenadas, lo que facilita ubicar cada sugerencia en el código.
 
 ### Android Lint (antes y después)

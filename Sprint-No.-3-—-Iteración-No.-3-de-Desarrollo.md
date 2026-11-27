@@ -1,4 +1,4 @@
-**Equipo:** Oozma Kappa — Grupo 01 · **Periodo:** 17 al 27 de noviembre de 2026  
+**Equipo:** Oozma Kappa — Grupo 01 · **Periodo:** 17 al 28 de noviembre de 2026  
 **Milestone:** Sprint 3 · **Capacidad comprometida:** 15 SP  
 **Product Owner:** Antonio José De Lavalle · **Scrum Master:** Leonardo Augusto Mora  
 **Developers:** Diego Felipe Montoya, Juan Diego Trujillo
@@ -19,7 +19,7 @@
 
 ## 1. Sprint Goal
 
-> Cerrar el MVP con evidencia verificable: aceptar formalmente las HU05, HU06 y HU08, ejecutar la regresión completa de las 8 HU, incorporar pruebas de reconocimiento y exploración sistemática, revisar accesibilidad, medir desempeño en dispositivos físicos, mitigar DEF-07 y entregar el APK final —sin rehacer historias ya implementadas.
+> Cerrar el MVP con evidencia verificable: aceptar formalmente las HU05, HU06 y HU08, ejecutar la regresión completa de las 8 HU, incorporar pruebas de reconocimiento y exploración sistemática, revisar accesibilidad, medir desempeño en emuladores, mitigar DEF-07 y entregar el APK final —sin rehacer historias ya implementadas.
 
 ## 2. Ajustes frente a Inception
 
@@ -64,7 +64,7 @@ Criterios de aceptación de HU01…HU08; PR aprobado por otro integrante; **77 E
 | 21-nov | 9,0 | 9 | Trabajo en curso (accesibilidad, Monkey, Robo, exploratorias) |
 | 22-nov | 7,5 | 9 | Trabajo en curso (accesibilidad, Monkey, Robo, exploratorias) |
 | 23-nov | 6,0 | 9 | Trabajo en curso (accesibilidad, Monkey, Robo, exploratorias) |
-| 24-nov | 4,5 | 9 | Trabajo en curso; corte 1 de perfilamiento |
+| 24-nov | 4,5 | 9 | Trabajo en curso |
 | 25-nov | 3,0 | 9 | Trabajo en curso (Robo y accesibilidad) |
 | 26-nov | 1,5 | 5 | DEF-07 (#83, 1 SP) y pruebas de reconocimiento (T28, #45, 3 SP) cerradas |
 | 27-nov | 0,0 | | Pendientes T29 (#47, 2 SP) y T30 (#48, 3 SP); se llena al cierre |
@@ -94,7 +94,7 @@ Se conserva **MVVM + Repository + Service Adapter + MemoryCache + AppContainer**
 | Sistemática | Firebase Test Lab — Robo | JT |
 | Exploratoria | 20 casos, exploración asistida por agente en emulador API 29 | JT |
 | Accesibilidad | Accessibility Scanner, TalkBack | AJ |
-| Desempeño | Profiler, 3 físicos, 2 cortes | LM |
+| Desempeño | Script `perfilar-hu.sh` y Perfetto, 3 emuladores, 1 corte final (sin teléfonos físicos) | LM |
 | Estático | Android Lint | Quien abre el PR |
 
 Sin daños colaterales: regresión completa en cada PR, API 22/29/37 en emuladores, repositorios falsos, `squash and merge` y checklist de revisión. Resultados y defectos desde **DEF-08** como issues. Detalle en la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3) y resultados en [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3).

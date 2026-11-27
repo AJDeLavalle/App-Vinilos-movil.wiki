@@ -184,8 +184,8 @@ Todas las actas del Sprint 2 en un solo documento: [Evidencia de reuniones — s
 - [x] Inventario, scripts Espresso, reporte de defectos — [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3)
 - [x] Pruebas de reconocimiento aleatorias y exploración sistemática — [Monkey](./Resultados-de-Monkey-%E2%80%94-Sprint-3) · [Robo](./Resultados-de-Robo-%E2%80%94-Sprint-3) · [Exploratorias](./Pruebas-Exploratorias-%E2%80%94-Sprint-3)
 - [x] Revisión de accesibilidad — [Recorrido con TalkBack](./Recorrido-con-TalkBack-%E2%80%94-Sprint-3) · [Accessibility Scanner](./Accessibility-Scanner-%E2%80%94-Sprint-3) · [Chequeos automáticos](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3)
-- [ ] Reporte de accesibilidad — pendiente ([Reporte de Accesibilidad — Sprint 3](./Reporte-de-Accesibilidad-%E2%80%94-Sprint-3))
-- [ ] Reporte de perfilamiento del Sprint 3 — pendiente ([Reporte de Perfilamiento — Sprint 3](./Reporte-de-Perfilamiento-%E2%80%94-Sprint-3))
+- [x] Reporte de accesibilidad — [Reporte de Accesibilidad — Sprint 3](./Reporte-de-Accesibilidad-%E2%80%94-Sprint-3)
+- [x] Reporte de perfilamiento del Sprint 3 — [Reporte de Perfilamiento — Sprint 3](./Reporte-de-Perfilamiento-%E2%80%94-Sprint-3)
 - [ ] APK final — pendiente (avance: [Release v3.0-sprint3-avance](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/tag/v3.0-sprint3-avance))
 
 ## Dailies / reuniones
