@@ -110,6 +110,8 @@ Sprint inicial de planeación y diseño de la app móvil **Vinilos**. Objetivos:
 | 2 | 12-oct-2026 | [Acta 03](https://github.com/user-attachments/files/33587259/Acta_03_2026-10-12.pdf) |
 | 2 | 16-oct-2026 | [Acta 04](https://github.com/user-attachments/files/33587265/Acta_04_2026-10-16.pdf) |
 
+Todas las actas del Sprint 0 en un solo documento: [Evidencia de reuniones — semanas 1 y 2](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Evidencia_Reuniones_Semanas_1_y_2.pdf).
+
 ## Retrospectiva Inception
 
 Acta y análisis en [Retrospectiva Sprint No. 0](./Retrospectiva-Sprint-No.-0--%E2%80%90-Inception) · [acta (PDF)](https://github.com/user-attachments/files/33910530/Acta.Retrospectiva.Sprint.No.0.pdf).
@@ -164,6 +166,8 @@ Todas las actas del Sprint 1 en un solo documento: [Evidencia de reuniones — s
 | 10-nov-2026 | [Acta No. 3](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S2_03_2026-11-10.pdf) |
 | 14-nov-2026 | [Acta No. 4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S2_04_2026-11-14.pdf) |
 
+Todas las actas del Sprint 2 en un solo documento: [Evidencia de reuniones — semanas 5 y 6](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Evidencia_Reuniones_Semanas_5_y_6.pdf).
+
 ## Retrospectiva
 [Retrospectiva del Sprint 2](./Retrospectiva-del-Sprint-2-%E2%80%94-Iteraci%C3%B3n-No.-2)
 
@@ -191,6 +195,8 @@ Todas las actas del Sprint 1 en un solo documento: [Evidencia de reuniones — s
 | 7 | 20-nov-2026 | [Acta No. 2](https://github.com/user-attachments/files/35251593/Acta_02_2026-11-20.pdf) |
 | 8 | 24-nov-2026 | [Acta No. 3](https://github.com/user-attachments/files/35437817/Acta_03_2026-11-24.pdf) |
 | 8 | 26-nov-2026 | [Acta No. 4](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S3_04_2026-11-26.pdf) |
+
+Todas las actas del Sprint 3 en un solo documento: [Evidencia de reuniones — semanas 7 y 8](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Evidencia_Reuniones_Semanas_7_y_8.pdf).
 
 ## Retrospectiva
 Pendiente: se registra después del cierre del sprint.
