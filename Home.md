@@ -21,21 +21,14 @@
 
 ## Iteración actual: Sprint 3 — accesibilidad y pruebas de reconocimiento
 
-| Documento | Qué contiene |
-|---|---|
-| **[Plan del Sprint 3](./Sprint-No.-3-%E2%80%94-Iteraci%C3%B3n-No.-3-de-Desarrollo)** | Alcance, tareas y responsables de la iteración. |
-| **[Estrategia de Pruebas](./Estrategia-de-Pruebas-—-Sprint-3)** | Qué se prueba, con qué técnica y herramienta, y cómo validarlo. |
-| **[Resultados de Pruebas](./Resultados-de-Pruebas-—-Sprint-3)** | Resumen de unitarias, E2E en API 22/29/37, Monkey, Robo, exploratorias y accesibilidad. |
-| [Pruebas Exploratorias](./Pruebas-Exploratorias-—-Sprint-3) | Exploración asistida por agente, emulador API 29, responsable JT: 20 casos, cada uno con su video. |
-| [Monkey y Monkey mejorado](./Resultados-de-Monkey-—-Sprint-3) | 3 semillas por técnica y comparación de cobertura de pantallas. |
-| [Robo (Firebase Test Lab)](./Resultados-de-Robo-—-Sprint-3) | 3 corridas en un dispositivo virtual (API 37) y uno físico (API 27), con video. |
-| [Recorrido con TalkBack](./Recorrido-con-TalkBack-—-Sprint-3) | Las 8 HU con navegación lineal y exploración táctil, con video y respuestas del codelab. |
-| [Chequeos automáticos de accesibilidad](./Chequeos-Automaticos-de-Accesibilidad-—-Sprint-3) | Accessibility Test Framework dentro de las pruebas E2E. |
-| [Accessibility Scanner](./Accessibility-Scanner-—-Sprint-3) | Las 8 pantallas en un teléfono físico, antes y después de las mejoras de accesibilidad (T31, [PR #105](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/105)), con capturas. |
-| [Retrospectiva del Sprint 2](./Retrospectiva-del-Sprint-2-%E2%80%94-Iteraci%C3%B3n-No.-2) | Estimación y velocidad de la iteración 2, y acciones de mejora. |
-| [Micro-optimizaciones — Sprint 2](./Micro%E2%80%90optimizaciones-%E2%80%94-Sprint-2) | Buenas prácticas de memoria y ANR aplicadas en el código. |
-| [Reporte de Perfilamiento — Sprint 3](./Reporte-de-Perfilamiento-%E2%80%94-Sprint-3) | Desempeño de las 8 HU (se publica pronto). |
-| [Reporte de Accesibilidad — Sprint 3](./Reporte-de-Accesibilidad-%E2%80%94-Sprint-3) | Buenas prácticas de accesibilidad aplicadas y su evidencia (se publica pronto). |
+| Tema | Página principal | Detalle |
+|---|---|---|
+| Plan | **[Plan del Sprint 3](./Sprint-No.-3-%E2%80%94-Iteraci%C3%B3n-No.-3-de-Desarrollo)** | Alcance, tareas, burndown e índice de la entrega. |
+| Pruebas | **[Estrategia de Pruebas](./Estrategia-de-Pruebas-—-Sprint-3)** · **[Resultados de Pruebas](./Resultados-de-Pruebas-—-Sprint-3)** | [Monkey y Monkey mejorado](./Resultados-de-Monkey-—-Sprint-3) · [Robo (Firebase Test Lab)](./Resultados-de-Robo-—-Sprint-3) · [Exploratorias asistidas por agente](./Pruebas-Exploratorias-—-Sprint-3) |
+| Accesibilidad | **[Reporte de Accesibilidad](./Reporte-de-Accesibilidad-%E2%80%94-Sprint-3)** | [Accessibility Scanner](./Accessibility-Scanner-—-Sprint-3) · [Recorrido con TalkBack](./Recorrido-con-TalkBack-—-Sprint-3) · [Chequeos automáticos](./Chequeos-Automaticos-de-Accesibilidad-—-Sprint-3) |
+| Desempeño | **[Reporte de Perfilamiento](./Reporte-de-Perfilamiento-%E2%80%94-Sprint-3)** | [Micro-optimizaciones: memoria y ANR](./Micro%E2%80%90optimizaciones-%E2%80%94-Sprint-2) |
+| Diseño | **[Arquitectura del Sistema](./Arquitectura-del-Sistema)** | Diagramas y decisiones, actualizados al Sprint 3. |
+| Retrospectiva | **[Retrospectiva del Sprint 2](./Retrospectiva-del-Sprint-2-%E2%80%94-Iteraci%C3%B3n-No.-2)** | Estimación y velocidad de la iteración 2, y acciones de mejora. |
 
 ---
 
