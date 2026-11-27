@@ -84,7 +84,6 @@ Esta wiki está organizada para facilitar la búsqueda de información y la gest
 - **Daily No.2:** [Daily <20-nov-2026 / Sprint 3>](https://github.com/user-attachments/files/35251593/Acta_02_2026-11-20.pdf)
 - **Daily No.3:** [Daily <24-nov-2026 / Sprint 3>](https://github.com/user-attachments/files/35437817/Acta_03_2026-11-24.pdf)
 - **Daily No.4:** [Daily <26-nov-2026 / Sprint 3>](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/actas/Acta_S3_04_2026-11-26.pdf)
-- **Daily No.4:** [Daily <xx-nov-2026 / Sprint 3>]()
 
 ## Retrospectiva
 - **Inception:** [Retrospectiva Inception](./Retrospectiva-Sprint-No.-0--%E2%80%90-Inception)
