@@ -164,13 +164,13 @@ Para no saturar el diagrama no se dibujan las dependencias de detalle (por ejemp
 | `ui.tracks` | `AssociateTrackScreen`, `AssociateTrackViewModel`, `TrackForm` (HU08) |
 | `ui.artists` | `ArtistListScreen`, `ArtistListViewModel`, `ArtistDetailScreen`, `ArtistDetailViewModel` (HU03, HU04) |
 | `ui.collectors` | `CollectorListScreen`, `CollectorListViewModel`, `CollectorDetailScreen`, `CollectorDetailViewModel` (HU05, HU06) |
-| `ui.common` | `StateViews` (`LoadingView`, `EmptyView`, `ErrorView`), `DetailSections`, `ErrorType` |
+| `ui.common` | `StateViews` (`LoadingView`, `EmptyView`, `ErrorView`), `DetailSections`, `ErrorType`, `VinilosTopBar` (barra superior con título como encabezado y botón de regreso; crece con la fuente grande), `ViewDetailsLink` (enlace «Ver detalles ›» de las tarjetas; el «›» queda oculto a TalkBack), `TestTagsAsResourceId` (`Modifier.exposeTestTagsAsResourceId()`: expone los `testTag` como resource-id para uiautomator y Firebase Robo) |
 | `ui.theme` | `VinilosTheme`, colores y tipografía |
 | `domain.model` | `Album`, `Track`, `Comment`, `Performer`, `Artist`, `ArtistType`, `ArtistPrize`, `Collector`, `NewAlbum`, `NewTrack` y las excepciones `AlbumNotFoundException`, `ArtistNotFoundException`, `CollectorNotFoundException`, `InvalidAlbumException`, `InvalidTrackException` |
 | `domain.repository` | `AlbumRepository`, `ArtistRepository`, `CollectorRepository` |
 | `data.repository` | `AlbumRepositoryImpl`, `ArtistRepositoryImpl`, `CollectorRepositoryImpl` |
 | `data.cache` | `MemoryCache`, `getOrLoad()` |
-| `data.remote` | `AlbumApiService`, `ArtistApiService`, `CollectorApiService`, los tres `*ServiceAdapter` y las funciones `toDomain()` |
+| `data.remote` | `AlbumApiService`, `ArtistApiService`, `CollectorApiService`, los tres `*ServiceAdapter`, `UserAgentInterceptor` y las funciones `toDomain()` |
 | `data.remote.dto` | `AlbumDto`, `NewAlbumDto`, `NewTrackDto`, `TrackDto`, `CommentDto`, `PerformerDto`, `ArtistDto`, `PrizeDto`, `PerformerPrizeDto`, `CollectorDto`, `CollectorAlbumDto` |
 
 La capa `domain` no depende de ninguna otra: `ui` y `data` dependen de ella. Así la UI no conoce Retrofit ni los DTO.
@@ -529,6 +529,7 @@ El Sprint 3 no agregó componentes nuevos. Los cambios técnicos fueron estos:
 | Barra inferior con fuente al 200 % | La barra limita la escala de fuente de sus etiquetas (`MAX_NAV_LABEL_FONT_SCALE`) para no partir «Coleccionistas». | [#113](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/113) |
 | `testTag` como `resource-id` | `Modifier.exposeTestTagsAsResourceId()` expone los `testTag` a uiautomator y Firebase Robo. | [#112](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/112) |
 | Ruta de arranque `start_route` | `MainActivity` abre una pantalla interna con el extra `start_route`, solo cuando `BuildConfig.DEBUG` es verdadero; sirve para el Monkey mejorado. | [#106](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/106) |
+| Enlace «Ver detalles ›» | `ui.common.ViewDetailsLink` unifica el enlace de las tarjetas de los listados: TalkBack lee «Ver detalles» y el «›» queda oculto (`clearAndSetSemantics`). | [#118](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/118), [#119](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/119) |
 
 ## 6. Modelo de datos
 
@@ -647,4 +648,4 @@ Cada nueva historia sigue el mismo esquema: un DTO y su `toDomain()` en `data.re
 |--------|--------|
 | 1 | Diagramas de componentes, paquetes y clases de HU01/HU02; modelo de datos del backend y su cobertura en la app |
 | 2 | Diagramas de componentes, paquetes y clases ampliados a HU01 a HU08 (artistas, crear álbum, coleccionistas, asociar tracks); `data.cache.MemoryCache`; un solo cliente HTTP; backend de producción en Heroku; modelo de datos y decisiones actualizados |
-| 3 | Versión final; ajustes de accesibilidad, DEF-07 y ganchos de prueba (sección «Ajustes del Sprint 3») |
+| 3 | Versión final sin componentes nuevos (sección «Ajustes del Sprint 3»): `UserAgentInterceptor` en el cliente HTTP compartido para DEF-07 (#103); semántica de accesibilidad en las 8 pantallas (#105); `testTag` expuestos como resource-id con `exposeTestTagsAsResourceId()` (#112); barra inferior legible con la fuente al 200 % (#113); `ui.common.ViewDetailsLink` para el enlace «Ver detalles ›» de los listados (#118, #119) |

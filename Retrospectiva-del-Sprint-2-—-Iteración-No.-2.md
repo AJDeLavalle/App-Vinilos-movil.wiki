@@ -47,6 +47,19 @@ xychart-beta
 
 **Velocidad:** Sprint 1 = 6 SP. Sprint 2 = 10 SP comprometidos y aceptados (100 %), más 10 SP adelantados del Sprint 3.
 
+```mermaid
+xychart-beta
+    title "Velocidad por sprint (Oozma Kappa)"
+    x-axis ["Sprint 1", "Sprint 2"]
+    y-axis "Story Points" 0 --> 20
+    bar "Terminados" [6, 20]
+    line "Comprometidos" [6, 10]
+```
+
+*Barras: SP terminados. Línea: SP comprometidos. Sprint 1 según la [Retrospectiva del Sprint 1](Retrospectiva-del-Sprint-1-—-Iteración-No.-1); Sprint 2 según la tabla de la sección 2.*
+
+**Lectura de la velocidad:** en el Sprint 1 el equipo terminó justo lo comprometido (6 de 6 SP); en el Sprint 2 duplicó el compromiso (20 de 10 SP), pero los 10 SP extra son HU adelantadas del Sprint 3 (HU05, HU06 y HU08), no una mejora de productividad.
+
 **Lectura de la gráfica:** la línea real se quedó en 7 SP durante ocho días y cayó a cero el 14 de noviembre. Las HU03 y HU07 estaban desarrolladas antes, pero sus PRs dependían unos de otros y se integraron juntos en la noche del 14, junto con las HU adelantadas y las micro-optimizaciones (PR #74 a #79). El equipo cumplió el compromiso, pero repitió lo que la retrospectiva del Sprint 1 pedía evitar: concentrar la integración al final del sprint y no actualizar el burndown durante el sprint.
 
 ## 4. Retrospectiva Estrella de Mar
