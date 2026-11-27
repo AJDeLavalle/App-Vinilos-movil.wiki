@@ -106,7 +106,13 @@ Sin crashes ni ANR en las 6 corridas de 5.000 eventos. Pantallas visitadas por l
 | HU08 Asociar track | 3/3 | 3/3 |
 | **Total** | **7/8** | **8/8** |
 
-Registros completos (salida de Monkey, logcat y resúmenes por semilla): [`docs/pruebas/sprint-3/monkey/resultados/`](https://github.com/AJDeLavalle/App-Vinilos-movil/tree/develop/docs/pruebas/sprint-3/monkey/resultados).
+Resúmenes y cobertura en el repositorio: [`docs/pruebas/sprint-3/monkey/resultados/`](https://github.com/AJDeLavalle/App-Vinilos-movil/tree/develop/docs/pruebas/sprint-3/monkey/resultados). Registros completos de cada semilla (aquí en la wiki):
+
+| Semilla | Monkey | Monkey mejorado |
+|---|---|---|
+| 9401 | [salida](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/monkey-9401.txt) · [logcat](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/monkey-9401-logcat.txt) | [salida](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9401.txt) · [logcat](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9401-logcat.txt) |
+| 9402 | [salida](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/monkey-9402.txt) · [logcat](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/monkey-9402-logcat.txt) | [salida](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9402.txt) · [logcat](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9402-logcat.txt) |
+| 9403 | [salida](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/monkey-9403.txt) · [logcat](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/monkey-9403-logcat.txt) | [salida](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9403.txt) · [logcat](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9403-logcat.txt) |
 
 ### 5.4 Cómo validarlo
 
@@ -114,7 +120,7 @@ Registros completos (salida de Monkey, logcat y resúmenes por semilla): [`docs/
    - [Monkey normal, 600 eventos](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/videos/monkey-normal.mp4): recorre la app y nunca entra a Crear álbum.
    - [Monkey mejorado, 75 eventos por pantalla](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/videos/monkey-mejorado.mp4): salta a cada una de las 8 pantallas, incluida Crear álbum.
 2. **Revisar los resultados:** la tabla de la sección 5.3 y los resúmenes `resumen-monkey.md` y `resumen-mejorado.md`.
-3. **Repetirlo:** con un emulador encendido y el backend local en `localhost:3000`:
+3. **Repetirlo** en macOS, Linux o Windows (desde Git Bash o WSL; en PowerShell no corren), con un emulador encendido y el backend local en `localhost:3000`:
    ```bash
    ./gradlew installDebug
    EVENTOS=600 SEMILLAS=9401 docs/pruebas/sprint-3/monkey/monkey.sh
