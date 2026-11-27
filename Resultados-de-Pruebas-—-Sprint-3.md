@@ -41,7 +41,7 @@ Reportes: [JUnit API 37](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-
 
 | Revisión | Resultado | Detalle |
 |---|---|---|
-| Perfilamiento de las 8 HU en API 22, 29 y 37 (antes y después del Sprint 3, 3 rondas, mediana) | Sin fugas de memoria ni regresiones grandes; arranque en frío −7 % en API 29 y 37. En API 29 la memoria sube 3–10 % porque las portadas de Wikimedia ahora sí cargan (DEF-07) | [Reporte de Perfilamiento — Sprint 3](./Reporte-de-Perfilamiento-%E2%80%94-Sprint-3) |
+| Perfilamiento de las 8 HU en API 22, 29 y 37 (antes y después del Sprint 3, 3 rondas, mediana) | Sin fugas de memoria ni regresiones: las diferencias de memoria, CPU y arranque caen dentro del ruido de 3 rondas en emulador. La hipótesis más probable para un aumento de memoria, y la única con evidencia directa, es la portada de Wikimedia, que ahora se decodifica (DEF-07) | [Reporte de Perfilamiento — Sprint 3](./Reporte-de-Perfilamiento-%E2%80%94-Sprint-3) |
 
 ## Defectos del sprint
 

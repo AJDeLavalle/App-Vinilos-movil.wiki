@@ -87,14 +87,14 @@ Resultados: [Accessibility Scanner — Sprint 3](./Accessibility-Scanner-%E2%80%
 Se usa el mismo método del [Sprint 2, sección 6](Estrategia-de-Pruebas-—-Sprint-2#6-análisis-de-desempeño), con dos cambios:
 
 - **Emuladores, sin teléfonos físicos (limitación):** se perfilan las 8 HU en los 3 emuladores de la sección 4 (API 22, 29 y 37), como en el Sprint 2. No hubo teléfonos propios conectables en esta iteración, así que la limitación del Sprint 2 sigue pendiente.
-- **Un corte final con 3 rondas:** se compara el tag `v2.0-sprint2` (antes) con `develop` final (después), con 3 rondas por versión (se reporta la mediana) y trazas de Perfetto en lugar de capturas del Android Studio Profiler. No hubo corte intermedio.
+- **Un corte final con 3 rondas:** se compara el tag `v2.0-sprint2` (antes) con `develop` al iniciar la medición (después: 6326c89, 26-nov 21:42; no incluye #118 ni #119), con 3 rondas por versión (se reporta la mediana) y trazas de Perfetto en lugar de capturas del Android Studio Profiler. No hubo corte intermedio.
 
 | Métrica | Fuente |
 |---|---|
 | Memoria: heap Java, heap nativo y PSS | `dumpsys meminfo` |
 | Arranque en frío y en caliente (mediana de 5) | `am start -W` |
 | Fotogramas con tirones | `dumpsys gfxinfo` |
-| CPU de la app | `/proc/<pid>/stat` y trazas de Perfetto |
+| CPU de la app | `/proc/<pid>/stat` (las trazas de Perfetto se publican, pero no se analizaron) |
 
 Resultados y datos crudos en el [Reporte de Perfilamiento — Sprint 3](./Reporte-de-Perfilamiento-%E2%80%94-Sprint-3).
 
