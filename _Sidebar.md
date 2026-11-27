@@ -11,6 +11,7 @@
 - [Robo (Firebase Test Lab)](Resultados-de-Robo-—-Sprint-3)
 - [Recorrido con TalkBack](Recorrido-con-TalkBack-—-Sprint-3)
 - [Chequeos automáticos de accesibilidad](Chequeos-Automaticos-de-Accesibilidad-—-Sprint-3)
+- [Accessibility Scanner](Accessibility-Scanner-—-Sprint-3)
 
 **Referencia del proyecto**
 - [Visión del Proyecto](Vision-del-Proyecto)

@@ -31,6 +31,7 @@
 | [Robo (Firebase Test Lab)](./Resultados-de-Robo-—-Sprint-3) | 3 corridas en un dispositivo virtual (API 37) y uno físico (API 27), con video. |
 | [Recorrido con TalkBack](./Recorrido-con-TalkBack-—-Sprint-3) | Las 8 HU con navegación lineal y exploración táctil, con video y respuestas del codelab. |
 | [Chequeos automáticos de accesibilidad](./Chequeos-Automaticos-de-Accesibilidad-—-Sprint-3) | Accessibility Test Framework dentro de las pruebas E2E. |
+| [Accessibility Scanner](./Accessibility-Scanner-—-Sprint-3) | Las 8 pantallas en un teléfono físico, antes y después de T31, con capturas. |
 
 ---
 
