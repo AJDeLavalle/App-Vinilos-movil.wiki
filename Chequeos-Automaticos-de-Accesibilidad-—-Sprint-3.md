@@ -23,7 +23,7 @@ Revisa 14 reglas del preset `LATEST` de ATF, entre ellas: elemento sin texto par
 | API 29 (emulador) | No | 66 | ✅ 65 pasan, 1 omitida (el canario) |
 | API 22 (emulador) | No | 66 | ✅ 65 pasan, 1 omitida (el canario) |
 
-**Por qué solo en API 37:** con Compose, ATF solo puede leer la pantalla desde Android 14 (API 34). En API 29 y 22 las pruebas siguen corriendo y comprueban que la app funciona, pero sin la revisión de accesibilidad. [Listado completo de pruebas (JUnit)](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/accesibilidad/chequeos-automaticos-junit.txt).
+**Por qué solo en API 37:** con Compose, ATF solo puede leer la pantalla desde Android 14 (API 34). En API 29 y 22 las pruebas siguen corriendo y comprueban que la app funciona, pero sin la revisión de accesibilidad. [Resultado de cada prueba por API](./Chequeos-Automaticos-—-Detalle-de-Pruebas).
 
 **Costo:** la suite completa en API 37 pasó de 167 s a 174 s.
 
