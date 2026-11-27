@@ -107,7 +107,7 @@ Se registran aquí a medida que se descubren al integrar con la API (validacione
 
 # Diseño UX/UI
 
-**Prototipo navegable (wireframe de media fidelidad):** <enlace a Figma / Adobe XD / Marvel — OBLIGATORIO antes de la entrega>
+**Prototipo navegable (wireframe de media fidelidad):** [Wireframe en Figma](https://www.figma.com/design/iR1ifp7jIwemmheLJ6gpa5/Vinilos-%E2%80%94-Wireframe-Android-UX-UI?node-id=0-1&p=f&t=N5C8hXB03T4HKqg1-0)
 
 > Esta sección es la especificación que soporta el prototipo. El prototipo en sí debe existir y ser navegable: la rúbrica da 40 de 100 puntos al diseño (20 por cubrir las 8 HU con ventanas, componentes y transiciones, 20 por calidad wireframe navegable).
 
