@@ -42,14 +42,14 @@ Evidencia de la prueba de accesibilidad con lector de pantalla de las 8 pantalla
 
 ## HU01 · Catálogo de álbumes
 
-Pantalla abierta con ruta: sin extra (pantalla inicial). Video del recorrido: [videos/HU01.mp4](https://github.com/user-attachments/assets/7c0159d2-dc9d-41b9-978d-af3c7dbeac6a) · elementos enfocables: [logs/HU01_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU01_elementos.txt) · árbol completo: [logs/HU01_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU01_arbol.txt)
+Pantalla abierta con ruta: sin extra (pantalla inicial). Elementos enfocables: [logs/HU01_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU01_elementos.txt) · árbol completo: [logs/HU01_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU01_arbol.txt)
 
-| HU01.mp4 |
-|---|
-| https://github.com/user-attachments/assets/7c0159d2-dc9d-41b9-978d-af3c7dbeac6a |
+| Video del recorrido | Respuestas al codelab |
+|---|---|
+| https://github.com/user-attachments/assets/7c0159d2-dc9d-41b9-978d-af3c7dbeac6a | 1. **¿La descripción transmite el propósito?** Sí. Cada tarjeta se lee como "Portada de *X*. *X*. *Artista* · *año*. Button. In list" (nombre, artista, año y que se puede activar); el botón flotante dice "Crear álbum. Button"; las pestañas dicen su posición y estado ("selected. Álbumes. Tab. 1 of 3. In list. 3 items"). Reparo: la imagen de portada aporta "Portada de *X*" delante del nombre en cada tarjeta, así que el nombre se oye dos veces seguidas (ver hallazgos).<br><br>2. **¿Se llega a todos los elementos interactivos?** Sí: 11 paradas (encabezado, 6 tarjetas, botón "Crear álbum", 3 pestañas) en orden visual. Con 6 álbumes no hizo falta desplazar la lista.<br><br>3. **¿Se anuncian los mensajes temporales?** Sí: al abrir se anunció "Cargando álbumes…" (fila apertura). El error de carga se anuncia solo (ver sección de error de carga). |
 
-
-### Navegación lineal
+<details>
+<summary><b>Navegación lineal</b> (11 paradas): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Lo que dice TalkBack | Captura |
 |---|---|---|
@@ -67,34 +67,32 @@ Pantalla abierta con ruta: sin extra (pantalla inicial). Video del recorrido: [v
 | 11 | Coleccionistas. Tab. 3 of 3 | [lineal_11.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU01/lineal_11.png) |
 | | _(fin: no hay más elementos)_ | |
 
-### Exploración táctil
+</details>
+
+<details>
+<summary><b>Exploración táctil</b> (4 toques): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Toque en | Lo que dice TalkBack | Captura |
 |---|---|---|---|
-| 1 | (156,147) Álbumes | Álbumes. Heading | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU01/toque_1.png) |
-| 2 | (540,947) (sin texto) android.view.View | Portada de A Night at the Opera. A Night at the Opera. Queen · 1975. Button. In list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU01/toque_2.png) |
-| 3 | (964,2011) (sin texto) android.view.View | Crear álbum. Button. Out of list ¦ Double-tap to activate | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU01/toque_3.png) |
-| 4 | (907,2232) (sin texto) android.view.View | Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU01/toque_4.png) |
+| 1 | Álbumes | Álbumes. Heading | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU01/toque_1.png) |
+| 2 | elemento sin texto | Portada de A Night at the Opera. A Night at the Opera. Queen · 1975. Button. In list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU01/toque_2.png) |
+| 3 | elemento sin texto | Crear álbum. Button. Out of list ¦ Double-tap to activate | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU01/toque_3.png) |
+| 4 | elemento sin texto | Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU01/toque_4.png) |
 
-### Respuestas al codelab
-
-1. **¿La descripción transmite el propósito?** Sí. Cada tarjeta se lee como "Portada de *X*. *X*. *Artista* · *año*. Button. In list" (nombre, artista, año y que se puede activar); el botón flotante dice "Crear álbum. Button"; las pestañas dicen su posición y estado ("selected. Álbumes. Tab. 1 of 3. In list. 3 items"). Reparo: la imagen de portada aporta "Portada de *X*" delante del nombre en cada tarjeta, así que el nombre se oye dos veces seguidas (ver hallazgos).
-2. **¿Se llega a todos los elementos interactivos?** Sí: 11 paradas (encabezado, 6 tarjetas, botón "Crear álbum", 3 pestañas) en orden visual. Con 6 álbumes no hizo falta desplazar la lista.
-3. **¿Se anuncian los mensajes temporales?** Sí: al abrir se anunció "Cargando álbumes…" (fila apertura). El error de carga se anuncia solo (ver sección de error de carga).
-
+</details>
 
 ---
 
 ## HU02 · Detalle del álbum
 
-Pantalla abierta con `albums/100`. Video del recorrido: [videos/HU02.mp4](https://github.com/user-attachments/assets/3ea1af4f-8c44-434a-98c5-aba30564c16f) · elementos enfocables: [logs/HU02_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU02_elementos.txt) · árbol completo: [logs/HU02_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU02_arbol.txt)
+Pantalla abierta con `albums/100`. Elementos enfocables: [logs/HU02_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU02_elementos.txt) · árbol completo: [logs/HU02_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU02_arbol.txt)
 
-| HU02.mp4 |
-|---|
-| https://github.com/user-attachments/assets/3ea1af4f-8c44-434a-98c5-aba30564c16f |
+| Video del recorrido | Respuestas al codelab |
+|---|---|
+| https://github.com/user-attachments/assets/3ea1af4f-8c44-434a-98c5-aba30564c16f | 1. **¿La descripción transmite el propósito?** En general sí: "Detalle del álbum. Heading", portada ("Portada de Buscando América. Image"), "Género: Salsa", "Sello discográfico: Elektra", "Ver artista: Rubén Blades Bellido de Luna. Button", "+ Asociar track. Button", comentarios con "Calificación: 5 de 5". Reparos: la lista de tracks se lee "1. Decisiones. 5:05" (la duración sale sin unidad; cómo la pronuncia el motor de voz no se verificó); el texto "• " del subtítulo y el "+" del botón llegan tal cual al motor de voz; el comentario de ejemplo del backend está en inglés ("The most relevant album of Ruben Blades").<br><br>2. **¿Se llega a todos los elementos interactivos?** Sí: "Volver", "Ver artista", "+ Asociar track" y las 3 pestañas se alcanzan (18 paradas). Los tracks y los comentarios son solo lectura.<br><br>3. **¿Se anuncian los mensajes temporales?** El estado de carga fue demasiado breve para quedar en el log de esta pantalla (apertura: "Vinilos ¦ Volver. Button"); el error de carga se anuncia (ver sección de error de carga). No se probó un envío correcto de comentarios/tracks para no escribir en el backend. |
 
-
-### Navegación lineal
+<details>
+<summary><b>Navegación lineal</b> (18 paradas): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Lo que dice TalkBack | Captura |
 |---|---|---|
@@ -119,34 +117,32 @@ Pantalla abierta con `albums/100`. Video del recorrido: [videos/HU02.mp4](https:
 | 18 | Coleccionistas. Tab. 3 of 3 | [lineal_18.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU02/lineal_18.png) |
 | | _(fin: no hay más elementos)_ | |
 
-### Exploración táctil
+</details>
+
+<details>
+<summary><b>Exploración táctil</b> (4 toques): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Toque en | Lo que dice TalkBack | Captura |
 |---|---|---|---|
-| 1 | (75,148) (sin texto) android.view.View | Volver. Button ¦ Double-tap to activate | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU02/toque_1.png) |
-| 2 | (256,935) Sello discográfico: Elektra | Sello discográfico: Elektra. In list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU02/toque_2.png) |
-| 3 | (540,1649) (sin texto) android.view.View | 2. Desapariciones. 6:29 | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU02/toque_3.png) |
-| 4 | (907,2232) (sin texto) android.view.View | Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU02/toque_4.png) |
+| 1 | elemento sin texto | Volver. Button ¦ Double-tap to activate | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU02/toque_1.png) |
+| 2 | Sello discográfico: Elektra | Sello discográfico: Elektra. In list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU02/toque_2.png) |
+| 3 | elemento sin texto | 2. Desapariciones. 6:29 | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU02/toque_3.png) |
+| 4 | elemento sin texto | Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU02/toque_4.png) |
 
-### Respuestas al codelab
-
-1. **¿La descripción transmite el propósito?** En general sí: "Detalle del álbum. Heading", portada ("Portada de Buscando América. Image"), "Género: Salsa", "Sello discográfico: Elektra", "Ver artista: Rubén Blades Bellido de Luna. Button", "+ Asociar track. Button", comentarios con "Calificación: 5 de 5". Reparos: la lista de tracks se lee "1. Decisiones. 5:05" (la duración sale sin unidad; cómo la pronuncia el motor de voz no se verificó); el texto "• " del subtítulo y el "+" del botón llegan tal cual al motor de voz; el comentario de ejemplo del backend está en inglés ("The most relevant album of Ruben Blades").
-2. **¿Se llega a todos los elementos interactivos?** Sí: "Volver", "Ver artista", "+ Asociar track" y las 3 pestañas se alcanzan (18 paradas). Los tracks y los comentarios son solo lectura.
-3. **¿Se anuncian los mensajes temporales?** El estado de carga fue demasiado breve para quedar en el log de esta pantalla (apertura: "Vinilos ¦ Volver. Button"); el error de carga se anuncia (ver sección de error de carga). No se probó un envío correcto de comentarios/tracks para no escribir en el backend.
-
+</details>
 
 ---
 
 ## HU03 · Lista de artistas
 
-Pantalla abierta con `artists_tab`. Video del recorrido: [videos/HU03.mp4](https://github.com/user-attachments/assets/a7fa949f-80b7-4a0b-9ca5-d5c52d167d0e) · elementos enfocables: [logs/HU03_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU03_elementos.txt) · árbol completo: [logs/HU03_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU03_arbol.txt)
+Pantalla abierta con `artists_tab`. Elementos enfocables: [logs/HU03_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU03_elementos.txt) · árbol completo: [logs/HU03_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU03_arbol.txt)
 
-| HU03.mp4 |
-|---|
-| https://github.com/user-attachments/assets/a7fa949f-80b7-4a0b-9ca5-d5c52d167d0e |
+| Video del recorrido | Respuestas al codelab |
+|---|---|
+| https://github.com/user-attachments/assets/a7fa949f-80b7-4a0b-9ca5-d5c52d167d0e | 1. **¿La descripción transmite el propósito?** Sí: "Imagen de Queen. Queen. Banda · 1970. Button. In list" da nombre, tipo, año y rol; mismo reparo de duplicación del nombre con la imagen.<br><br>2. **¿Se llega a todos los elementos interactivos?** Sí: 6 paradas (encabezado, 2 artistas, 3 pestañas). El backend de prueba solo tiene 2 artistas.<br><br>3. **¿Se anuncian los mensajes temporales?** El estado de carga no alcanzó a quedar en el log (apertura: "Vinilos ¦ Artistas. Heading"); el error de carga sí se anuncia (sección de error de carga). |
 
-
-### Navegación lineal
+<details>
+<summary><b>Navegación lineal</b> (6 paradas): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Lo que dice TalkBack | Captura |
 |---|---|---|
@@ -159,34 +155,32 @@ Pantalla abierta con `artists_tab`. Video del recorrido: [videos/HU03.mp4](https
 | 6 | Coleccionistas. Tab. 3 of 3 | [lineal_06.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU03/lineal_06.png) |
 | | _(fin: no hay más elementos)_ | |
 
-### Exploración táctil
+</details>
+
+<details>
+<summary><b>Exploración táctil</b> (4 toques): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Toque en | Lo que dice TalkBack | Captura |
 |---|---|---|---|
-| 1 | (144,147) Artistas | Artistas. Heading | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU03/toque_1.png) |
-| 2 | (540,673) (sin texto) android.view.View | Imagen de Rubén Blades Bellido de Luna. Rubén Blades Bellido de Luna. Músico · 1948. Button. In list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU03/toque_2.png) |
-| 3 | (173,2232) (sin texto) android.view.View | Álbumes. Tab. 1 of 3. In list. 3 items | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU03/toque_3.png) |
-| 4 | (907,2232) (sin texto) android.view.View | Coleccionistas. Tab. 3 of 3 ¦ Double-tap to activate | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU03/toque_4.png) |
+| 1 | Artistas | Artistas. Heading | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU03/toque_1.png) |
+| 2 | elemento sin texto | Imagen de Rubén Blades Bellido de Luna. Rubén Blades Bellido de Luna. Músico · 1948. Button. In list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU03/toque_2.png) |
+| 3 | elemento sin texto | Álbumes. Tab. 1 of 3. In list. 3 items | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU03/toque_3.png) |
+| 4 | elemento sin texto | Coleccionistas. Tab. 3 of 3 ¦ Double-tap to activate | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU03/toque_4.png) |
 
-### Respuestas al codelab
-
-1. **¿La descripción transmite el propósito?** Sí: "Imagen de Queen. Queen. Banda · 1970. Button. In list" da nombre, tipo, año y rol; mismo reparo de duplicación del nombre con la imagen.
-2. **¿Se llega a todos los elementos interactivos?** Sí: 6 paradas (encabezado, 2 artistas, 3 pestañas). El backend de prueba solo tiene 2 artistas.
-3. **¿Se anuncian los mensajes temporales?** El estado de carga no alcanzó a quedar en el log (apertura: "Vinilos ¦ Artistas. Heading"); el error de carga sí se anuncia (sección de error de carga).
-
+</details>
 
 ---
 
 ## HU04 · Detalle del artista
 
-Pantalla abierta con `artists/BAND/101`. Video del recorrido: [videos/HU04.mp4](https://github.com/user-attachments/assets/5fb22d92-c35d-4e48-8f8c-3a485874fa9f) · elementos enfocables: [logs/HU04_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU04_elementos.txt) · árbol completo: [logs/HU04_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU04_arbol.txt)
+Pantalla abierta con `artists/BAND/101`. Elementos enfocables: [logs/HU04_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU04_elementos.txt) · árbol completo: [logs/HU04_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU04_arbol.txt)
 
-| HU04.mp4 |
-|---|
-| https://github.com/user-attachments/assets/5fb22d92-c35d-4e48-8f8c-3a485874fa9f |
+| Video del recorrido | Respuestas al codelab |
+|---|---|
+| https://github.com/user-attachments/assets/5fb22d92-c35d-4e48-8f8c-3a485874fa9f | 1. **¿La descripción transmite el propósito?** Sí: "Detalle de artista. Heading", "Imagen de Queen. Image", "Queen. Heading", "Banda • Formada en 1970", biografía, "Álbumes. Heading" con tres botones ("A Night at the Opera. 1975. Button"), "Premios y reconocimientos. Heading" y "Premios lo Nuestro. Univisión · 1980". Los álbumes llevan la pista "Double-tap to ver detalles del álbum" (etiqueta de acción propia; mezcla la frase fija en inglés de TalkBack con el texto en español).<br><br>2. **¿Se llega a todos los elementos interactivos?** Sí: Volver, los 3 álbumes y las pestañas (15 paradas).<br><br>3. **¿Se anuncian los mensajes temporales?** Sí: se alcanzó a anunciar "Cargando artista…" al abrir (fila apertura). |
 
-
-### Navegación lineal
+<details>
+<summary><b>Navegación lineal</b> (15 paradas): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Lo que dice TalkBack | Captura |
 |---|---|---|
@@ -208,34 +202,32 @@ Pantalla abierta con `artists/BAND/101`. Video del recorrido: [videos/HU04.mp4](
 | 15 | Coleccionistas. Tab. 3 of 3 | [lineal_15.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU04/lineal_15.png) |
 | | _(fin: no hay más elementos)_ | |
 
-### Exploración táctil
+</details>
+
+<details>
+<summary><b>Exploración táctil</b> (4 toques): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Toque en | Lo que dice TalkBack | Captura |
 |---|---|---|---|
-| 1 | (75,148) (sin texto) android.view.View | Double-tap to activate | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU04/toque_1.png) |
-| 2 | (540,1009) Queen es una banda británica de rock formada en 1970 en Londres por e… (completo en logs/) | Queen es una banda británica de rock formada en 1970 en Londres por el cantante Freddie Mercury, el guitarrista Brian May, el baterista Roger Taylor y el bajista John Deacon. Si bien el grupo ha presentado bajas de dos de sus miem… (completo en logs/) | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU04/toque_2.png) |
-| 3 | (540,1639) (sin texto) android.view.View | Innuendo. 1991. Button ¦ Double-tap to ver detalles del álbum | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU04/toque_3.png) |
-| 4 | (907,2232) (sin texto) android.view.View | Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU04/toque_4.png) |
+| 1 | elemento sin texto | Double-tap to activate | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU04/toque_1.png) |
+| 2 | Queen es una banda británica de rock formada en 1970 en Londres por e… (completo en logs/) | Queen es una banda británica de rock formada en 1970 en Londres por el cantante Freddie Mercury, el guitarrista Brian May, el baterista Roger Taylor y el bajista John Deacon. Si bien el grupo ha presentado bajas de dos de sus miem… (completo en logs/) | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU04/toque_2.png) |
+| 3 | elemento sin texto | Innuendo. 1991. Button ¦ Double-tap to ver detalles del álbum | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU04/toque_3.png) |
+| 4 | elemento sin texto | Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU04/toque_4.png) |
 
-### Respuestas al codelab
-
-1. **¿La descripción transmite el propósito?** Sí: "Detalle de artista. Heading", "Imagen de Queen. Image", "Queen. Heading", "Banda • Formada en 1970", biografía, "Álbumes. Heading" con tres botones ("A Night at the Opera. 1975. Button"), "Premios y reconocimientos. Heading" y "Premios lo Nuestro. Univisión · 1980". Los álbumes llevan la pista "Double-tap to ver detalles del álbum" (etiqueta de acción propia; mezcla la frase fija en inglés de TalkBack con el texto en español).
-2. **¿Se llega a todos los elementos interactivos?** Sí: Volver, los 3 álbumes y las pestañas (15 paradas).
-3. **¿Se anuncian los mensajes temporales?** Sí: se alcanzó a anunciar "Cargando artista…" al abrir (fila apertura).
-
+</details>
 
 ---
 
 ## HU05 · Lista de coleccionistas
 
-Pantalla abierta con `collectors_tab`. Video del recorrido: [videos/HU05.mp4](https://github.com/user-attachments/assets/78889a29-ac53-45e1-b2d4-142f743c1d15) · elementos enfocables: [logs/HU05_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU05_elementos.txt) · árbol completo: [logs/HU05_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU05_arbol.txt)
+Pantalla abierta con `collectors_tab`. Elementos enfocables: [logs/HU05_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU05_elementos.txt) · árbol completo: [logs/HU05_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU05_arbol.txt)
 
-| HU05.mp4 |
-|---|
-| https://github.com/user-attachments/assets/78889a29-ac53-45e1-b2d4-142f743c1d15 |
+| Video del recorrido | Respuestas al codelab |
+|---|---|
+| https://github.com/user-attachments/assets/78889a29-ac53-45e1-b2d4-142f743c1d15 | 1. **¿La descripción transmite el propósito?** Sí: "Manolo Bellon. 1 álbum. Button. In list"; encabezado "Coleccionistas. Heading".<br><br>2. **¿Se llega a todos los elementos interactivos?** Sí: 6 paradas (encabezado, 2 coleccionistas, 3 pestañas).<br><br>3. **¿Se anuncian los mensajes temporales?** No se observó ninguno en la pantalla (la carga fue instantánea); el error de carga de listas se probó en HU01/HU03 con el mismo componente. |
 
-
-### Navegación lineal
+<details>
+<summary><b>Navegación lineal</b> (6 paradas): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Lo que dice TalkBack | Captura |
 |---|---|---|
@@ -248,34 +240,32 @@ Pantalla abierta con `collectors_tab`. Video del recorrido: [videos/HU05.mp4](ht
 | 6 | selected. Coleccionistas. Tab. 3 of 3 | [lineal_06.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU05/lineal_06.png) |
 | | _(fin: no hay más elementos)_ | |
 
-### Exploración táctil
+</details>
+
+<details>
+<summary><b>Exploración táctil</b> (4 toques): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Toque en | Lo que dice TalkBack | Captura |
 |---|---|---|---|
-| 1 | (231,147) Coleccionistas | Coleccionistas. Heading | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU05/toque_1.png) |
-| 2 | (540,673) (sin texto) android.view.View | Jaime Monsalve. 1 álbum. Button. In list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU05/toque_2.png) |
-| 3 | (173,2232) (sin texto) android.view.View | Álbumes. Tab. 1 of 3. In list. 3 items | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU05/toque_3.png) |
-| 4 | (907,2232) (sin texto) android.view.View | selected. Coleccionistas. Tab. 3 of 3 | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU05/toque_4.png) |
+| 1 | Coleccionistas | Coleccionistas. Heading | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU05/toque_1.png) |
+| 2 | elemento sin texto | Jaime Monsalve. 1 álbum. Button. In list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU05/toque_2.png) |
+| 3 | elemento sin texto | Álbumes. Tab. 1 of 3. In list. 3 items | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU05/toque_3.png) |
+| 4 | elemento sin texto | selected. Coleccionistas. Tab. 3 of 3 | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU05/toque_4.png) |
 
-### Respuestas al codelab
-
-1. **¿La descripción transmite el propósito?** Sí: "Manolo Bellon. 1 álbum. Button. In list"; encabezado "Coleccionistas. Heading".
-2. **¿Se llega a todos los elementos interactivos?** Sí: 6 paradas (encabezado, 2 coleccionistas, 3 pestañas).
-3. **¿Se anuncian los mensajes temporales?** No se observó ninguno en la pantalla (la carga fue instantánea); el error de carga de listas se probó en HU01/HU03 con el mismo componente.
-
+</details>
 
 ---
 
 ## HU06 · Detalle del coleccionista
 
-Pantalla abierta con `collectors/100`. Video del recorrido: [videos/HU06.mp4](https://github.com/user-attachments/assets/9366c475-bab9-4145-ae6b-f6d87d944514) · elementos enfocables: [logs/HU06_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU06_elementos.txt) · árbol completo: [logs/HU06_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU06_arbol.txt)
+Pantalla abierta con `collectors/100`. Elementos enfocables: [logs/HU06_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU06_elementos.txt) · árbol completo: [logs/HU06_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU06_arbol.txt)
 
-| HU06.mp4 |
-|---|
-| https://github.com/user-attachments/assets/9366c475-bab9-4145-ae6b-f6d87d944514 |
+| Video del recorrido | Respuestas al codelab |
+|---|---|
+| https://github.com/user-attachments/assets/9366c475-bab9-4145-ae6b-f6d87d944514 | 1. **¿La descripción transmite el propósito?** Sí: encabezados "Detalle del coleccionista", "Gustos", "Mi colección"; datos "Teléfono: 3502457896", "Correo: manollo@caracol.com.co"; elementos activables ("Rubén Blades Bellido de Luna. Button", "Buscando América. Button" con la pista "Double-tap to ver detalles del álbum"). Reparo: el botón de "Gustos" solo dice el nombre del artista y no deja claro a dónde lleva (se oye "Double-tap to activate").<br><br>2. **¿Se llega a todos los elementos interactivos?** Sí: Volver, el gusto, el álbum de la colección y las 3 pestañas (12 paradas).<br><br>3. **¿Se anuncian los mensajes temporales?** No se observó ninguno (carga instantánea); el error de carga de detalle se probó en HU02. |
 
-
-### Navegación lineal
+<details>
+<summary><b>Navegación lineal</b> (12 paradas): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Lo que dice TalkBack | Captura |
 |---|---|---|
@@ -294,34 +284,32 @@ Pantalla abierta con `collectors/100`. Video del recorrido: [videos/HU06.mp4](ht
 | 12 | selected. Coleccionistas. Tab. 3 of 3 | [lineal_12.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU06/lineal_12.png) |
 | | _(fin: no hay más elementos)_ | |
 
-### Exploración táctil
+</details>
+
+<details>
+<summary><b>Exploración táctil</b> (4 toques): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Toque en | Lo que dice TalkBack | Captura |
 |---|---|---|---|
-| 1 | (75,148) (sin texto) android.view.View | Double-tap to activate | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU06/toque_1.png) |
-| 2 | (320,872) Correo: manollo@caracol.com.co | Correo: manollo@caracol.com.co. In list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU06/toque_2.png) |
-| 3 | (166,1229) Mi colección | Mi colección. Heading | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU06/toque_3.png) |
-| 4 | (907,2232) (sin texto) android.view.View | selected. Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU06/toque_4.png) |
+| 1 | elemento sin texto | Double-tap to activate | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU06/toque_1.png) |
+| 2 | Correo: manollo@caracol.com.co | Correo: manollo@caracol.com.co. In list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU06/toque_2.png) |
+| 3 | Mi colección | Mi colección. Heading | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU06/toque_3.png) |
+| 4 | elemento sin texto | selected. Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU06/toque_4.png) |
 
-### Respuestas al codelab
-
-1. **¿La descripción transmite el propósito?** Sí: encabezados "Detalle del coleccionista", "Gustos", "Mi colección"; datos "Teléfono: 3502457896", "Correo: manollo@caracol.com.co"; elementos activables ("Rubén Blades Bellido de Luna. Button", "Buscando América. Button" con la pista "Double-tap to ver detalles del álbum"). Reparo: el botón de "Gustos" solo dice el nombre del artista y no deja claro a dónde lleva (se oye "Double-tap to activate").
-2. **¿Se llega a todos los elementos interactivos?** Sí: Volver, el gusto, el álbum de la colección y las 3 pestañas (12 paradas).
-3. **¿Se anuncian los mensajes temporales?** No se observó ninguno (carga instantánea); el error de carga de detalle se probó en HU02.
-
+</details>
 
 ---
 
 ## HU07 · Crear álbum
 
-Pantalla abierta con `create_album`. Video del recorrido: [videos/HU07.mp4](https://github.com/user-attachments/assets/e6decf4e-1ec5-448e-98f3-850283b539e8) · elementos enfocables: [logs/HU07_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU07_elementos.txt) · árbol completo: [logs/HU07_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU07_arbol.txt)
+Pantalla abierta con `create_album`. Elementos enfocables: [logs/HU07_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU07_elementos.txt) · árbol completo: [logs/HU07_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU07_arbol.txt)
 
-| HU07.mp4 |
-|---|
-| https://github.com/user-attachments/assets/e6decf4e-1ec5-448e-98f3-850283b539e8 |
+| Video del recorrido | Respuestas al codelab |
+|---|---|
+| https://github.com/user-attachments/assets/e6decf4e-1ec5-448e-98f3-850283b539e8 | 1. **¿La descripción transmite el propósito?** En su mayoría sí ("Edit box. Nombre", "Guardar álbum. Button", "Información del álbum. Heading"). Reparos: los tres selectores (Artista, Género, Sello discográfico) se anuncian como "Edit box … Drop down list" (son `EditText` de solo selección: el rol "Edit box" confunde); al leer "Fecha de lanzamiento" no se dice el formato (el `DD/MM/AAAA` solo se oye al editar: "Editing. Edit box. Fecha de lanzamiento. DD/MM/AAAA"); ningún campo se anuncia como obligatorio.<br><br>2. **¿Se llega a todos los elementos interactivos?** Sí: Volver, los 7 campos, "Guardar álbum" y las pestañas (14 paradas), en orden de arriba abajo.<br><br>3. **¿Se anuncian los mensajes temporales?** Parcialmente. Al enviar vacío TalkBack dijo (en menos de ~4 s) "Error: Invalid input … Editing. Edit box. Nombre. Ingresa el nombre del álbum.": la app mueve el foco al primer campo con error y lo lee; los otros 6 errores (artista, género, sello, fecha, portada, descripción) no se anuncian y solo se descubren recorriendo los campos, donde cada uno se lee como "Error: Invalid input. Edit box. *Campo*. *Mensaje*" (en el campo Fecha vacío la lectura registrada no incluyó el mensaje, solo "Error: Invalid input. Edit box. Fecha de lanzamiento"; en esa captura el campo queda tapado por el teclado y no se pudo confirmar la causa). Con datos inválidos (fecha escrita como `2099-01-01`, portada `abc`) pasó lo mismo: anunció el primer error (Artista) y al recorrer lee "Ingresa una fecha válida (DD/MM/AAAA)." y "Ingresa una URL válida." (la fecha se rechazó por formato, no por ser futura). El prefijo "Error: Invalid input" es el texto genérico de Compose según el idioma del sistema (aquí inglés), no un mensaje de la app. No se probó el envío correcto ("Guardando…") para no escribir en el backend. |
 
-
-### Navegación lineal
+<details>
+<summary><b>Navegación lineal</b> (14 paradas): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Lo que dice TalkBack | Captura |
 |---|---|---|
@@ -342,16 +330,22 @@ Pantalla abierta con `create_album`. Video del recorrido: [videos/HU07.mp4](http
 | 14 | Coleccionistas. Tab. 3 of 3 | [lineal_14.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU07/lineal_14.png) |
 | | _(fin: no hay más elementos)_ | |
 
-### Exploración táctil
+</details>
+
+<details>
+<summary><b>Exploración táctil</b> (4 toques): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Toque en | Lo que dice TalkBack | Captura |
 |---|---|---|---|
-| 1 | (75,148) (sin texto) android.view.View | Volver. Button ¦ Double-tap to activate | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU07/toque_1.png) |
-| 2 | (540,652) (sin texto) android.widget.EditText | Edit box. Artista. Drop down list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU07/toque_2.png) |
-| 3 | (540,1715) (sin texto) android.widget.EditText | Edit box. Descripción ¦ Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU07/toque_3.png) |
-| 4 | (907,2232) (sin texto) android.view.View | Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU07/toque_4.png) |
+| 1 | elemento sin texto | Volver. Button ¦ Double-tap to activate | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU07/toque_1.png) |
+| 2 | (sin texto) android.widget.EditText | Edit box. Artista. Drop down list | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU07/toque_2.png) |
+| 3 | (sin texto) android.widget.EditText | Edit box. Descripción ¦ Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU07/toque_3.png) |
+| 4 | elemento sin texto | Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU07/toque_4.png) |
 
-### Mensajes temporales (validación)
+</details>
+
+<details>
+<summary><b>Mensajes temporales (validación)</b>: lo que dijo TalkBack, paso a paso</summary>
 
 Video: [videos/mensajes_hu07.mp4](https://github.com/user-attachments/assets/a8674033-d7c3-4ae2-bea2-0427157d5618) · datos crudos: [logs/mensajes_hu07.tsv](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/mensajes_hu07.tsv). Se hacen dos pruebas: enviar el formulario vacío y enviarlo con datos inválidos; después se recorre la pantalla con "siguiente" para ver cómo se leen los errores.
 
@@ -398,25 +392,20 @@ Video: [videos/mensajes_hu07.mp4](https://github.com/user-attachments/assets/a86
 | 34 | lectura_12 | Artistas. Tab. 2 of 3 | [34_lectura_12.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/mensajes_hu07/34_lectura_12.png) |
 | 35 | lectura_13 | Coleccionistas. Tab. 3 of 3 | [35_lectura_13.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/mensajes_hu07/35_lectura_13.png) |
 
-### Respuestas al codelab
-
-1. **¿La descripción transmite el propósito?** En su mayoría sí ("Edit box. Nombre", "Guardar álbum. Button", "Información del álbum. Heading"). Reparos: los tres selectores (Artista, Género, Sello discográfico) se anuncian como "Edit box … Drop down list" (son `EditText` de solo selección: el rol "Edit box" confunde); al leer "Fecha de lanzamiento" no se dice el formato (el `DD/MM/AAAA` solo se oye al editar: "Editing. Edit box. Fecha de lanzamiento. DD/MM/AAAA"); ningún campo se anuncia como obligatorio.
-2. **¿Se llega a todos los elementos interactivos?** Sí: Volver, los 7 campos, "Guardar álbum" y las pestañas (14 paradas), en orden de arriba abajo.
-3. **¿Se anuncian los mensajes temporales?** Parcialmente. Al enviar vacío TalkBack dijo (en menos de ~4 s) "Error: Invalid input … Editing. Edit box. Nombre. Ingresa el nombre del álbum.": la app mueve el foco al primer campo con error y lo lee; los otros 6 errores (artista, género, sello, fecha, portada, descripción) no se anuncian y solo se descubren recorriendo los campos, donde cada uno se lee como "Error: Invalid input. Edit box. *Campo*. *Mensaje*" (en el campo Fecha vacío la lectura registrada no incluyó el mensaje, solo "Error: Invalid input. Edit box. Fecha de lanzamiento"; en esa captura el campo queda tapado por el teclado y no se pudo confirmar la causa). Con datos inválidos (fecha escrita como `2099-01-01`, portada `abc`) pasó lo mismo: anunció el primer error (Artista) y al recorrer lee "Ingresa una fecha válida (DD/MM/AAAA)." y "Ingresa una URL válida." (la fecha se rechazó por formato, no por ser futura). El prefijo "Error: Invalid input" es el texto genérico de Compose según el idioma del sistema (aquí inglés), no un mensaje de la app. No se probó el envío correcto ("Guardando…") para no escribir en el backend.
-
+</details>
 
 ---
 
 ## HU08 · Asociar track a un álbum
 
-Pantalla abierta con `albums/100/tracks/new`. Video del recorrido: [videos/HU08.mp4](https://github.com/user-attachments/assets/0c0f53b0-9f62-47d1-9127-0cb2933a0fce) · elementos enfocables: [logs/HU08_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU08_elementos.txt) · árbol completo: [logs/HU08_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU08_arbol.txt)
+Pantalla abierta con `albums/100/tracks/new`. Elementos enfocables: [logs/HU08_elementos.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU08_elementos.txt) · árbol completo: [logs/HU08_arbol.txt](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/HU08_arbol.txt)
 
-| HU08.mp4 |
-|---|
-| https://github.com/user-attachments/assets/0c0f53b0-9f62-47d1-9127-0cb2933a0fce |
+| Video del recorrido | Respuestas al codelab |
+|---|---|
+| https://github.com/user-attachments/assets/0c0f53b0-9f62-47d1-9127-0cb2933a0fce | 1. **¿La descripción transmite el propósito?** Sí: "Asociar track. Heading", "Álbum seleccionado: Buscando América. Heading", "Edit box. Nombre del track", "Edit box. Duración", "Tracks existentes. Heading", "Asociar track. Button". Reparo: "Duración" no dice el formato esperado (el error posterior sí: "(mm:ss)").<br><br>2. **¿Se llega a todos los elementos interactivos?** Sí: Volver, los 2 campos, el botón y las pestañas (12 paradas); los tracks existentes son solo lectura.<br><br>3. **¿Se anuncian los mensajes temporales?** Solo a medias. Enviar **vacío**: se anuncia (salto de foco: "Error: Invalid input … Edit box. Nombre del track. Ingresa el nombre del track."), pero el error de duración vacía solo aparece al recorrer ("Error: Invalid input. Edit box. Duración. Ingresa la duración."). Enviar con **duración inválida** (`abc`): **no se anuncia nada** (filas 18–19 sin habla; la captura `19_enviar_invalido_3s.png` muestra el error en rojo "Ingresa una duración válida (mm:ss)."): el foco de TalkBack se queda en el botón y el usuario no sabe que falló; el mensaje solo se oye si recorre de nuevo hasta el campo. (Nota de la prueba: `input text` truncó "Track de prueba" a "Track" por el espacio; no cambia el resultado.) |
 
-
-### Navegación lineal
+<details>
+<summary><b>Navegación lineal</b> (12 paradas): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Lo que dice TalkBack | Captura |
 |---|---|---|
@@ -435,16 +424,22 @@ Pantalla abierta con `albums/100/tracks/new`. Video del recorrido: [videos/HU08.
 | 12 | Coleccionistas. Tab. 3 of 3 | [lineal_12.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU08/lineal_12.png) |
 | | _(fin: no hay más elementos)_ | |
 
-### Exploración táctil
+</details>
+
+<details>
+<summary><b>Exploración táctil</b> (4 toques): lo que dijo TalkBack, paso a paso</summary>
 
 | # | Toque en | Lo que dice TalkBack | Captura |
 |---|---|---|---|
-| 1 | (75,148) (sin texto) android.view.View | Double-tap to activate | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU08/toque_1.png) |
-| 2 | (540,642) (sin texto) android.widget.EditText | Edit box. Duración ¦ Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU08/toque_2.png) |
-| 3 | (540,1085) (sin texto) android.view.View | Desapariciones. 6:29 | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU08/toque_3.png) |
-| 4 | (907,2232) (sin texto) android.view.View | Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU08/toque_4.png) |
+| 1 | elemento sin texto | Double-tap to activate | [toque_1.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU08/toque_1.png) |
+| 2 | (sin texto) android.widget.EditText | Edit box. Duración ¦ Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view | [toque_2.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU08/toque_2.png) |
+| 3 | elemento sin texto | Desapariciones. 6:29 | [toque_3.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU08/toque_3.png) |
+| 4 | elemento sin texto | Coleccionistas. Tab. 3 of 3. In list. 3 items | [toque_4.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/HU08/toque_4.png) |
 
-### Mensajes temporales (validación)
+</details>
+
+<details>
+<summary><b>Mensajes temporales (validación)</b>: lo que dijo TalkBack, paso a paso</summary>
 
 Video: [videos/mensajes_hu08.mp4](https://github.com/user-attachments/assets/d0171e4d-1077-487b-9b4e-5c7875500ea7) · datos crudos: [logs/mensajes_hu08.tsv](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/logs/mensajes_hu08.tsv). Se hacen dos pruebas: enviar el formulario vacío y enviarlo con datos inválidos; después se recorre la pantalla con "siguiente" para ver cómo se leen los errores.
 
@@ -487,12 +482,7 @@ Video: [videos/mensajes_hu08.mp4](https://github.com/user-attachments/assets/d01
 | 30 | lectura_11 | Artistas. Tab. 2 of 3 | [30_lectura_11.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/mensajes_hu08/30_lectura_11.png) |
 | 31 | lectura_12 | Double-tap to activate ¦ Coleccionistas. Tab. 3 of 3 | [31_lectura_12.png](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/capturas/mensajes_hu08/31_lectura_12.png) |
 
-### Respuestas al codelab
-
-1. **¿La descripción transmite el propósito?** Sí: "Asociar track. Heading", "Álbum seleccionado: Buscando América. Heading", "Edit box. Nombre del track", "Edit box. Duración", "Tracks existentes. Heading", "Asociar track. Button". Reparo: "Duración" no dice el formato esperado (el error posterior sí: "(mm:ss)").
-2. **¿Se llega a todos los elementos interactivos?** Sí: Volver, los 2 campos, el botón y las pestañas (12 paradas); los tracks existentes son solo lectura.
-3. **¿Se anuncian los mensajes temporales?** Solo a medias. Enviar **vacío**: se anuncia (salto de foco: "Error: Invalid input … Edit box. Nombre del track. Ingresa el nombre del track."), pero el error de duración vacía solo aparece al recorrer ("Error: Invalid input. Edit box. Duración. Ingresa la duración."). Enviar con **duración inválida** (`abc`): **no se anuncia nada** (filas 18–19 sin habla; la captura `19_enviar_invalido_3s.png` muestra el error en rojo "Ingresa una duración válida (mm:ss)."): el foco de TalkBack se queda en el botón y el usuario no sabe que falló; el mensaje solo se oye si recorre de nuevo hasta el campo. (Nota de la prueba: `input text` truncó "Track de prueba" a "Track" por el espacio; no cambia el resultado.)
-
+</details>
 
 ---
 
