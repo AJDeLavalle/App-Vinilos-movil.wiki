@@ -154,7 +154,7 @@ La distribución sigue las tareas asignadas en las actas del Sprint 3: T28 recon
 | 23-nov | Aceptación de HU06 y HU08; mitigación de DEF-07 integrada |
 | 24-nov | 12 de 20 casos exploratorios; checklist de accesibilidad ejecutado |
 | 25-nov | Monkey y Robo ejecutados; correcciones de accesibilidad en PR |
-| 26-nov | Regresión completa sobre `develop`; corte final de perfilamiento |
+| 26 y 27-nov | Regresión completa sobre `develop`; perfilamiento final (antes y después) |
 | 27-nov | Release final etiquetado sobre `main` y resultados publicados |
 
 ## 10. Criterios de entrada y salida

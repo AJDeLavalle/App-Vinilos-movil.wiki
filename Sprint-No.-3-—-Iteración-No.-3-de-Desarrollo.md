@@ -67,7 +67,7 @@ Criterios de aceptación de HU01…HU08; PR aprobado por otro integrante; **77 E
 | 24-nov | 4,5 | 9 | Trabajo en curso |
 | 25-nov | 3,0 | 9 | Trabajo en curso (Robo y accesibilidad) |
 | 26-nov | 1,5 | 5 | DEF-07 (#83, 1 SP) y pruebas de reconocimiento (T28, #45, 3 SP) cerradas |
-| 27-nov | 0,0 | | Pendientes T29 (#47, 2 SP) y T30 (#48, 3 SP); se llena al cierre |
+| 27-nov | 0,0 | 0 | Revisión de accesibilidad (#47, 2 SP) y desempeño final con APK (#48, 3 SP) cerrados; [release v3.0-sprint3](https://github.com/AJDeLavalle/App-Vinilos-movil/releases/tag/v3.0-sprint3) |
 
 Real reconstruido a partir de las fechas de cierre de los issues en GitHub (hora Colombia). **Lectura:** el sprint arrancó adelantado por las HU cerradas en el Sprint 2 y el resto de los puntos se concentró al final, porque las tareas transversales se cierran como bloque.
 
@@ -77,7 +77,7 @@ xychart-beta
     x-axis ["17-nov","18-nov","19-nov","20-nov","21-nov","22-nov","23-nov","24-nov","25-nov","26-nov","27-nov"]
     y-axis "Story Points pendientes" 0 --> 15
     line "Ideal (15 SP)" [15,13.5,12,10.5,9,7.5,6,4.5,3,1.5,0]
-    line "Real" [9,9,9,9,9,9,9,9,9,5]
+    line "Real" [9,9,9,9,9,9,9,9,9,5,0]
 ```
 
 ## 6. Arquitectura
