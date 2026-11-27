@@ -153,7 +153,7 @@ Cada caso registra precondición, pasos, resultado esperado, resultado obtenido 
 | Escala de fuente | Tamaño de fuente del sistema al máximo | Sin textos cortados ni superpuestos |
 | Chequeos automáticos | ATF activado en las pruebas E2E y en una suite que recorre las 8 pantallas en todos sus estados (API ≥ 34) | Ningún resultado de severidad error; resultados en [Chequeos automáticos de accesibilidad — Sprint 3](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3) |
 
-Los resultados y las capturas del Accessibility Scanner (antes y después de las correcciones) se publican en el reporte de accesibilidad de la wiki.
+Resultados: [Accessibility Scanner — Sprint 3](./Accessibility-Scanner-%E2%80%94-Sprint-3) (antes y después, con capturas), [Recorrido con TalkBack — Sprint 3](./Recorrido-con-TalkBack-%E2%80%94-Sprint-3) y [Chequeos automáticos de accesibilidad — Sprint 3](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3).
 
 ## 7. Análisis de desempeño
 
@@ -235,4 +235,4 @@ La distribución sigue las tareas asignadas en las actas del Sprint 3: T28 recon
 ## 11. Reporte de defectos y resultados
 
 - Cada defecto es un issue con la etiqueta `bug`, la HU afectada y la prueba que lo encontró (E2E, Monkey, Robo, exploratoria, accesibilidad o desempeño). La numeración continúa desde DEF-08.
-- Los resultados se publican en `docs/pruebas/sprint-3/` (reportes JUnit, registros de Monkey, informe de Robo, matriz exploratoria y capturas del Accessibility Scanner) y se resumen en la página del Sprint 3.
+- Los resultados (reportes JUnit, registros de Monkey, informe de Robo, matriz exploratoria, TalkBack y capturas del Accessibility Scanner) se publican en esta wiki y se resumen en [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3).

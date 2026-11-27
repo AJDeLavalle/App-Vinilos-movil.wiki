@@ -80,7 +80,7 @@ Se conserva **MVVM + Repository + Service Adapter + MemoryCache + AppContainer**
 | Desempeño | Profiler, 3 físicos, 2 cortes | LM |
 | Estático | Android Lint | Quien abre el PR |
 
-Sin daños colaterales: regresión completa en cada PR, API 22/29/37 + físico, repositorios falsos, `squash and merge` y checklist de revisión. Resultados y defectos desde **DEF-08** como issues.
+Sin daños colaterales: regresión completa en cada PR, API 22/29/37 + físico, repositorios falsos, `squash and merge` y checklist de revisión. Resultados y defectos desde **DEF-08** como issues. Detalle en la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3) y resultados en [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3).
 
 ## 8. Ceremonias
 

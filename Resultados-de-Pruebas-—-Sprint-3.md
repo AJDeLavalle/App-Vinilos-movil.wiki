@@ -28,7 +28,7 @@ Reportes: [JUnit API 37](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-
 |---|---|---|
 | Chequeos automáticos (ATF) en las 8 pantallas | 0 errores; 1 falso positivo suprimido y justificado | [Chequeos automáticos de accesibilidad — Sprint 3](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3) |
 | Recorrido con TalkBack de las 8 pantallas | Todo alcanzable y etiquetado; 3 hallazgos de severidad media y varios de baja | [Recorrido con TalkBack — Sprint 3](./Recorrido-con-TalkBack-%E2%80%94-Sprint-3) |
-| Accessibility Scanner (antes y después) | En curso en un teléfono físico | — |
+| Accessibility Scanner (antes y después de T31, teléfono físico) | De 14 a 22 sugerencias: las 8 nuevas son «Texto no expuesto: Ver detalles» en las tarjetas; se corrigen en [#117](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/117) | [Accessibility Scanner — Sprint 3](./Accessibility-Scanner-%E2%80%94-Sprint-3) |
 
 ## Defectos del sprint
 
@@ -42,6 +42,7 @@ Todos quedan abiertos como pendientes; ninguno es bloqueante ni de severidad alt
 | [#111](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/111) | Mejoras menores de lectura con TalkBack | Baja | TalkBack |
 | [#114 DEF-11](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/114) | Cierre con un tipo de artista inválido en la ruta (solo APK debug) | Baja | Exploratorias |
 | [#115 DEF-12](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/115) | Álbum sin artista si la app se cierra justo después de Guardar | Media/baja | Exploratorias |
+| [#117 T45](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/117) | Ajustes por los hallazgos del Accessibility Scanner («Ver detalles» oculto a TalkBack y descripciones repetidas) | Baja | Accessibility Scanner |
 | [#116 DEF-13](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/116) | El formulario Crear álbum se pierde si Android cierra la app | Baja/media | Exploratorias |
 
 Corregidos durante el sprint: la barra inferior que partía «Coleccionistas» con fuente al 200 % ([#104](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/104), PR #113) y las imágenes de Wikimedia que respondían 403 ([#83](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/83), DEF-07).

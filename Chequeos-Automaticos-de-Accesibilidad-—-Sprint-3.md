@@ -1,4 +1,4 @@
-Las pruebas de UI revisan la accesibilidad de cada pantalla con **Accessibility Test Framework (ATF)**, el mismo motor del Accessibility Scanner. Si una pantalla tiene, por ejemplo, un botón sin nombre para TalkBack, la prueba falla. Tarea T32 (#91); forma parte de la sección 6 de la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3).
+Las pruebas de UI revisan la accesibilidad de cada pantalla con **Accessibility Test Framework (ATF)**, el mismo motor del [Accessibility Scanner](./Accessibility-Scanner-%E2%80%94-Sprint-3). Si una pantalla tiene, por ejemplo, un botón sin nombre para TalkBack, la prueba falla. Tarea T32 (#91); forma parte de la sección 6 de la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3).
 
 **En resumen:** 66 pruebas en verde en API 37, 29 y 22. ATF revisa 41 estados de las 8 pantallas y la barra inferior, y detectó cada una de las mutaciones que le metimos a propósito. No encontró defectos nuevos después de T31.
 
