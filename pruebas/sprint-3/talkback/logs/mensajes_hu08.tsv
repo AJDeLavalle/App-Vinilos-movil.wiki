@@ -1,0 +1,31 @@
+1	apertura	Vinilos ¦ Volver. Button ¦ Double-tap to activate	capturas/mensajes_hu08/01_apertura.png
+2	foco_en_enviar	Asociar track. Button ¦ Double-tap to activate	capturas/mensajes_hu08/02_foco_en_enviar.png
+3	enviar_vacio_0s	Error: Invalid input	capturas/mensajes_hu08/03_enviar_vacio_0s.png
+4	enviar_vacio_3s	Error: Invalid input ¦ Error: Invalid input. Editing. Edit box. Nombre del track. Ingresa el nombre del track.	capturas/mensajes_hu08/04_enviar_vacio_3s.png
+5	lectura_1	Showing English (US) (QWERTY)	capturas/mensajes_hu08/05_lectura_1.png
+6	lectura_2		capturas/mensajes_hu08/06_lectura_2.png
+7	lectura_3	Álbum seleccionado: Buscando América. Heading	capturas/mensajes_hu08/07_lectura_3.png
+8	lectura_4	Error: Invalid input. Editing. Edit box. Nombre del track. Ingresa el nombre del track.	capturas/mensajes_hu08/08_lectura_4.png
+9	lectura_5	Error: Invalid input. Edit box. Duración. Ingresa la duración.	capturas/mensajes_hu08/09_lectura_5.png
+10	lectura_6	Tracks existentes. Heading	capturas/mensajes_hu08/10_lectura_6.png
+11	lectura_7	Decisiones. 5:05	capturas/mensajes_hu08/11_lectura_7.png
+12	lectura_8	Desapariciones. 6:29	capturas/mensajes_hu08/12_lectura_8.png
+13	lectura_9	Asociar track. Button ¦ Double-tap to activate	capturas/mensajes_hu08/13_lectura_9.png
+14	apertura2	keyboard hidden ¦ Cargando álbum… ¦ Vinilos ¦ Volver. Button ¦ Double-tap to activate	capturas/mensajes_hu08/14_apertura2.png
+15	tras_escribir_nombre	Showing English (US) (QWERTY)	capturas/mensajes_hu08/15_tras_escribir_nombre.png
+16	tras_escribir_duracion_invalida	Showing English (US) (QWERTY) ¦ abc	capturas/mensajes_hu08/16_tras_escribir_duracion_invalida.png
+17	foco_en_enviar2	Asociar track. Button ¦ Double-tap to activate	capturas/mensajes_hu08/17_foco_en_enviar2.png
+18	enviar_invalido_0s		capturas/mensajes_hu08/18_enviar_invalido_0s.png
+19	enviar_invalido_3s		capturas/mensajes_hu08/19_enviar_invalido_3s.png
+20	lectura_1	Volver. Button ¦ Double-tap to activate	capturas/mensajes_hu08/20_lectura_1.png
+21	lectura_2	Asociar track. Heading	capturas/mensajes_hu08/21_lectura_2.png
+22	lectura_3	Álbum seleccionado: Buscando América. Heading	capturas/mensajes_hu08/22_lectura_3.png
+23	lectura_4	Track. Edit box. Nombre del track	capturas/mensajes_hu08/23_lectura_4.png
+24	lectura_5	Error: Invalid input. Editing. abc. Edit box. Duración. Ingresa una duración válida (mm:ss).	capturas/mensajes_hu08/24_lectura_5.png
+25	lectura_6	Tracks existentes. Heading	capturas/mensajes_hu08/25_lectura_6.png
+26	lectura_7	Decisiones. 5:05	capturas/mensajes_hu08/26_lectura_7.png
+27	lectura_8	Desapariciones. 6:29	capturas/mensajes_hu08/27_lectura_8.png
+28	lectura_9	Asociar track. Button ¦ Double-tap to activate	capturas/mensajes_hu08/28_lectura_9.png
+29	lectura_10	selected. Álbumes. Tab. 1 of 3. In list. 3 items	capturas/mensajes_hu08/29_lectura_10.png
+30	lectura_11	Artistas. Tab. 2 of 3	capturas/mensajes_hu08/30_lectura_11.png
+31	lectura_12	Double-tap to activate ¦ Coleccionistas. Tab. 3 of 3	capturas/mensajes_hu08/31_lectura_12.png

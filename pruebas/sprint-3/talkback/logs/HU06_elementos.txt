@@ -1,0 +1,13 @@
+0 :: android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]
+1 :: android.widget.TextView | text=Detalle del coleccionista | desc=null | clickable=false | b=[148,110][774,184]
+2 :: android.widget.TextView | text=Manolo Bellon | desc=null | clickable=false | b=[42,683][409,757]
+3 :: android.widget.TextView | text=Teléfono: 3502457896 | desc=null | clickable=false | b=[42,783][413,836]
+4 :: android.widget.TextView | text=Correo: manollo@caracol.com.co | desc=null | clickable=false | b=[42,846][599,899]
+5 :: android.widget.TextView | text=Gustos | desc=null | clickable=false | b=[42,946][181,1009]
+6 :: android.view.View | text=null | desc=null | clickable=true | b=[42,1030][1038,1156]
+7 :: android.widget.TextView | text=Mi colección | desc=null | clickable=false | b=[42,1198][290,1261]
+8 :: android.view.View | text=null | desc=null | clickable=true | b=[42,1282][1038,1408]
+9 :: android.view.View | text=null | desc=null | clickable=true | b=[0,2127][346,2337]
+10 :: android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]
+11 :: android.view.View | text=null | desc=null | clickable=false | b=[734,2127][1080,2337]
+TOTAL 12

@@ -1,0 +1,7 @@
+0 :: android.widget.TextView | text=Artistas | desc=null | clickable=false | b=[43,110][246,184]
+1 :: android.view.View | text=null | desc=null | clickable=false | b=[0,231][1080,2127]
+2 :: android.view.View | text=null | desc=null | clickable=true | b=[392,1194][688,1320]
+3 :: android.view.View | text=null | desc=null | clickable=true | b=[0,2127][346,2337]
+4 :: android.view.View | text=null | desc=null | clickable=false | b=[367,2127][713,2337]
+5 :: android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]
+TOTAL 6

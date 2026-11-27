@@ -1,0 +1,8 @@
+0 :: android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]
+1 :: android.widget.TextView | text=Detalle del álbum | desc=null | clickable=false | b=[148,110][592,184]
+2 :: android.view.View | text=null | desc=null | clickable=false | b=[0,231][1080,2127]
+3 :: android.view.View | text=null | desc=null | clickable=true | b=[392,1194][688,1320]
+4 :: android.view.View | text=null | desc=null | clickable=false | b=[0,2127][346,2337]
+5 :: android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]
+6 :: android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]
+TOTAL 7

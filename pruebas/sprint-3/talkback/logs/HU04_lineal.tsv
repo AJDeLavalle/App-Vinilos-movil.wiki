@@ -1,0 +1,17 @@
+0	Vinilos ¦ Cargando artista… ¦ Volver. Button ¦ Double-tap to activate	(al abrir la pantalla)
+1		android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]	capturas/HU04/lineal_01.png
+2	Detalle de artista. Heading	android.widget.TextView | text=Detalle de artista | desc=null | clickable=false | b=[148,110][585,184]	capturas/HU04/lineal_02.png
+3	Imagen de Queen. Image. In list	android.widget.ImageView | text=null | desc=Imagen de Queen | clickable=false | b=[356,273][724,641]	capturas/HU04/lineal_03.png
+4	Queen. Heading	android.widget.TextView | text=Queen | desc=null | clickable=false | b=[42,683][207,757]	capturas/HU04/lineal_04.png
+5	Banda • Formada en 1970	android.widget.TextView | text=Banda • Formada en 1970 | desc=null | clickable=false | b=[42,783][468,836]	capturas/HU04/lineal_05.png
+6	Queen es una banda británica de rock formada en 1970 en Londres por el cantante Freddie Mercury, el guitarrista Brian May, el baterista Roger Taylor y el bajista John Deacon. Si bien el grupo ha presentado bajas de dos de sus miembros (Mercury, fallecido en 1991, y Deacon, retirado en 1997), los integrantes restantes, May y Taylor, continúan trabajando bajo el nombre Queen, por lo que la banda aún se considera activa.	android.widget.TextView | text=Queen es una banda británica de rock formada en 1970 en Londres por el cantante Freddie Mercury, el guitarrista Brian May, el baterista Roger Taylor y el bajista John Deacon. Si bien el grupo ha presentado bajas de dos de sus miembros (Mercury, fallecido en 1991, y Deacon, retirado en 1997), los integrantes restantes, May y Taylor, continúan trabajando bajo el nombre Queen, por lo que la banda aún se considera activa. | desc=null | clickable=false | b=[42,862][1038,1156]	capturas/HU04/lineal_06.png
+7	Álbumes. Heading	android.widget.TextView | text=Álbumes | desc=null | clickable=false | b=[42,1198][215,1261]	capturas/HU04/lineal_07.png
+8	A Night at the Opera. 1975. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1282][1038,1408]	capturas/HU04/lineal_08.png
+9	A Day at the Races. 1976. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1429][1038,1555]	capturas/HU04/lineal_09.png
+10	Innuendo. 1991. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1576][1038,1702]	capturas/HU04/lineal_10.png
+11	Premios y reconocimientos. Heading	android.widget.TextView | text=Premios y reconocimientos | desc=null | clickable=false | b=[42,1744][573,1807]	capturas/HU04/lineal_11.png
+12	Premios lo Nuestro. Univisión · 1980	android.view.View | text=null | desc=null | clickable=false | b=[42,1828][1038,1975]	capturas/HU04/lineal_12.png
+13	Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=true | b=[0,2127][346,2337]	capturas/HU04/lineal_13.png
+14	selected. Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=false | b=[367,2127][713,2337]	capturas/HU04/lineal_14.png
+15	Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]	capturas/HU04/lineal_15.png
+(fin: no hay más elementos)

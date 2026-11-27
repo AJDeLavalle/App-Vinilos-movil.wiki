@@ -1,0 +1,230 @@
+/Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/helper/ax.jar: 1 file pushed, 0 skipped. 6.2 MB/s (4839 bytes in 0.001s)
+### HU08 formulario vacío
+1	apertura	Vinilos ¦ Volver. Button ¦ Double-tap to activate	capturas/mensajes_hu08/01_apertura.png
+2	foco_en_enviar	Asociar track. Button ¦ Double-tap to activate	capturas/mensajes_hu08/02_foco_en_enviar.png
+CLICK true :: android.view.View | text=null | desc=null | clickable=true | b=[42,1214][1038,1340]
+3	enviar_vacio_0s	Error: Invalid input	capturas/mensajes_hu08/03_enviar_vacio_0s.png
+4	enviar_vacio_3s	Error: Invalid input ¦ Error: Invalid input. Editing. Edit box. Nombre del track. Ingresa el nombre del track.	capturas/mensajes_hu08/04_enviar_vacio_3s.png
+5	lectura_1	Showing English (US) (QWERTY)	capturas/mensajes_hu08/05_lectura_1.png
+6	lectura_2		capturas/mensajes_hu08/06_lectura_2.png
+7	lectura_3	Álbum seleccionado: Buscando América. Heading	capturas/mensajes_hu08/07_lectura_3.png
+8	lectura_4	Error: Invalid input. Editing. Edit box. Nombre del track. Ingresa el nombre del track.	capturas/mensajes_hu08/08_lectura_4.png
+9	lectura_5	Error: Invalid input. Edit box. Duración. Ingresa la duración.	capturas/mensajes_hu08/09_lectura_5.png
+10	lectura_6	Tracks existentes. Heading	capturas/mensajes_hu08/10_lectura_6.png
+11	lectura_7	Decisiones. 5:05	capturas/mensajes_hu08/11_lectura_7.png
+12	lectura_8	Desapariciones. 6:29	capturas/mensajes_hu08/12_lectura_8.png
+13	lectura_9	Asociar track. Button ¦ Double-tap to activate	capturas/mensajes_hu08/13_lectura_9.png
+### HU08 datos inválidos
+14	apertura2	keyboard hidden ¦ Cargando álbum… ¦ Vinilos ¦ Volver. Button ¦ Double-tap to activate	capturas/mensajes_hu08/14_apertura2.png
+15	tras_escribir_nombre	Showing English (US) (QWERTY)	capturas/mensajes_hu08/15_tras_escribir_nombre.png
+16	tras_escribir_duracion_invalida	Showing English (US) (QWERTY) ¦ abc	capturas/mensajes_hu08/16_tras_escribir_duracion_invalida.png
+17	foco_en_enviar2	Asociar track. Button ¦ Double-tap to activate	capturas/mensajes_hu08/17_foco_en_enviar2.png
+CLICK true :: android.view.View | text=null | desc=null | clickable=true | b=[42,1214][1038,1340]
+18	enviar_invalido_0s		capturas/mensajes_hu08/18_enviar_invalido_0s.png
+19	enviar_invalido_3s		capturas/mensajes_hu08/19_enviar_invalido_3s.png
+20	lectura_1	Volver. Button ¦ Double-tap to activate	capturas/mensajes_hu08/20_lectura_1.png
+21	lectura_2	Asociar track. Heading	capturas/mensajes_hu08/21_lectura_2.png
+22	lectura_3	Álbum seleccionado: Buscando América. Heading	capturas/mensajes_hu08/22_lectura_3.png
+23	lectura_4	Track. Edit box. Nombre del track	capturas/mensajes_hu08/23_lectura_4.png
+24	lectura_5	Error: Invalid input. Editing. abc. Edit box. Duración. Ingresa una duración válida (mm:ss).	capturas/mensajes_hu08/24_lectura_5.png
+25	lectura_6	Tracks existentes. Heading	capturas/mensajes_hu08/25_lectura_6.png
+26	lectura_7	Decisiones. 5:05	capturas/mensajes_hu08/26_lectura_7.png
+27	lectura_8	Desapariciones. 6:29	capturas/mensajes_hu08/27_lectura_8.png
+28	lectura_9	Asociar track. Button ¦ Double-tap to activate	capturas/mensajes_hu08/28_lectura_9.png
+29	lectura_10	selected. Álbumes. Tab. 1 of 3. In list. 3 items	capturas/mensajes_hu08/29_lectura_10.png
+30	lectura_11	Artistas. Tab. 2 of 3	capturas/mensajes_hu08/30_lectura_11.png
+31	lectura_12	Double-tap to activate ¦ Coleccionistas. Tab. 3 of 3	capturas/mensajes_hu08/31_lectura_12.png
+-rw-r--r--@ 1 juandiegotm  staff  438581 Nov 26 20:38 /Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/videos/mensajes_hu08.mp4
+Deleted 1 rows
+/Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/helper/ax.jar: 1 file pushed, 0 skipped. 4.2 MB/s (4839 bytes in 0.001s)
+airplane_mode=1
+1	lista_albumes_error	Vinilos ¦ No pudimos conectarnos con el servidor. Revisa tu conexión.. Reintentar. Button ¦ Álbumes. Heading	capturas/mensajes_carga/01_lista_albumes_error.png
+2	lectura_1		capturas/mensajes_carga/02_lectura_1.png
+3	lectura_2	No pudimos conectarnos con el servidor. Revisa tu conexión.	capturas/mensajes_carga/03_lectura_2.png
+4	lectura_3	Crear álbum. Button ¦ Double-tap to activate	capturas/mensajes_carga/04_lectura_3.png
+5	lectura_4	selected. Álbumes. Tab. 1 of 3. In list. 3 items	capturas/mensajes_carga/05_lectura_4.png
+6	lectura_5	Artistas. Tab. 2 of 3	capturas/mensajes_carga/06_lectura_5.png
+7	lectura_6	Coleccionistas. Tab. 3 of 3	capturas/mensajes_carga/07_lectura_6.png
+8	lista_artistas_error	Double-tap to activate ¦ Home ¦ No pudimos conectarnos con el servidor. Revisa tu conexión.. Reintentar. Button	capturas/mensajes_carga/08_lista_artistas_error.png
+9	lectura_1	Artistas. Heading. Out of list	capturas/mensajes_carga/09_lectura_1.png
+10	lectura_2	No pudimos conectarnos con el servidor. Revisa tu conexión.	capturas/mensajes_carga/10_lectura_2.png
+11	lectura_3	Álbumes. Tab. 1 of 3. In list. 3 items	capturas/mensajes_carga/11_lectura_3.png
+12	lectura_4	selected. Artistas. Tab. 2 of 3	capturas/mensajes_carga/12_lectura_4.png
+13	lectura_5	Coleccionistas. Tab. 3 of 3	capturas/mensajes_carga/13_lectura_5.png
+14	detalle_album_error	Home ¦ Vinilos ¦ No pudimos conectarnos con el servidor. Revisa tu conexión.. Reintentar. Button ¦ Volver. Button. Out of list	capturas/mensajes_carga/14_detalle_album_error.png
+15	lectura_1	Volver. Button	capturas/mensajes_carga/15_lectura_1.png
+16	lectura_2	Detalle del álbum. Heading	capturas/mensajes_carga/16_lectura_2.png
+17	lectura_3	No pudimos conectarnos con el servidor. Revisa tu conexión.	capturas/mensajes_carga/17_lectura_3.png
+18	lectura_4	selected. Álbumes. Tab. 1 of 3. In list. 3 items	capturas/mensajes_carga/18_lectura_4.png
+19	lectura_5	Artistas. Tab. 2 of 3	capturas/mensajes_carga/19_lectura_5.png
+20	lectura_6	Coleccionistas. Tab. 3 of 3	capturas/mensajes_carga/20_lectura_6.png
+airplane_mode=0
+21	lista_albumes_con_red	Home ¦ Cargando álbumes… ¦ Vinilos ¦ Álbumes. Heading. Out of list	capturas/mensajes_carga/21_lista_albumes_con_red.png
+-rw-r--r--@ 1 juandiegotm  staff  314175 Nov 26 20:41 /Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/videos/mensajes_carga.mp4
+Deleted 1 rows
+##### HU01 (-)
+/Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/helper/ax.jar: 1 file pushed, 0 skipped. 9.0 MB/s (4839 bytes in 0.001s)
+== carga inicial ==
+1		android.widget.TextView | text=Álbumes | desc=null | clickable=false | b=[43,110][269,184]	capturas/HU01/lineal_01.png
+2	Portada de Buscando América. Buscando América. Rubén Blades Bellido de Luna · 1984. Button. In list	android.view.View | text=null | desc=null | clickable=true | b=[42,273][1038,525]	capturas/HU01/lineal_02.png
+3	Portada de Poeta del pueblo. Poeta del pueblo. Rubén Blades Bellido de Luna · 1984. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,547][1038,799]	capturas/HU01/lineal_03.png
+4	Portada de A Night at the Opera. A Night at the Opera. Queen · 1975. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,821][1038,1073]	capturas/HU01/lineal_04.png
+5	Portada de A Day at the Races. A Day at the Races. Queen · 1976. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1095][1038,1347]	capturas/HU01/lineal_05.png
+6	Portada de Siembra. Siembra. Rubén Blades Bellido de Luna · 1978. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1369][1038,1621]	capturas/HU01/lineal_06.png
+7	Portada de Innuendo. Innuendo. Queen · 1991. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1643][1038,1895]	capturas/HU01/lineal_07.png
+8	Crear álbum. Button. Out of list	android.view.View | text=null | desc=null | clickable=true | b=[891,1938][1038,2085]	capturas/HU01/lineal_08.png
+9	selected. Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=false | b=[0,2127][346,2337]	capturas/HU01/lineal_09.png
+10	Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]	capturas/HU01/lineal_10.png
+11	Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]	capturas/HU01/lineal_11.png
+1	(156,147) Álbumes	Álbumes. Heading	capturas/HU01/toque_1.png
+2	(540,947) (sin texto) android.view.View	Portada de A Night at the Opera. A Night at the Opera. Queen · 1975. Button. In list	capturas/HU01/toque_2.png
+3	(964,2011) (sin texto) android.view.View	Crear álbum. Button. Out of list ¦ Double-tap to activate	capturas/HU01/toque_3.png
+4	(907,2232) (sin texto) android.view.View	Coleccionistas. Tab. 3 of 3. In list. 3 items	capturas/HU01/toque_4.png
+Deleted 1 rows
+-rw-r--r--@ 1 juandiegotm  staff  258729 Nov 26 20:43 /Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/videos/HU01.mp4
+##### HU02 (albums/100)
+/Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/helper/ax.jar: 1 file pushed, 0 skipped. 9.0 MB/s (4839 bytes in 0.001s)
+== carga inicial ==
+1		android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]	capturas/HU02/lineal_01.png
+2	Detalle del álbum. Heading	android.widget.TextView | text=Detalle del álbum | desc=null | clickable=false | b=[148,110][592,184]	capturas/HU02/lineal_02.png
+3	Portada de Buscando América. Image. In list	android.widget.ImageView | text=null | desc=Portada de Buscando América | clickable=false | b=[356,273][724,641]	capturas/HU02/lineal_03.png
+4	Buscando América. Heading	android.widget.TextView | text=Buscando América | desc=null | clickable=false | b=[42,683][525,757]	capturas/HU02/lineal_04.png
+5	Rubén Blades Bellido de Luna • 1984	android.widget.TextView | text=Rubén Blades Bellido de Luna • 1984 | desc=null | clickable=false | b=[42,783][643,836]	capturas/HU02/lineal_05.png
+6	Género: Salsa	android.widget.TextView | text=Género: Salsa | desc=null | clickable=false | b=[42,846][272,899]	capturas/HU02/lineal_06.png
+7	Sello discográfico: Elektra	android.widget.TextView | text=Sello discográfico: Elektra | desc=null | clickable=false | b=[42,909][471,962]	capturas/HU02/lineal_07.png
+8	Ver artista: Rubén Blades Bellido de Luna. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,988][1038,1114]	capturas/HU02/lineal_08.png
+9	Buscando América es el primer álbum de la banda de Rubén Blades y Seis del Solar lanzado en 1984. La producción, bajo el sello Elektra, fusiona diferentes ritmos musicales tales como la salsa, reggae, rock, y el jazz latino. El disco fue grabado en Eurosound Studios en Nueva York entre mayo y agos
+10	Tracks. Heading	android.widget.TextView | text=Tracks | desc=null | clickable=false | b=[42,1387][173,1450]	capturas/HU02/lineal_10.png
+11	1. Decisiones. 5:05	android.view.View | text=null | desc=null | clickable=false | b=[42,1471][1038,1576]	capturas/HU02/lineal_11.png
+12	2. Desapariciones. 6:29	android.view.View | text=null | desc=null | clickable=false | b=[42,1597][1038,1702]	capturas/HU02/lineal_12.png
+13	+ Asociar track. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1724][1038,1850]	capturas/HU02/lineal_13.png
+14	Double-tap to activate ¦ Comentarios. Heading	android.widget.TextView | text=Comentarios | desc=null | clickable=false | b=[42,1891][291,1954]	capturas/HU02/lineal_14.png
+15	Calificación: 5 de 5. The most relevant album of Ruben Blades	android.view.View | text=null | desc=null | clickable=false | b=[42,1975][1038,2127]	capturas/HU02/lineal_15.png
+16	selected. Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=false | b=[0,2127][346,2337]	capturas/HU02/lineal_16.png
+17	Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]	capturas/HU02/lineal_17.png
+18	Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]	capturas/HU02/lineal_18.png
+1	(75,148) (sin texto) android.view.View	Volver. Button ¦ Double-tap to activate	capturas/HU02/toque_1.png
+2	(256,935) Sello discográfico: Elektra	Sello discográfico: Elektra. In list	capturas/HU02/toque_2.png
+3	(540,1649) (sin texto) android.view.View	2. Desapariciones. 6:29	capturas/HU02/toque_3.png
+4	(907,2232) (sin texto) android.view.View	Coleccionistas. Tab. 3 of 3. In list. 3 items	capturas/HU02/toque_4.png
+Deleted 1 rows
+-rw-r--r--@ 1 juandiegotm  staff  344987 Nov 26 20:45 /Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/videos/HU02.mp4
+##### HU03 (artists_tab)
+/Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/helper/ax.jar: 1 file pushed, 0 skipped. 0.7 MB/s (4839 bytes in 0.006s)
+== carga inicial ==
+1		android.widget.TextView | text=Artistas | desc=null | clickable=false | b=[43,110][246,184]	capturas/HU03/lineal_01.png
+2	Imagen de Queen. Queen. Banda · 1970. Button. In list	android.view.View | text=null | desc=null | clickable=true | b=[42,273][1038,525]	capturas/HU03/lineal_02.png
+3	Imagen de Rubén Blades Bellido de Luna. Rubén Blades Bellido de Luna. Músico · 1948. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,547][1038,799]	capturas/HU03/lineal_03.png
+4	Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=true | b=[0,2127][346,2337]	capturas/HU03/lineal_04.png
+5	selected. Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=false | b=[367,2127][713,2337]	capturas/HU03/lineal_05.png
+6	Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]	capturas/HU03/lineal_06.png
+1	(144,147) Artistas	Artistas. Heading	capturas/HU03/toque_1.png
+2	(540,673) (sin texto) android.view.View	Imagen de Rubén Blades Bellido de Luna. Rubén Blades Bellido de Luna. Músico · 1948. Button. In list	capturas/HU03/toque_2.png
+3	(173,2232) (sin texto) android.view.View	Álbumes. Tab. 1 of 3. In list. 3 items	capturas/HU03/toque_3.png
+4	(907,2232) (sin texto) android.view.View	Coleccionistas. Tab. 3 of 3 ¦ Double-tap to activate	capturas/HU03/toque_4.png
+Deleted 1 rows
+-rw-r--r--@ 1 juandiegotm  staff  151440 Nov 26 20:46 /Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/videos/HU03.mp4
+##### HU04 (artists/BAND/101)
+/Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/helper/ax.jar: 1 file pushed, 0 skipped. 9.5 MB/s (4839 bytes in 0.000s)
+== carga inicial ==
+1		android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]	capturas/HU04/lineal_01.png
+2	Detalle de artista. Heading	android.widget.TextView | text=Detalle de artista | desc=null | clickable=false | b=[148,110][585,184]	capturas/HU04/lineal_02.png
+3	Imagen de Queen. Image. In list	android.widget.ImageView | text=null | desc=Imagen de Queen | clickable=false | b=[356,273][724,641]	capturas/HU04/lineal_03.png
+4	Queen. Heading	android.widget.TextView | text=Queen | desc=null | clickable=false | b=[42,683][207,757]	capturas/HU04/lineal_04.png
+5	Banda • Formada en 1970	android.widget.TextView | text=Banda • Formada en 1970 | desc=null | clickable=false | b=[42,783][468,836]	capturas/HU04/lineal_05.png
+6	Queen es una banda británica de rock formada en 1970 en Londres por el cantante Freddie Mercury, el guitarrista Brian May, el baterista Roger Taylor y el bajista John Deacon. Si bien el grupo ha presentado bajas de dos de sus miembros (Mercury, fallecido en 1991, y Deacon, retirado en 1997), los i
+7	Álbumes. Heading	android.widget.TextView | text=Álbumes | desc=null | clickable=false | b=[42,1198][215,1261]	capturas/HU04/lineal_07.png
+8	A Night at the Opera. 1975. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1282][1038,1408]	capturas/HU04/lineal_08.png
+9	A Day at the Races. 1976. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1429][1038,1555]	capturas/HU04/lineal_09.png
+10	Innuendo. 1991. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1576][1038,1702]	capturas/HU04/lineal_10.png
+11	Premios y reconocimientos. Heading	android.widget.TextView | text=Premios y reconocimientos | desc=null | clickable=false | b=[42,1744][573,1807]	capturas/HU04/lineal_11.png
+12	Premios lo Nuestro. Univisión · 1980	android.view.View | text=null | desc=null | clickable=false | b=[42,1828][1038,1975]	capturas/HU04/lineal_12.png
+13	Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=true | b=[0,2127][346,2337]	capturas/HU04/lineal_13.png
+14	selected. Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=false | b=[367,2127][713,2337]	capturas/HU04/lineal_14.png
+15	Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]	capturas/HU04/lineal_15.png
+1	(75,148) (sin texto) android.view.View	Double-tap to activate	capturas/HU04/toque_1.png
+2	(540,1009) Queen es una banda británica de rock formada en 1970 en Londres por el cantante Freddie Mercury, el guitarrista Brian May, el baterista Roger Taylor y el bajista John Deacon. Si bien el grupo ha presentado bajas de dos de sus miembros (Mercury, fallecido en 1991, y Deacon, retirado en 1
+3	(540,1639) (sin texto) android.view.View	Innuendo. 1991. Button ¦ Double-tap to ver detalles del álbum	capturas/HU04/toque_3.png
+4	(907,2232) (sin texto) android.view.View	Coleccionistas. Tab. 3 of 3. In list. 3 items	capturas/HU04/toque_4.png
+Deleted 1 rows
+-rw-r--r--@ 1 juandiegotm  staff  271928 Nov 26 20:47 /Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/videos/HU04.mp4
+##### HU05 (collectors_tab)
+/Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/helper/ax.jar: 1 file pushed, 0 skipped. 8.4 MB/s (4839 bytes in 0.001s)
+== carga inicial ==
+1		android.widget.TextView | text=Coleccionistas | desc=null | clickable=false | b=[43,110][420,184]	capturas/HU05/lineal_01.png
+2	Manolo Bellon. 1 álbum. Button. In list	android.view.View | text=null | desc=null | clickable=true | b=[42,273][1038,525]	capturas/HU05/lineal_02.png
+3	Jaime Monsalve. 1 álbum. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,547][1038,799]	capturas/HU05/lineal_03.png
+4	Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=true | b=[0,2127][346,2337]	capturas/HU05/lineal_04.png
+5	Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]	capturas/HU05/lineal_05.png
+6	selected. Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=false | b=[734,2127][1080,2337]	capturas/HU05/lineal_06.png
+1	(231,147) Coleccionistas	Coleccionistas. Heading	capturas/HU05/toque_1.png
+2	(540,673) (sin texto) android.view.View	Jaime Monsalve. 1 álbum. Button. In list	capturas/HU05/toque_2.png
+3	(173,2232) (sin texto) android.view.View	Álbumes. Tab. 1 of 3. In list. 3 items	capturas/HU05/toque_3.png
+4	(907,2232) (sin texto) android.view.View	selected. Coleccionistas. Tab. 3 of 3	capturas/HU05/toque_4.png
+Deleted 1 rows
+-rw-r--r--@ 1 juandiegotm  staff  154831 Nov 26 20:49 /Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/videos/HU05.mp4
+##### HU06 (collectors/100)
+/Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/helper/ax.jar: 1 file pushed, 0 skipped. 12.4 MB/s (4839 bytes in 0.000s)
+== carga inicial ==
+1		android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]	capturas/HU06/lineal_01.png
+2	Detalle del coleccionista. Heading	android.widget.TextView | text=Detalle del coleccionista | desc=null | clickable=false | b=[148,110][774,184]	capturas/HU06/lineal_02.png
+3	Manolo Bellon. Heading. In list	android.widget.TextView | text=Manolo Bellon | desc=null | clickable=false | b=[42,683][409,757]	capturas/HU06/lineal_03.png
+4	Teléfono: 3502457896	android.widget.TextView | text=Teléfono: 3502457896 | desc=null | clickable=false | b=[42,783][413,836]	capturas/HU06/lineal_04.png
+5	Correo: manollo@caracol.com.co	android.widget.TextView | text=Correo: manollo@caracol.com.co | desc=null | clickable=false | b=[42,846][599,899]	capturas/HU06/lineal_05.png
+6	Gustos. Heading	android.widget.TextView | text=Gustos | desc=null | clickable=false | b=[42,946][181,1009]	capturas/HU06/lineal_06.png
+7	Rubén Blades Bellido de Luna. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1030][1038,1156]	capturas/HU06/lineal_07.png
+8	Mi colección. Heading	android.widget.TextView | text=Mi colección | desc=null | clickable=false | b=[42,1198][290,1261]	capturas/HU06/lineal_08.png
+9	Buscando América. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1282][1038,1408]	capturas/HU06/lineal_09.png
+10	Double-tap to ver detalles del álbum ¦ Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=true | b=[0,2127][346,2337]	capturas/HU06/lineal_10.png
+11	Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]	capturas/HU06/lineal_11.png
+12	selected. Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=false | b=[734,2127][1080,2337]	capturas/HU06/lineal_12.png
+1	(75,148) (sin texto) android.view.View	Double-tap to activate	capturas/HU06/toque_1.png
+2	(320,872) Correo: manollo@caracol.com.co	Correo: manollo@caracol.com.co. In list	capturas/HU06/toque_2.png
+3	(166,1229) Mi colección	Mi colección. Heading	capturas/HU06/toque_3.png
+4	(907,2232) (sin texto) android.view.View	selected. Coleccionistas. Tab. 3 of 3. In list. 3 items	capturas/HU06/toque_4.png
+Deleted 1 rows
+-rw-r--r--@ 1 juandiegotm  staff  190952 Nov 26 20:50 /Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/videos/HU06.mp4
+##### HU07 (create_album)
+/Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/helper/ax.jar: 1 file pushed, 0 skipped. 8.3 MB/s (4839 bytes in 0.001s)
+== carga inicial ==
+1		android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]	capturas/HU07/lineal_01.png
+2	Crear álbum. Heading	android.widget.TextView | text=Crear álbum | desc=null | clickable=false | b=[148,110][462,184]	capturas/HU07/lineal_02.png
+3	Información del álbum. Heading	android.widget.TextView | text=Información del álbum | desc=null | clickable=false | b=[42,273][478,336]	capturas/HU07/lineal_03.png
+4	Edit box. Nombre	android.widget.EditText | text= | desc=null | clickable=true | b=[42,368][1038,536]	capturas/HU07/lineal_04.png
+5	Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view ¦ Edit box. Artista. Drop down list	android.widget.EditText | text= | desc=null | clickable=true | b=[42,568][1038,736]	capturas/HU07/lineal_05.png
+6	Edit box. Género. Drop down list	android.widget.EditText | text= | desc=null | clickable=true | b=[42,768][1038,936]	capturas/HU07/lineal_06.png
+7	Edit box. Sello discográfico. Drop down list	android.widget.EditText | text= | desc=null | clickable=true | b=[42,968][1038,1136]	capturas/HU07/lineal_07.png
+8	Edit box. Fecha de lanzamiento	android.widget.EditText | text= | desc=null | clickable=true | b=[42,1168][1038,1336]	capturas/HU07/lineal_08.png
+9	Edit box. URL de la portada	android.widget.EditText | text= | desc=null | clickable=true | b=[42,1368][1038,1536]	capturas/HU07/lineal_09.png
+10	Edit box. Descripción	android.widget.EditText | text= | desc=null | clickable=true | b=[42,1568][1038,1862]	capturas/HU07/lineal_10.png
+11	Guardar álbum. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1938][1038,2064]	capturas/HU07/lineal_11.png
+12	Double-tap to activate ¦ selected. Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=false | b=[0,2127][346,2337]	capturas/HU07/lineal_12.png
+13	Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]	capturas/HU07/lineal_13.png
+14	Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]	capturas/HU07/lineal_14.png
+1	(75,148) (sin texto) android.view.View	Volver. Button ¦ Double-tap to activate	capturas/HU07/toque_1.png
+2	(540,652) (sin texto) android.widget.EditText	Edit box. Artista. Drop down list	capturas/HU07/toque_2.png
+3	(540,1715) (sin texto) android.widget.EditText	Edit box. Descripción ¦ Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view	capturas/HU07/toque_3.png
+4	(907,2232) (sin texto) android.view.View	Coleccionistas. Tab. 3 of 3. In list. 3 items	capturas/HU07/toque_4.png
+Deleted 1 rows
+-rw-r--r--@ 1 juandiegotm  staff  210020 Nov 26 20:52 /Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/videos/HU07.mp4
+##### HU08 (albums/100/tracks/new)
+/Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/helper/ax.jar: 1 file pushed, 0 skipped. 12.2 MB/s (4839 bytes in 0.000s)
+== carga inicial ==
+1		android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]	capturas/HU08/lineal_01.png
+2	Asociar track. Heading	android.widget.TextView | text=Asociar track | desc=null | clickable=false | b=[148,110][489,184]	capturas/HU08/lineal_02.png
+3	Álbum seleccionado: Buscando América. Heading	android.widget.TextView | text=Álbum seleccionado: Buscando América | desc=null | clickable=false | b=[42,273][703,326]	capturas/HU08/lineal_03.png
+4	Edit box. Nombre del track	android.widget.EditText | text= | desc=null | clickable=true | b=[42,358][1038,526]	capturas/HU08/lineal_04.png
+5	Edit box. Duración	android.widget.EditText | text= | desc=null | clickable=true | b=[42,558][1038,726]	capturas/HU08/lineal_05.png
+6	Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view ¦ Tracks existentes. Heading	android.widget.TextView | text=Tracks existentes | desc=null | clickable=false | b=[42,801][386,864]	capturas/HU08/lineal_06.png
+7	Decisiones. 5:05	android.view.View | text=null | desc=null | clickable=false | b=[42,896][1038,1001]	capturas/HU08/lineal_07.png
+8	Desapariciones. 6:29	android.view.View | text=null | desc=null | clickable=false | b=[42,1033][1038,1138]	capturas/HU08/lineal_08.png
+9	Asociar track. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1214][1038,1340]	capturas/HU08/lineal_09.png
+10	Double-tap to activate ¦ selected. Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=false | b=[0,2127][346,2337]	capturas/HU08/lineal_10.png
+11	Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]	capturas/HU08/lineal_11.png
+12	Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]	capturas/HU08/lineal_12.png
+1	(75,148) (sin texto) android.view.View	Double-tap to activate	capturas/HU08/toque_1.png
+2	(540,642) (sin texto) android.widget.EditText	Edit box. Duración ¦ Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view	capturas/HU08/toque_2.png
+3	(540,1085) (sin texto) android.view.View	Desapariciones. 6:29	capturas/HU08/toque_3.png
+4	(907,2232) (sin texto) android.view.View	Coleccionistas. Tab. 3 of 3. In list. 3 items	capturas/HU08/toque_4.png
+Deleted 1 rows
+-rw-r--r--@ 1 juandiegotm  staff  190252 Nov 26 20:54 /Users/juandiegotm/Development/miso/moviles/.ciclo-vinilos/runs/92/talkback/videos/HU08.mp4

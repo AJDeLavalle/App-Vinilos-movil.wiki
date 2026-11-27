@@ -1,0 +1,222 @@
+[
+ {
+  "eventType": "VIEW_CLICKED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 1500,
+  "canScrollTo": false,
+  "elementDescriptors": [
+   {
+    "className": "",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "album_create",
+    "contentDescription": "",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "eventType": "VIEW_TEXT_CHANGED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 800,
+  "canScrollTo": true,
+  "replacementText": "Robo prueba Sprint 3",
+  "elementDescriptors": [
+   {
+    "className": "android.widget.EditText",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "create_album_name",
+    "contentDescription": "",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "eventType": "VIEW_CLICKED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 1500,
+  "canScrollTo": false,
+  "elementDescriptors": [
+   {
+    "className": "android.widget.EditText",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "create_album_artist",
+    "contentDescription": "",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "eventType": "VIEW_CLICKED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 1500,
+  "canScrollTo": false,
+  "elementDescriptors": [
+   {
+    "className": "android.widget.TextView",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "",
+    "contentDescription": "",
+    "text": "Queen"
+   }
+  ]
+ },
+ {
+  "eventType": "VIEW_CLICKED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 1500,
+  "canScrollTo": false,
+  "elementDescriptors": [
+   {
+    "className": "android.widget.EditText",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "create_album_genre",
+    "contentDescription": "",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "eventType": "VIEW_CLICKED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 1500,
+  "canScrollTo": false,
+  "elementDescriptors": [
+   {
+    "className": "android.widget.TextView",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "",
+    "contentDescription": "",
+    "text": "Rock"
+   }
+  ]
+ },
+ {
+  "eventType": "VIEW_CLICKED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 1500,
+  "canScrollTo": false,
+  "elementDescriptors": [
+   {
+    "className": "android.widget.EditText",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "create_album_record_label",
+    "contentDescription": "",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "eventType": "VIEW_CLICKED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 1500,
+  "canScrollTo": false,
+  "elementDescriptors": [
+   {
+    "className": "android.widget.TextView",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "",
+    "contentDescription": "",
+    "text": "EMI"
+   }
+  ]
+ },
+ {
+  "eventType": "VIEW_TEXT_CHANGED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 800,
+  "canScrollTo": true,
+  "replacementText": "15/06/2020",
+  "elementDescriptors": [
+   {
+    "className": "android.widget.EditText",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "create_album_release_date",
+    "contentDescription": "",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "eventType": "VIEW_TEXT_CHANGED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 800,
+  "canScrollTo": true,
+  "replacementText": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Placeholder_view_vector.svg",
+  "elementDescriptors": [
+   {
+    "className": "android.widget.EditText",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "create_album_cover",
+    "contentDescription": "",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "eventType": "VIEW_TEXT_CHANGED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 800,
+  "canScrollTo": true,
+  "replacementText": "Album creado por Firebase Robo como prueba del Sprint 3",
+  "elementDescriptors": [
+   {
+    "className": "android.widget.EditText",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "create_album_description",
+    "contentDescription": "",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "eventType": "VIEW_CLICKED",
+  "timestamp": 0,
+  "actionCode": -1,
+  "delayTime": 1500,
+  "canScrollTo": true,
+  "elementDescriptors": [
+   {
+    "className": "",
+    "recyclerViewChildPosition": -1,
+    "adapterViewChildPosition": -1,
+    "groupViewChildPosition": -1,
+    "resourceId": "create_album_save",
+    "contentDescription": "",
+    "text": ""
+   }
+  ]
+ }
+]

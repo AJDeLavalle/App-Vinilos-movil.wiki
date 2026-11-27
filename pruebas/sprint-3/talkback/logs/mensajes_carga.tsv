@@ -1,0 +1,26 @@
+airplane_mode=1
+1	lista_albumes_error	Vinilos ¦ No pudimos conectarnos con el servidor. Revisa tu conexión.. Reintentar. Button ¦ Álbumes. Heading	capturas/mensajes_carga/01_lista_albumes_error.png
+2	lectura_1		capturas/mensajes_carga/02_lectura_1.png
+3	lectura_2	No pudimos conectarnos con el servidor. Revisa tu conexión.	capturas/mensajes_carga/03_lectura_2.png
+4	lectura_3	Reintentar. Button ¦ Double-tap to activate	capturas/mensajes_carga/04_lectura_3.png
+5	lectura_4	Crear álbum. Button ¦ Double-tap to activate	capturas/mensajes_carga/05_lectura_4.png
+6	lectura_5	selected. Álbumes. Tab. 1 of 3. In list. 3 items	capturas/mensajes_carga/06_lectura_5.png
+7	lectura_6	Artistas. Tab. 2 of 3	capturas/mensajes_carga/07_lectura_6.png
+8	lectura_7	Double-tap to activate ¦ Coleccionistas. Tab. 3 of 3	capturas/mensajes_carga/08_lectura_7.png
+9	lista_artistas_error	Double-tap to activate ¦ Vinilos ¦ No pudimos conectarnos con el servidor. Revisa tu conexión.. Reintentar. Button ¦ Artistas. Heading. Out of list	capturas/mensajes_carga/09_lista_artistas_error.png
+10	lectura_1		capturas/mensajes_carga/10_lectura_1.png
+11	lectura_2	No pudimos conectarnos con el servidor. Revisa tu conexión.	capturas/mensajes_carga/11_lectura_2.png
+12	lectura_3	Reintentar. Button ¦ Double-tap to activate	capturas/mensajes_carga/12_lectura_3.png
+13	lectura_4	Álbumes. Tab. 1 of 3. In list. 3 items	capturas/mensajes_carga/13_lectura_4.png
+14	lectura_5	selected. Artistas. Tab. 2 of 3	capturas/mensajes_carga/14_lectura_5.png
+15	lectura_6	Coleccionistas. Tab. 3 of 3	capturas/mensajes_carga/15_lectura_6.png
+16	detalle_album_error	Vinilos ¦ No pudimos conectarnos con el servidor. Revisa tu conexión.. Reintentar. Button ¦ Volver. Button. Out of list	capturas/mensajes_carga/16_detalle_album_error.png
+17	lectura_1		capturas/mensajes_carga/17_lectura_1.png
+18	lectura_2	Detalle del álbum. Heading	capturas/mensajes_carga/18_lectura_2.png
+19	lectura_3	No pudimos conectarnos con el servidor. Revisa tu conexión.	capturas/mensajes_carga/19_lectura_3.png
+20	lectura_4	Reintentar. Button ¦ Double-tap to activate	capturas/mensajes_carga/20_lectura_4.png
+21	lectura_5	selected. Álbumes. Tab. 1 of 3. In list. 3 items	capturas/mensajes_carga/21_lectura_5.png
+22	lectura_6	Artistas. Tab. 2 of 3	capturas/mensajes_carga/22_lectura_6.png
+23	lectura_7	Double-tap to activate ¦ Coleccionistas. Tab. 3 of 3	capturas/mensajes_carga/23_lectura_7.png
+airplane_mode=0
+24	lista_albumes_con_red	Cargando álbumes… ¦ Vinilos ¦ Álbumes. Heading. Out of list	capturas/mensajes_carga/24_lista_albumes_con_red.png

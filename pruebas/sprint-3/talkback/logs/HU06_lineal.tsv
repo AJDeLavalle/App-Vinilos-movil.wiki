@@ -1,0 +1,14 @@
+0	Vinilos ¦ Volver. Button	(al abrir la pantalla)
+1		android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]	capturas/HU06/lineal_01.png
+2	Detalle del coleccionista. Heading	android.widget.TextView | text=Detalle del coleccionista | desc=null | clickable=false | b=[148,110][774,184]	capturas/HU06/lineal_02.png
+3	Manolo Bellon. Heading. In list	android.widget.TextView | text=Manolo Bellon | desc=null | clickable=false | b=[42,683][409,757]	capturas/HU06/lineal_03.png
+4	Teléfono: 3502457896	android.widget.TextView | text=Teléfono: 3502457896 | desc=null | clickable=false | b=[42,783][413,836]	capturas/HU06/lineal_04.png
+5	Correo: manollo@caracol.com.co	android.widget.TextView | text=Correo: manollo@caracol.com.co | desc=null | clickable=false | b=[42,846][599,899]	capturas/HU06/lineal_05.png
+6	Gustos. Heading	android.widget.TextView | text=Gustos | desc=null | clickable=false | b=[42,946][181,1009]	capturas/HU06/lineal_06.png
+7	Rubén Blades Bellido de Luna. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1030][1038,1156]	capturas/HU06/lineal_07.png
+8	Mi colección. Heading	android.widget.TextView | text=Mi colección | desc=null | clickable=false | b=[42,1198][290,1261]	capturas/HU06/lineal_08.png
+9	Buscando América. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1282][1038,1408]	capturas/HU06/lineal_09.png
+10	Double-tap to ver detalles del álbum ¦ Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=true | b=[0,2127][346,2337]	capturas/HU06/lineal_10.png
+11	Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]	capturas/HU06/lineal_11.png
+12	selected. Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=false | b=[734,2127][1080,2337]	capturas/HU06/lineal_12.png
+(fin: no hay más elementos)

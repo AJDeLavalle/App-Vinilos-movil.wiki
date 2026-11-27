@@ -1,0 +1,13 @@
+0	Cargando álbumes… ¦ Vinilos ¦ Álbumes. Heading	(al abrir la pantalla)
+1		android.widget.TextView | text=Álbumes | desc=null | clickable=false | b=[43,110][269,184]	capturas/HU01/lineal_01.png
+2	Portada de Buscando América. Buscando América. Rubén Blades Bellido de Luna · 1984. Button. In list	android.view.View | text=null | desc=null | clickable=true | b=[42,273][1038,525]	capturas/HU01/lineal_02.png
+3	Portada de Poeta del pueblo. Poeta del pueblo. Rubén Blades Bellido de Luna · 1984. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,547][1038,799]	capturas/HU01/lineal_03.png
+4	Portada de A Night at the Opera. A Night at the Opera. Queen · 1975. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,821][1038,1073]	capturas/HU01/lineal_04.png
+5	Portada de A Day at the Races. A Day at the Races. Queen · 1976. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1095][1038,1347]	capturas/HU01/lineal_05.png
+6	Portada de Siembra. Siembra. Rubén Blades Bellido de Luna · 1978. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1369][1038,1621]	capturas/HU01/lineal_06.png
+7	Portada de Innuendo. Innuendo. Queen · 1991. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1643][1038,1895]	capturas/HU01/lineal_07.png
+8	Crear álbum. Button. Out of list	android.view.View | text=null | desc=null | clickable=true | b=[891,1938][1038,2085]	capturas/HU01/lineal_08.png
+9	selected. Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=false | b=[0,2127][346,2337]	capturas/HU01/lineal_09.png
+10	Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]	capturas/HU01/lineal_10.png
+11	Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]	capturas/HU01/lineal_11.png
+(fin: no hay más elementos)

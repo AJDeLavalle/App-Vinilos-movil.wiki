@@ -1,0 +1,8 @@
+0	Double-tap to activate ¦ Vinilos ¦ Coleccionistas. Heading	(al abrir la pantalla)
+1		android.widget.TextView | text=Coleccionistas | desc=null | clickable=false | b=[43,110][420,184]	capturas/HU05/lineal_01.png
+2	Manolo Bellon. 1 álbum. Button. In list	android.view.View | text=null | desc=null | clickable=true | b=[42,273][1038,525]	capturas/HU05/lineal_02.png
+3	Jaime Monsalve. 1 álbum. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,547][1038,799]	capturas/HU05/lineal_03.png
+4	Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=true | b=[0,2127][346,2337]	capturas/HU05/lineal_04.png
+5	Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]	capturas/HU05/lineal_05.png
+6	selected. Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=false | b=[734,2127][1080,2337]	capturas/HU05/lineal_06.png
+(fin: no hay más elementos)

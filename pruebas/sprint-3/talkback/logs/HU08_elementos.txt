@@ -1,0 +1,13 @@
+0 :: android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]
+1 :: android.widget.TextView | text=Asociar track | desc=null | clickable=false | b=[148,110][489,184]
+2 :: android.widget.TextView | text=Álbum seleccionado: Buscando América | desc=null | clickable=false | b=[42,273][703,326]
+3 :: android.widget.EditText | text= | desc=null | clickable=true | b=[42,358][1038,526]
+4 :: android.widget.EditText | text= | desc=null | clickable=true | b=[42,558][1038,726]
+5 :: android.widget.TextView | text=Tracks existentes | desc=null | clickable=false | b=[42,801][386,864]
+6 :: android.view.View | text=null | desc=null | clickable=false | b=[42,896][1038,1001]
+7 :: android.view.View | text=null | desc=null | clickable=false | b=[42,1033][1038,1138]
+8 :: android.view.View | text=null | desc=null | clickable=true | b=[42,1214][1038,1340]
+9 :: android.view.View | text=null | desc=null | clickable=false | b=[0,2127][346,2337]
+10 :: android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]
+11 :: android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]
+TOTAL 12

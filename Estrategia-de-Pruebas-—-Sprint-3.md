@@ -128,6 +128,7 @@ Detalle por semilla y por pantalla, con la salida completa de Monkey y el logcat
 - **Dispositivos:** 1 físico y 1 virtual del catálogo de Test Lab, uno con la API más baja disponible y otro con la más reciente.
 - **Guion de Robo:** se graba un guion para llenar los formularios de HU07 y HU08 con datos válidos, porque Robo no inventa datos que pasen las validaciones.
 - **Criterio de éxito:** sin crashes y con las 8 pantallas principales visitadas. Las pantallas no alcanzadas se cubren con la exploración manual.
+- **Resultados:** 3 corridas (sin guion, con datos y con guion) en un teléfono físico con Android 8.1 y un virtual con Android 17, sin crashes de la app: [Resultados de Robo — Sprint 3](./Resultados-de-Robo-%E2%80%94-Sprint-3).
 
 ### 5.6 Exploración manual (20 casos)
 
@@ -148,7 +149,7 @@ Cada caso registra precondición, pasos, resultado esperado, resultado obtenido 
 | Etiquetas | Revisión de `contentDescription` y semántica de Compose en imágenes e íconos | Todo elemento interactivo o informativo tiene etiqueta; las imágenes decorativas no |
 | Objetivos táctiles | Accessibility Scanner y revisión de código | Mínimo 48 × 48 dp |
 | Contraste | Accessibility Scanner | 4,5:1 para texto normal y 3:1 para texto grande |
-| Lector de pantalla | Recorrido de las 8 HU con TalkBack | Cada flujo se completa sin ver la pantalla; el orden de lectura es lógico |
+| Lector de pantalla | Recorrido de las 8 HU con TalkBack | Cada flujo se completa sin ver la pantalla; el orden de lectura es lógico; resultados en [Recorrido con TalkBack — Sprint 3](./Recorrido-con-TalkBack-%E2%80%94-Sprint-3) |
 | Escala de fuente | Tamaño de fuente del sistema al máximo | Sin textos cortados ni superpuestos |
 | Chequeos automáticos | ATF activado en las pruebas E2E y en una suite que recorre las 8 pantallas en todos sus estados (API ≥ 34) | Ningún resultado de severidad error; resultados en [Chequeos automáticos de accesibilidad — Sprint 3](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3) |
 

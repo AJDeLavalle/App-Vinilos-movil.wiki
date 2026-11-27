@@ -1,0 +1,20 @@
+0	Vinilos ¦ Volver. Button ¦ Double-tap to activate	(al abrir la pantalla)
+1		android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]	capturas/HU02/lineal_01.png
+2	Detalle del álbum. Heading	android.widget.TextView | text=Detalle del álbum | desc=null | clickable=false | b=[148,110][592,184]	capturas/HU02/lineal_02.png
+3	Portada de Buscando América. Image. In list	android.widget.ImageView | text=null | desc=Portada de Buscando América | clickable=false | b=[356,273][724,641]	capturas/HU02/lineal_03.png
+4	Buscando América. Heading	android.widget.TextView | text=Buscando América | desc=null | clickable=false | b=[42,683][525,757]	capturas/HU02/lineal_04.png
+5	Rubén Blades Bellido de Luna • 1984	android.widget.TextView | text=Rubén Blades Bellido de Luna • 1984 | desc=null | clickable=false | b=[42,783][643,836]	capturas/HU02/lineal_05.png
+6	Género: Salsa	android.widget.TextView | text=Género: Salsa | desc=null | clickable=false | b=[42,846][272,899]	capturas/HU02/lineal_06.png
+7	Sello discográfico: Elektra	android.widget.TextView | text=Sello discográfico: Elektra | desc=null | clickable=false | b=[42,909][471,962]	capturas/HU02/lineal_07.png
+8	Ver artista: Rubén Blades Bellido de Luna. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,988][1038,1114]	capturas/HU02/lineal_08.png
+9	Buscando América es el primer álbum de la banda de Rubén Blades y Seis del Solar lanzado en 1984. La producción, bajo el sello Elektra, fusiona diferentes ritmos musicales tales como la salsa, reggae, rock, y el jazz latino. El disco fue grabado en Eurosound Studios en Nueva York entre mayo y agosto de 1983.	android.widget.TextView | text=Buscando América es el primer álbum de la banda de Rubén Blades y Seis del Solar lanzado en 1984. La producción, bajo el sello Elektra, fusiona diferentes ritmos musicales tales como la salsa, reggae, rock, y el jazz latino. El disco fue grabado en Eurosound Studios en Nueva York entre mayo y agosto de 1983. | desc=null | clickable=false | b=[42,1135][1038,1345]	capturas/HU02/lineal_09.png
+10	Tracks. Heading	android.widget.TextView | text=Tracks | desc=null | clickable=false | b=[42,1387][173,1450]	capturas/HU02/lineal_10.png
+11	1. Decisiones. 5:05	android.view.View | text=null | desc=null | clickable=false | b=[42,1471][1038,1576]	capturas/HU02/lineal_11.png
+12	2. Desapariciones. 6:29	android.view.View | text=null | desc=null | clickable=false | b=[42,1597][1038,1702]	capturas/HU02/lineal_12.png
+13	+ Asociar track. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1724][1038,1850]	capturas/HU02/lineal_13.png
+14	Double-tap to activate ¦ Comentarios. Heading	android.widget.TextView | text=Comentarios | desc=null | clickable=false | b=[42,1891][291,1954]	capturas/HU02/lineal_14.png
+15	Calificación: 5 de 5. The most relevant album of Ruben Blades	android.view.View | text=null | desc=null | clickable=false | b=[42,1975][1038,2127]	capturas/HU02/lineal_15.png
+16	selected. Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=false | b=[0,2127][346,2337]	capturas/HU02/lineal_16.png
+17	Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]	capturas/HU02/lineal_17.png
+18	Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]	capturas/HU02/lineal_18.png
+(fin: no hay más elementos)

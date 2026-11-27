@@ -1,0 +1,35 @@
+1	apertura	Double-tap to activate ¦ Vinilos ¦ Volver. Button ¦ Double-tap to activate	capturas/mensajes_hu07/01_apertura.png
+2	foco_en_enviar	Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view ¦ Guardar álbum. Button	capturas/mensajes_hu07/02_foco_en_enviar.png
+3	enviar_vacio_0s		capturas/mensajes_hu07/03_enviar_vacio_0s.png
+4	enviar_vacio_3s	Error: Invalid input ¦ Error: Invalid input. Editing. Edit box. Nombre. Ingresa el nombre del álbum.	capturas/mensajes_hu07/04_enviar_vacio_3s.png
+5	lectura_1	normal keyboard	capturas/mensajes_hu07/05_lectura_1.png
+6	lectura_2	Showing English (US) (QWERTY)	capturas/mensajes_hu07/06_lectura_2.png
+7	lectura_3	Crear álbum. Heading ¦ Información del álbum. Heading	capturas/mensajes_hu07/07_lectura_3.png
+8	lectura_4	Error: Invalid input. Editing. Edit box. Nombre. Ingresa el nombre del álbum.	capturas/mensajes_hu07/08_lectura_4.png
+9	lectura_5	Error: Invalid input. Edit box. Artista. Selecciona un artista.. Drop down list	capturas/mensajes_hu07/09_lectura_5.png
+10	lectura_6	Error: Invalid input. Edit box. Género. Selecciona un género.. Drop down list	capturas/mensajes_hu07/10_lectura_6.png
+11	lectura_7	Error: Invalid input. Edit box. Sello discográfico. Selecciona un sello discográfico.. Drop down list	capturas/mensajes_hu07/11_lectura_7.png
+12	lectura_8	Error: Invalid input. Edit box. Fecha de lanzamiento	capturas/mensajes_hu07/12_lectura_8.png
+13	lectura_9	Error: Invalid input. Edit box. URL de la portada. Ingresa la URL de la portada.	capturas/mensajes_hu07/13_lectura_9.png
+14	lectura_10	Error: Invalid input. Edit box. Descripción. Ingresa una descripción.	capturas/mensajes_hu07/14_lectura_10.png
+15	lectura_11	Guardar álbum. Button ¦ Double-tap to activate	capturas/mensajes_hu07/15_lectura_11.png
+16	apertura2	Home ¦ keyboard hidden ¦ Vinilos ¦ Volver. Button ¦ Double-tap to activate	capturas/mensajes_hu07/16_apertura2.png
+17	tras_escribir_nombre	Showing English (US) (QWERTY)	capturas/mensajes_hu07/17_tras_escribir_nombre.png
+18	tras_escribir_fecha_futura	Editing. Edit box. Fecha de lanzamiento. DD/MM/AAAA ¦ Showing English (US) (QWERTY)	capturas/mensajes_hu07/18_tras_escribir_fecha_futura.png
+19	tras_escribir_portada_invalida	keyboard hidden	capturas/mensajes_hu07/19_tras_escribir_portada_invalida.png
+20	foco_en_enviar2	Guardar álbum. Button ¦ Double-tap to activate	capturas/mensajes_hu07/20_foco_en_enviar2.png
+21	enviar_invalido_0s	Error: Invalid input ¦ Error: Invalid input. Editing. Edit box. Artista. Selecciona un artista.. Drop down list	capturas/mensajes_hu07/21_enviar_invalido_0s.png
+22	enviar_invalido_3s	Error: Invalid input ¦ Error: Invalid input. Editing. Edit box. Artista. Selecciona un artista.. Drop down list	capturas/mensajes_hu07/22_enviar_invalido_3s.png
+23	lectura_1	Volver. Button ¦ Double-tap to activate	capturas/mensajes_hu07/23_lectura_1.png
+24	lectura_2	Crear álbum. Heading	capturas/mensajes_hu07/24_lectura_2.png
+25	lectura_3	Información del álbum. Heading	capturas/mensajes_hu07/25_lectura_3.png
+26	lectura_4	A. Edit box. Nombre	capturas/mensajes_hu07/26_lectura_4.png
+27	lectura_5	Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view ¦ Error: Invalid input. Editing. Edit box. Artista. Selecciona un artista.. Drop down list	capturas/mensajes_hu07/27_lectura_5.png
+28	lectura_6	Error: Invalid input. Edit box. Género. Selecciona un género.. Drop down list	capturas/mensajes_hu07/28_lectura_6.png
+29	lectura_7	Error: Invalid input. Edit box. Sello discográfico. Selecciona un sello discográfico.. Drop down list	capturas/mensajes_hu07/29_lectura_7.png
+30	lectura_8	Error: Invalid input. 2099-01-01. Edit box. Fecha de lanzamiento. Ingresa una fecha válida (DD/MM/AAAA).	capturas/mensajes_hu07/30_lectura_8.png
+31	lectura_9	Error: Invalid input. abc. Edit box. URL de la portada. Ingresa una URL válida.	capturas/mensajes_hu07/31_lectura_9.png
+32	lectura_10	Error: Invalid input. Edit box. Descripción. Ingresa una descripción.	capturas/mensajes_hu07/32_lectura_10.png
+33	lectura_11	selected. Álbumes. Tab. 1 of 3. In list. 3 items	capturas/mensajes_hu07/33_lectura_11.png
+34	lectura_12	Artistas. Tab. 2 of 3	capturas/mensajes_hu07/34_lectura_12.png
+35	lectura_13	Coleccionistas. Tab. 3 of 3	capturas/mensajes_hu07/35_lectura_13.png

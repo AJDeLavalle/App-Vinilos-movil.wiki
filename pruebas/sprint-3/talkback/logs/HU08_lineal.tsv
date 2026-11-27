@@ -1,0 +1,14 @@
+0	Cargando álbum… ¦ Vinilos ¦ Volver. Button ¦ Double-tap to activate	(al abrir la pantalla)
+1		android.view.View | text=null | desc=null | clickable=true | b=[12,85][138,211]	capturas/HU08/lineal_01.png
+2	Asociar track. Heading	android.widget.TextView | text=Asociar track | desc=null | clickable=false | b=[148,110][489,184]	capturas/HU08/lineal_02.png
+3	Álbum seleccionado: Buscando América. Heading	android.widget.TextView | text=Álbum seleccionado: Buscando América | desc=null | clickable=false | b=[42,273][703,326]	capturas/HU08/lineal_03.png
+4	Edit box. Nombre del track	android.widget.EditText | text= | desc=null | clickable=true | b=[42,358][1038,526]	capturas/HU08/lineal_04.png
+5	Edit box. Duración	android.widget.EditText | text= | desc=null | clickable=true | b=[42,558][1038,726]	capturas/HU08/lineal_05.png
+6	Double-tap to edit text. Double-tap and hold to long press. Actions available, use Tap with 3 fingers to view ¦ Tracks existentes. Heading	android.widget.TextView | text=Tracks existentes | desc=null | clickable=false | b=[42,801][386,864]	capturas/HU08/lineal_06.png
+7	Decisiones. 5:05	android.view.View | text=null | desc=null | clickable=false | b=[42,896][1038,1001]	capturas/HU08/lineal_07.png
+8	Desapariciones. 6:29	android.view.View | text=null | desc=null | clickable=false | b=[42,1033][1038,1138]	capturas/HU08/lineal_08.png
+9	Asociar track. Button	android.view.View | text=null | desc=null | clickable=true | b=[42,1214][1038,1340]	capturas/HU08/lineal_09.png
+10	Double-tap to activate ¦ selected. Álbumes. Tab. 1 of 3. In list. 3 items	android.view.View | text=null | desc=null | clickable=false | b=[0,2127][346,2337]	capturas/HU08/lineal_10.png
+11	Artistas. Tab. 2 of 3	android.view.View | text=null | desc=null | clickable=true | b=[367,2127][713,2337]	capturas/HU08/lineal_11.png
+12	Coleccionistas. Tab. 3 of 3	android.view.View | text=null | desc=null | clickable=true | b=[734,2127][1080,2337]	capturas/HU08/lineal_12.png
+(fin: no hay más elementos)
