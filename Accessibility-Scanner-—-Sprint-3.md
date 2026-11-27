@@ -103,3 +103,118 @@ Por cada pantalla: el resumen del Scanner (pantalla con los elementos marcados e
 |:-:|:-:|:-:|:-:|
 | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antes/08-asociar-track-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antes/08-asociar-track-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antes/08-asociar-track-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antes/08-asociar-track-sugerencias.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/despues/08-asociar-track-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/despues/08-asociar-track-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/despues/08-asociar-track-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/despues/08-asociar-track-sugerencias.png" width="160"></a> |
 
+## Ejecución Antonio
+
+Segunda ronda del Scanner en otro teléfono físico, para confirmar los resultados de la primera. Se usaron las mismas 8 pantallas y los mismos datos.
+
+**En resumen:** el Scanner pasó de **16 a 23 sugerencias**. Se confirma la causa de la primera ronda: las sugerencias nuevas son «Texto no expuesto: Ver detalles» en las tarjetas de Álbumes (4), Artistas (2) y Coleccionistas (2). La diferencia de totales con la primera ronda está solo en el texto que el Scanner reconoce dentro de las portadas de Álbumes, que varía entre teléfonos. Las otras 7 pantallas dieron exactamente lo mismo.
+
+### Entorno
+
+| | |
+|---|---|
+| Dispositivo | POCO X7 Pro (`2412DPC0AG`), Android 16, HyperOS 3.0 · tema oscuro · fuente al 100 % |
+| Herramienta | Accessibility Scanner 2.5.1 («Prueba de accesibilidad»), función *Instantánea* |
+| Antes | APK *release* compilado desde el tag [`v3.0-sprint3-avance`](https://github.com/AJDeLavalle/App-Vinilos-movil/tree/v3.0-sprint3-avance) (`fa2b7a7`), sin T31 |
+| Después | APK *release* compilado desde `develop` en [`6326c89`](https://github.com/AJDeLavalle/App-Vinilos-movil/commit/6326c89): T31 ([#105](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/105)), T32 ([#107](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/107)), `testTag` como `resource-id` ([#112](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/112)) y T44 ([#113](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/113)). Instalado encima del anterior |
+| Backend | BackVynils en Heroku (el que usa el *build release*) |
+| Fecha | 26-nov-2026 |
+| Datos | Álbum *Buscando América*, artista *Queen*, coleccionista *Manolo Bellon*. El catálogo incluye además el álbum «Robo prueba Sprint 3» y su pista, que dejaron las pruebas con Robo |
+
+### Resultados
+
+| # | Pantalla | Antes | Después | Diferencia | Primera ronda (antes → después) |
+|---|---|:-:|:-:|---|:-:|
+| 1 | Álbumes | 5 | 8 | +4 «Texto no expuesto: Ver detalles», −1 texto de portada | 3 → 7 |
+| 2 | Detalle de álbum | 1 | 1 | = | 1 → 1 |
+| 3 | Artistas | 2 | 4 | +2 «Texto no expuesto: Ver detalles» | 2 → 4 |
+| 4 | Detalle de artista | 2 | 2 | = | 2 → 2 |
+| 5 | Coleccionistas | 2 | 4 | +2 «Texto no expuesto: Ver detalles» | 2 → 4 |
+| 6 | Detalle de coleccionista | 1 | 1 | = | 1 → 1 |
+| 7 | Crear álbum | 1 | 1 | = | 1 → 1 |
+| 8 | Asociar track | 2 | 2 | = | 2 → 2 |
+| | **Total** | **16** | **23** | **+7** | **14 → 22** |
+
+#### Qué detectó en cada pantalla
+
+| # | Pantalla | Antes | Después |
+|---|---|---|---|
+| 1 | Álbumes | Tipo de elemento no admitido · 3× Texto no expuesto en portadas («BuCANDO» y «AERRA» en *Buscando América*, «bodes» en *Poeta del pueblo*) · Descripción repetida en el título | Tipo de elemento no admitido · Texto no expuesto en la tarjeta de *Buscando América* (varios textos, incluido «BuCANDO») · Texto no expuesto en la portada de *Poeta del pueblo* («blodes») · **4× Texto no expuesto: «Ver detalles»** (`album_item_101`, `_102`, `_103` y `_1`) · Descripción repetida en el título |
+| 2 | Detalle de álbum | Tipo de elemento no admitido | Tipo de elemento no admitido |
+| 3 | Artistas | Tipo de elemento no admitido · Descripción repetida en el título | Tipo de elemento no admitido · **2× Texto no expuesto: «Ver detalles»** (`artist_item_100`, `_101`) · Descripción repetida en el título |
+| 4 | Detalle de artista | Tipo de elemento no admitido · Descripción repetida en la pestaña «Álbumes» | Tipo de elemento no admitido · Descripción repetida en la pestaña «Álbumes» (`nav_albums_tab`) |
+| 5 | Coleccionistas | Tipo de elemento no admitido · Descripción repetida en el título | Tipo de elemento no admitido · **2× Texto no expuesto: «Ver detalles»** (`collector_item_100`, `_101`) · Descripción repetida en el título |
+| 6 | Detalle de coleccionista | Tipo de elemento no admitido | Tipo de elemento no admitido |
+| 7 | Crear álbum | Tipo de elemento no admitido | Tipo de elemento no admitido |
+| 8 | Asociar track | Tipo de elemento no admitido · Descripción repetida en el botón «Asociar track» | Tipo de elemento no admitido · Descripción repetida en el botón «Asociar track» (`associate_track_save`) |
+
+#### Comparación con la primera ronda
+
+- **Se confirma el hallazgo principal.** Las 8 sugerencias «Texto no expuesto: Ver detalles» salen igual en los dos teléfonos y tienen la causa descrita en el [Análisis](#análisis).
+- **Lo único que cambia es el texto dentro de las portadas.** El Scanner reconoce texto en la imagen (OCR) y el resultado depende del teléfono, la resolución y el tema: aquí leyó un fragmento más en la ronda *antes* y uno menos en la *después*. No depende del código de la app; esas portadas ya tienen su descripción.
+- **Nuevo en el después:** gracias a [#112](https://github.com/AJDeLavalle/App-Vinilos-movil/pull/112), el Scanner identifica cada elemento por su `resource-id` (`album_item_100`, `nav_albums_tab`…) en lugar de solo coordenadas, lo que facilita ubicar cada sugerencia en el código.
+
+### Android Lint (antes y después)
+
+`./gradlew :app:lintDebug` sobre las mismas dos versiones, con todas las comprobaciones activas (`checkAllWarnings = true`, `abortOnError = true`):
+
+| Versión | Hallazgos totales | Categoría Accessibility |
+|---|:-:|:-:|
+| Antes (`v3.0-sprint3-avance`) | 0 | 0 |
+| Después (`develop` `6326c89`) | 0 | 0 |
+
+[`app/lint.xml`](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/app/lint.xml) solo ignora `GradleDependency`, `NewerVersionAvailable`, `AndroidGradlePluginVersion` y `DuplicateStrings`; ninguna es de accesibilidad. Las reglas de accesibilidad de Lint (por ejemplo `ContentDescription` o `LabelFor`) revisan sobre todo layouts XML de Views; como las 8 pantallas son de Jetpack Compose, la cobertura de accesibilidad de la interfaz la dan el Scanner, TalkBack y los [Chequeos automáticos](./Chequeos-Automaticos-de-Accesibilidad-%E2%80%94-Sprint-3).
+
+El recorrido con TalkBack de esta tarea está en [Recorrido con TalkBack — Sprint 3](./Recorrido-con-TalkBack-%E2%80%94-Sprint-3).
+
+### Evidencia
+
+Por cada pantalla: el resumen del Scanner y la lista de sugerencias (dos capturas cuando la lista no cabe en una). Clic en una imagen para verla en tamaño completo.
+
+#### 1. Álbumes
+
+| Antes (5) | | Después (8) | | |
+|:-:|:-:|:-:|:-:|:-:|
+| <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/01-albumes-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/01-albumes-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/01-albumes-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/01-albumes-sugerencias.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/01-albumes-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/01-albumes-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/01-albumes-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/01-albumes-sugerencias.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/01-albumes-sugerencias-2.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/01-albumes-sugerencias-2.png" width="160"></a> |
+
+#### 2. Detalle de álbum
+
+| Antes (1) | | Después (1) | |
+|:-:|:-:|:-:|:-:|
+| <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/02-detalle-album-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/02-detalle-album-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/02-detalle-album-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/02-detalle-album-sugerencias.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/02-detalle-album-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/02-detalle-album-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/02-detalle-album-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/02-detalle-album-sugerencias.png" width="160"></a> |
+
+#### 3. Artistas
+
+| Antes (2) | | Después (4) | |
+|:-:|:-:|:-:|:-:|
+| <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/03-artistas-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/03-artistas-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/03-artistas-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/03-artistas-sugerencias.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/03-artistas-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/03-artistas-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/03-artistas-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/03-artistas-sugerencias.png" width="160"></a> |
+
+#### 4. Detalle de artista
+
+| Antes (2) | | Después (2) | |
+|:-:|:-:|:-:|:-:|
+| <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/04-detalle-artista-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/04-detalle-artista-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/04-detalle-artista-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/04-detalle-artista-sugerencias.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/04-detalle-artista-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/04-detalle-artista-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/04-detalle-artista-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/04-detalle-artista-sugerencias.png" width="160"></a> |
+
+#### 5. Coleccionistas
+
+| Antes (2) | | Después (4) | |
+|:-:|:-:|:-:|:-:|
+| <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/05-coleccionistas-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/05-coleccionistas-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/05-coleccionistas-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/05-coleccionistas-sugerencias.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/05-coleccionistas-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/05-coleccionistas-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/05-coleccionistas-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/05-coleccionistas-sugerencias.png" width="160"></a> |
+
+#### 6. Detalle de coleccionista
+
+| Antes (1) | | Después (1) | |
+|:-:|:-:|:-:|:-:|
+| <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/06-detalle-coleccionista-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/06-detalle-coleccionista-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/06-detalle-coleccionista-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/06-detalle-coleccionista-sugerencias.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/06-detalle-coleccionista-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/06-detalle-coleccionista-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/06-detalle-coleccionista-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/06-detalle-coleccionista-sugerencias.png" width="160"></a> |
+
+#### 7. Crear álbum
+
+| Antes (1) | | Después (1) | |
+|:-:|:-:|:-:|:-:|
+| <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/07-crear-album-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/07-crear-album-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/07-crear-album-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/07-crear-album-sugerencias.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/07-crear-album-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/07-crear-album-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/07-crear-album-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/07-crear-album-sugerencias.png" width="160"></a> |
+
+#### 8. Asociar track
+
+| Antes (2) | | Después (2) | |
+|:-:|:-:|:-:|:-:|
+| <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/08-asociar-track-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/08-asociar-track-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/08-asociar-track-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/antes/08-asociar-track-sugerencias.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/08-asociar-track-resumen.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/08-asociar-track-resumen.png" width="160"></a> | <a href="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/08-asociar-track-sugerencias.png"><img src="https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/scanner/antonio/despues/08-asociar-track-sugerencias.png" width="160"></a> |
