@@ -1,4 +1,4 @@
-Resultados de las pruebas de reconocimiento aleatorio de la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3) (secciones 5.1 a 5.4): Monkey (T35, #94) y Monkey mejorado (T36, #95). Los scripts que los generan están en el repositorio, en [`docs/pruebas/sprint-3/monkey/`](https://github.com/AJDeLavalle/App-Vinilos-movil/tree/develop/docs/pruebas/sprint-3/monkey).
+Resultados de las pruebas de reconocimiento aleatorio de la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3) (sección 5): Monkey (T35, #94) y Monkey mejorado (T36, #95). Los scripts que los generan están en el repositorio, en [`docs/pruebas/sprint-3/monkey/`](https://github.com/AJDeLavalle/App-Vinilos-movil/tree/develop/docs/pruebas/sprint-3/monkey).
 
 **En resumen:** 3 semillas × 5.000 eventos con cada técnica, en el emulador API 29 (Android 10) contra BackVynils local. Sin crashes ni ANR, así que no hubo defectos que reportar como issues. El Monkey normal visitó 7 de 8 pantallas (nunca Crear álbum); el mejorado, las 8.
 
@@ -100,3 +100,15 @@ adb shell monkey -p co.edu.uniandes.vinilos -s <semilla> --throttle 200 --pct-to
 Registros completos en la wiki: 9401: [salida](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9401.txt) y [logcat](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9401-logcat.txt), 9402: [salida](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9402.txt) y [logcat](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9402-logcat.txt), 9403: [salida](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9403.txt) y [logcat](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/monkey/mejorado-9403-logcat.txt).
 
 **Resultado global: OK**
+
+## Cómo repetirlo
+
+En macOS, Linux o Windows (desde Git Bash o WSL; en PowerShell no corren), con un emulador encendido y el backend local en `localhost:3000`:
+
+```bash
+./gradlew installDebug
+EVENTOS=600 SEMILLAS=9401 docs/pruebas/sprint-3/monkey/monkey.sh
+EVENTOS_POR_PANTALLA=75 SEMILLAS=9401 docs/pruebas/sprint-3/monkey/monkey-mejorado.sh
+```
+
+Con la misma semilla se repite la misma secuencia de eventos. Cada script imprime `RESULTADO: OK` o `FALLA` y las pantallas visitadas. Detalle en el [README de Monkey](https://github.com/AJDeLavalle/App-Vinilos-movil/blob/develop/docs/pruebas/sprint-3/monkey/README.md).

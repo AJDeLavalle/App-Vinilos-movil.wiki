@@ -1,4 +1,4 @@
-Exploración sistemática con la prueba Robo de Firebase Test Lab (T37, #96), según la sección 5.5 de la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3). Robo recorre la app de forma sistemática: lee cada pantalla, toca cada elemento y sigue cada camino nuevo, en teléfonos de la nube de Google.
+Exploración sistemática con la prueba Robo de Firebase Test Lab (T37, #96), según la sección 5 de la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3). Robo recorre la app de forma sistemática: lee cada pantalla, toca cada elemento y sigue cada camino nuevo, en teléfonos de la nube de Google.
 
 **En resumen:** 3 corridas en 2 dispositivos, **sin crashes de la app** en ninguna. Sin ayuda, Robo llega a todas las pantallas pero no completa los formularios; con un guion crea un álbum y asocia tracks de punta a punta.
 
