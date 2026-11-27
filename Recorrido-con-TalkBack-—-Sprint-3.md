@@ -9,14 +9,14 @@ Evidencia de la prueba de accesibilidad con lector de pantalla de las 8 pantalla
 | Dispositivo | AVD `Medium_Phone_API_37.0` (Android 17, API 37, imagen Google Play), emulador sin ventana |
 | TalkBack | `com.google.android.marvin.talkback` 17.0.0.889642762 (60201234) |
 | Idioma del sistema / voz | Inglés (EE. UU.): los textos de TalkBack ("Button", "Double-tap to activate", "Heading", "Tab 1 of 3", "Error: Invalid input"…) salen en inglés; los textos de la app, en español |
-| App | APK debug del worktree `94-95` (develop + Monkey, commit `65d0da8`), abierto con `--es start_route <ruta>` |
+| App | APK debug de `develop` con la ruta de arranque del Monkey (commit `65d0da8`), abierto con `--es start_route <ruta>` |
 | Backend | BackVynils local en `http://localhost:3000` (no se apagó en ningún momento) |
 
 ## Método: cómo se obtuvo el texto hablado
 
 1. En los ajustes de TalkBack (`com.android.talkback.TalkBackPreferencesActivity`) se activó **Display speech output** (la salida de voz se dibuja sobre la pantalla: se ve en las capturas y en los videos) y en *Advanced settings → Developer settings* se puso **Log output level = VERBOSE** (confirmando el aviso de privacidad). Se navegó esa interfaz con `uiautomator dump` + `input tap` por texto ([scripts/02_dev.sh](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/scripts/02_dev.sh), [scripts/03_verbose.sh](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/scripts/03_verbose.sh)).
 2. Con VERBOSE, `logcat` muestra una línea por cada frase que TalkBack manda al motor de voz: `SpeechControllerImpl: Speaking fragment text="…"`. El script extrae esas líneas (`speech()` en [scripts/lib.sh](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/scripts/lib.sh)); cada fila de las tablas es lo que habló TalkBack entre un `logcat -c` y la lectura. No se oye el audio: se ve el texto exacto que recibe el motor de voz, así que cómo se **pronuncia** un símbolo o una hora (por ejemplo `•`, `+`, `5:05`) no está verificado.
-3. **Cómo se mueve el foco.** El `Alt+Derecha` de la nota inicial **no sirve** en este emulador: `adb shell input` (tap, swipe, `keycombination`, `keyevent`) inyecta los eventos saltándose el filtro de accesibilidad, así que el explorador táctil y el interceptor de teclado de TalkBack no los reciben (un `input swipe` hacia la derecha cambió de pestaña en la app en vez de pasar al siguiente elemento; `Alt+Derecha` solo produjo lecturas dentro del diálogo de permiso de notificaciones de TalkBack (que toma el foco solo) y, en la app, no movió el foco más allá del primer elemento ni generó más habla; `keyevent TAB` mueve el foco de entrada, no recorre todo). También se probó `adb emu event send` (llega a otro dispositivo táctil virtual, no al de la pantalla principal) y `sendevent` (permiso denegado).
+3. **Cómo se mueve el foco.** El atajo de teclado `Alt+Derecha` de TalkBack **no sirve** en este emulador: `adb shell input` (tap, swipe, `keycombination`, `keyevent`) inyecta los eventos saltándose el filtro de accesibilidad, así que el explorador táctil y el interceptor de teclado de TalkBack no los reciben (un `input swipe` hacia la derecha cambió de pestaña en la app en vez de pasar al siguiente elemento; `Alt+Derecha` solo produjo lecturas dentro del diálogo de permiso de notificaciones de TalkBack (que toma el foco solo) y, en la app, no movió el foco más allá del primer elemento ni generó más habla; `keyevent TAB` mueve el foco de entrada, no recorre todo). También se probó `adb emu event send` (llega a otro dispositivo táctil virtual, no al de la pantalla principal) y `sendevent` (permiso denegado).
    Lo que sí funciona, y es lo que se usó: un ayudante propio de pruebas ([helper/Ax.java](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/helper/Ax.java), compilado a `helper/ax.jar` con `javac` + `d8`, ejecutado como `shell` con `app_process`) que usa **UiAutomation sin suprimir TalkBack** para ejecutar `ACTION_ACCESSIBILITY_FOCUS` sobre los nodos que TalkBack puede enfocar (`isScreenReaderFocusable`), ordenados de arriba abajo y de izquierda a derecha. TalkBack reacciona al evento de foco exactamente como si el usuario hubiera avanzado con "siguiente" y habla (y dibuja el recuadro verde de foco). La "exploración táctil" enfoca de la misma forma el elemento que está bajo un punto (el centro de elementos representativos), tras quitar el foco; el "doble toque" del envío de formularios es `ACTION_CLICK` sobre el elemento enfocado.
    Limitaciones: el orden es una aproximación del de TalkBack (aquí coincide con lo visual y con lo que TalkBack habló en cada paso, pero no se contrastó con un recorrido de gestos reales); no se probaron gestos de deslizamiento reales; las listas del backend de prueba caben en una pantalla, así que el desplazamiento automático al final de una lista larga no se ejercitó.
 4. Video: `adb emu screenrecord` por segmentos de ≤150 s, convertido a mp4 con ffmpeg (`videos/HUxx.mp4`, `videos/mensajes_*.mp4`).
@@ -553,26 +553,33 @@ Lo que está bien (con evidencia): encabezados en todas las pantallas (`… Head
 
 ## Cómo reproducir
 
-Desde `$CICLO/runs/92/talkback/` (todo adb va por el lock del emulador):
+Requisitos: emulador `Medium_Phone_API_37.0` (Android 17, imagen Google Play) encendido, APK debug instalado, backend local en `http://localhost:3000`, Android SDK (`javac` y `d8`) y los archivos de la carpeta `pruebas/sprint-3/talkback/` de esta wiki (por ejemplo, clonando el repositorio de la wiki).
 
 ```
-source $CICLO/scripts/env.sh; export CICLO_OWNER=talkback-92
-$CICLO/scripts/with-emulator.sh Medium_Phone_API_37.0 bash scripts/03_verbose.sh        # Display speech output + log VERBOSE (una vez; persiste)
-bash scripts/build_helper.sh                                                             # compila helper/ax.jar
-$CICLO/scripts/with-emulator.sh Medium_Phone_API_37.0 bash scripts/hu.sh HU02 albums/100 # una pantalla: video, lineal y táctil
-$CICLO/scripts/with-emulator.sh Medium_Phone_API_37.0 bash scripts/todas.sh              # HU01..HU08
-$CICLO/scripts/with-emulator.sh Medium_Phone_API_37.0 bash scripts/mensajes.sh hu07      # hu07 | hu08 | carga
+cd pruebas/sprint-3/talkback
+adb devices                                  # anota el serial del emulador
+export ANDROID_SERIAL=emulator-5554          # el serial de arriba
+export OUT=$PWD/salida                       # carpeta para capturas, logs y videos
+bash scripts/03_verbose.sh                   # Display speech output + log VERBOSE (una vez; persiste)
+
+AJ=$ANDROID_HOME/platforms/android-37.0/android.jar    # compila helper/ax.jar
+mkdir -p helper/out && javac -cp $AJ --release 11 -d helper/out helper/Ax.java
+$ANDROID_HOME/build-tools/36.0.0/d8 --lib $AJ --output helper/ax.jar helper/out/*.class
+
+bash scripts/hu.sh HU02 albums/100           # una pantalla: video, lineal y táctil
+bash scripts/todas.sh                        # HU01..HU08
+bash scripts/mensajes.sh hu07                # hu07 | hu08 | carga
 ```
 
 | Script | Para qué |
 |---|---|
-| `scripts/lib.sh` | toque por texto, TalkBack on/off, `speech()`, wrapper `ax` |
-| `scripts/lib_rec.sh` | grabación por segmentos y conversión a mp4 |
-| `scripts/02_dev.sh`, `scripts/03_verbose.sh` | navegación de los ajustes de TalkBack (Display speech output, VERBOSE) |
-| `scripts/hu.sh`, `scripts/todas.sh` | recorrido lineal + táctil por pantalla, capturas y video |
-| `scripts/mensajes.sh` | validación de HU07/HU08 y error de carga (modo avión) |
-| `scripts/error_arbol.sh` | árbol de accesibilidad del estado de error |
-| `helper/Ax.java`, `helper/ax.jar` | ayudante UiAutomation (`list`, `all`, `next`, `focus N`, `at X Y`, `click`, `clearfocus`, `scroll`) |
+| [`scripts/lib.sh`](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/scripts/lib.sh) | toque por texto, TalkBack on/off, `speech()`, wrapper `ax` |
+| [`scripts/lib_rec.sh`](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/scripts/lib_rec.sh) | grabación por segmentos y conversión a mp4 |
+| [`scripts/02_dev.sh`](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/scripts/02_dev.sh), [`scripts/03_verbose.sh`](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/scripts/03_verbose.sh) | navegación de los ajustes de TalkBack (Display speech output, VERBOSE) |
+| [`scripts/hu.sh`](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/scripts/hu.sh), [`scripts/todas.sh`](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/scripts/todas.sh) | recorrido lineal + táctil por pantalla, capturas y video |
+| [`scripts/mensajes.sh`](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/scripts/mensajes.sh) | validación de HU07/HU08 y error de carga (modo avión) |
+| [`scripts/error_arbol.sh`](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/scripts/error_arbol.sh) | árbol de accesibilidad del estado de error |
+| [`helper/Ax.java`](https://raw.githubusercontent.com/wiki/AJDeLavalle/App-Vinilos-movil/pruebas/sprint-3/talkback/helper/Ax.java), `helper/ax.jar` | ayudante UiAutomation (`list`, `all`, `next`, `focus N`, `at X Y`, `click`, `clearfocus`, `scroll`) |
 
-Estado final del emulador: TalkBack apagado (`enabled_accessibility_services` vacío, `accessibility_enabled 0`), modo avión apagado, `show_touches 0`. En los ajustes de TalkBack quedan activados "Display speech output" y el log VERBOSE (con la salida de voz visible y datos personales en logcat); `with-emulator.sh` no los resetea.
+Al terminar, el emulador quedó con TalkBack apagado, modo avión apagado y sin toques visibles; en los ajustes de TalkBack siguen activos "Display speech output" y el log VERBOSE.
 

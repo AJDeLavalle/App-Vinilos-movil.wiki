@@ -56,9 +56,9 @@
 
 **F1 — [DEF-11 #114](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/114). Crash con tipo de artista inválido (baja).** `artists/FOO/101` o `artists/musician/101` tumban la app: `ArtistType.valueOf` sin controlar en `ArtistDetailViewModel.kt:35` (`IllegalArgumentException`). Repro: `adb shell am start -W -S -n co.edu.uniandes.vinilos/.MainActivity --es start_route artists/FOO/101` (solo debug; el manifiesto no declara deep links, así que no es alcanzable por un usuario). Id/tipo cruzados (`BAND/100`) sí se manejan bien. Evidencia: ver la fila del caso en la tabla.
 
-**F2 — [DEF-12 #115](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/115). Álbum huérfano si la app muere entre los dos pasos de la creación (media/baja).** La creación hace `POST /albums` y luego asocia el artista; si el proceso muere (o la corrutina se cancela) entre ambos, queda un álbum sin artista y la app no ofrece forma de repararlo (el "Reintentar asociación" solo vive en la sesión). Repro: llenar Crear álbum, tocar Guardar y matar la app de inmediato (`input tap <Guardar>; am force-stop co.edu.uniandes.vinilos`); `GET /albums/<id>` devuelve `performers: []`. Evidencia: ver la fila del caso en la tabla (API ids 7 y 8; captura `04_B_catalogo_con_huerfano.png`). Atrás durante el envío cierra el formulario sin avisar si se guardó (A); en esa prueba la petición nunca llegó al backend, así que no se creó nada.
+**F2 — [DEF-12 #115](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/115). Álbum huérfano si la app muere entre los dos pasos de la creación (media/baja).** La creación hace `POST /albums` y luego asocia el artista; si el proceso muere (o la corrutina se cancela) entre ambos, queda un álbum sin artista y la app no ofrece forma de repararlo (el "Reintentar asociación" solo vive en la sesión). Repro: llenar Crear álbum, tocar Guardar y matar la app de inmediato (`input tap <Guardar>; am force-stop co.edu.uniandes.vinilos`); `GET /albums/<id>` devuelve `performers: []`. Evidencia: [video del caso EX16](https://github.com/user-attachments/assets/34ec4791-1a0d-48e3-9230-aaa6dc2c4c73) (API ids 7 y 8). Atrás durante el envío cierra el formulario sin avisar si se guardó (A); en esa prueba la petición nunca llegó al backend, así que no se creó nada.
 
-**F3 — [DEF-13 #116](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/116). El formulario Crear álbum se pierde tras la muerte del proceso (baja/media).** Con datos escritos: HOME, `am kill co.edu.uniandes.vinilos`, volver desde Recientes → la pantalla se restaura vacía. Repro: ver `casos/EX19/` (también se puede provocar con "No mantener actividades"). Rotación sí conserva los datos (EX10), por lo que el estado vive en el ViewModel pero no se guarda en `SavedStateHandle`/`rememberSaveable`.
+**F3 — [DEF-13 #116](https://github.com/AJDeLavalle/App-Vinilos-movil/issues/116). El formulario Crear álbum se pierde tras la muerte del proceso (baja/media).** Con datos escritos: HOME, `am kill co.edu.uniandes.vinilos`, volver desde Recientes → la pantalla se restaura vacía. Repro: [video del caso EX19](https://github.com/user-attachments/assets/65e52865-64a5-4a83-8383-35b8364f355c) (también se puede provocar con "No mantener actividades"). Rotación sí conserva los datos (EX10), por lo que el estado vive en el ViewModel pero no se guarda en `SavedStateHandle`/`rememberSaveable`.
 
 ## Observaciones de UX (no son fallos)
 
@@ -77,10 +77,6 @@
 - Los casos de ruta inválida (EX04, EX06) y `am kill` usan atajos de debug; no equivalen a flujos de usuario real salvo F2/F3, que sí se reproducen con acciones de usuario (cerrar la app desde Recientes con proceso en segundo plano matado).
 - Matar el proceso se hizo con `am kill` (proceso en segundo plano) y `am force-stop` (EX16B).
 
-## Datos de prueba dejados en el backend local (no se borró nada)
+## Estado del entorno
 
-Álbumes: id 3 (EX13), 4 (EX14), 5 (EX15), 6 y 7 (EX16 intento previo, 6 con artista, 7 huérfano), 8 (EX16B, huérfano). Tracks en el álbum 3: "EX18 tema uno" (3:45) y "EX18 sin red" (2:10). Los ids 1 y 2 (Siembra, Innuendo) ya existían de otras corridas. Total álbumes ahora: 12.
-
-## Estado final
-
-Modo avión OFF, wifi/datos ON, rotación automática, `font_scale 1.0`, `show_touches 0`, sin reglas iptables, backend local encendido (12 álbumes por `curl`).
+Los casos dejaron datos de prueba en el backend local (álbumes EX13 a EX16 y dos tracks de EX18); al terminar, el emulador quedó con la red, la rotación y la fuente por defecto, y sin reglas de red añadidas.
