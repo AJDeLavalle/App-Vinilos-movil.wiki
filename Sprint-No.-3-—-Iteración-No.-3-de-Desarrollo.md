@@ -46,7 +46,7 @@
 
 ## 4. Definition of Done
 
-Criterios de aceptación de HU01…HU08; PR aprobado por otro integrante; **77 E2E (43 base + 34 nuevas) + 105 unitarias** en API 22, 29, 37 y dispositivo físico; Lint 0; defectos como issues; wiki actualizada; APK release etiquetado sobre `main`; cuatro actas.
+Criterios de aceptación de HU01…HU08; PR aprobado por otro integrante; **77 E2E (43 base + 34 nuevas) + 105 unitarias** en los emuladores de API 22, 29 y 37 (sin dispositivo físico: no hubo teléfonos propios conectables en esta iteración); Lint 0; defectos como issues; wiki actualizada; APK release etiquetado sobre `main`; cuatro actas.
 
 ## 5. Burndown y velocidad
 
@@ -57,17 +57,19 @@ Criterios de aceptación de HU01…HU08; PR aprobado por otro integrante; **77 E
 
 | Fecha | Ideal | Real | Registro |
 |---|---:|---:|---|
-| 17-nov | 15,0 | | Planning |
-| 18-nov | 13,5 | | Sin DoD nuevo |
-| 19-nov | 12,0 | | HU05 cerrada |
-| 20-nov | 10,5 | | HU06 en integración |
-| 21-nov | 9,0 | | HU08 cerrada |
-| 22-nov | 7,5 | | Regresión |
-| 23-nov | 6,0 | | DEF-07 mitigado |
-| 24-nov | 4,5 | | Corte 1 de perfilamiento |
-| 25-nov | 3,0 | | Robo y accesibilidad |
-| 26-nov | 1,5 | | Regresión y corte final |
-| 27-nov | 0,0 | | Release final |
+| 17-nov | 15,0 | 9 | Planning; HU05, HU06 y HU08 ya cerradas el 15-nov (adelantadas en el Sprint 2) |
+| 18-nov | 13,5 | 9 | Trabajo en curso (accesibilidad, Monkey, Robo, exploratorias) |
+| 19-nov | 12,0 | 9 | Trabajo en curso (accesibilidad, Monkey, Robo, exploratorias) |
+| 20-nov | 10,5 | 9 | Trabajo en curso (accesibilidad, Monkey, Robo, exploratorias) |
+| 21-nov | 9,0 | 9 | Trabajo en curso (accesibilidad, Monkey, Robo, exploratorias) |
+| 22-nov | 7,5 | 9 | Trabajo en curso (accesibilidad, Monkey, Robo, exploratorias) |
+| 23-nov | 6,0 | 9 | Trabajo en curso (accesibilidad, Monkey, Robo, exploratorias) |
+| 24-nov | 4,5 | 9 | Trabajo en curso; corte 1 de perfilamiento |
+| 25-nov | 3,0 | 9 | Trabajo en curso (Robo y accesibilidad) |
+| 26-nov | 1,5 | 5 | DEF-07 (#83, 1 SP) y pruebas de reconocimiento (T28, #45, 3 SP) cerradas |
+| 27-nov | 0,0 | | Pendientes T29 (#47, 2 SP) y T30 (#48, 3 SP); se llena al cierre |
+
+Real reconstruido a partir de las fechas de cierre de los issues en GitHub (hora Colombia). **Lectura:** el sprint arrancó adelantado por las HU cerradas en el Sprint 2 y el resto de los puntos se concentró al final, porque las tareas transversales se cierran como bloque.
 
 ```mermaid
 xychart-beta
@@ -75,6 +77,7 @@ xychart-beta
     x-axis ["17-nov","18-nov","19-nov","20-nov","21-nov","22-nov","23-nov","24-nov","25-nov","26-nov","27-nov"]
     y-axis "Story Points pendientes" 0 --> 15
     line "Ideal (15 SP)" [15,13.5,12,10.5,9,7.5,6,4.5,3,1.5,0]
+    line "Real" [9,9,9,9,9,9,9,9,9,5]
 ```
 
 ## 6. Arquitectura
@@ -94,7 +97,7 @@ Se conserva **MVVM + Repository + Service Adapter + MemoryCache + AppContainer**
 | Desempeño | Profiler, 3 físicos, 2 cortes | LM |
 | Estático | Android Lint | Quien abre el PR |
 
-Sin daños colaterales: regresión completa en cada PR, API 22/29/37 + físico, repositorios falsos, `squash and merge` y checklist de revisión. Resultados y defectos desde **DEF-08** como issues. Detalle en la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3) y resultados en [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3).
+Sin daños colaterales: regresión completa en cada PR, API 22/29/37 en emuladores, repositorios falsos, `squash and merge` y checklist de revisión. Resultados y defectos desde **DEF-08** como issues. Detalle en la [Estrategia de Pruebas — Sprint 3](./Estrategia-de-Pruebas-%E2%80%94-Sprint-3) y resultados en [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3).
 
 ## 8. Ceremonias
 

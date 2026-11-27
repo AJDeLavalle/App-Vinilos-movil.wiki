@@ -9,6 +9,8 @@ Verificaciones independientes del dispositivo, sobre `6326c89`: **unitarias (JUn
 | E2E (Espresso y Compose UI Test) | **76/77, 1 omitida** | **76/77, 1 omitida** | **77/77** |
 | Chequeos automáticos de accesibilidad (ATF) | no aplica (solo API ≥ 34) | no aplica | activos en todas las E2E |
 
+**Limitación:** la regresión E2E se ejecutó solo en los 3 emuladores (API 22, 29 y 37); no hubo teléfonos propios conectables en esta iteración. Los únicos dispositivos físicos usados fueron el Motorola Edge 40 (Accessibility Scanner) y el Fujitsu F01L de Firebase Test Lab (Robo).
+
 La prueba omitida en API 22 y API 29 es el canario de ATF (`canario_elementoInteractivoSinEtiqueta_fallaConAtf`), que solo aplica en API ≥ 34; en las salidas de instrumentación aparece con `STATUS_CODE: -4` y las otras 76 con `STATUS_CODE: 0`.
 
 Las 77 E2E son las 43 de los sprints anteriores (sin cambios en sus aserciones) más 34 nuevas de este sprint (43 + 34 = 77): accesibilidad (14 de semántica y 10 de chequeos automáticos), apertura directa de pantallas para Monkey (7) e ids para herramientas de exploración (3).

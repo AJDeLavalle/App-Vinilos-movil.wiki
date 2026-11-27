@@ -17,7 +17,7 @@ Las HU05, HU06 y HU08 se implementaron en el Sprint 2. En este sprint solo se ve
 | Tipo | Qué cubre | Herramienta | Responsable | Novedad del sprint |
 |---|---|---|---|---|
 | Unitaria e integración HTTP | ViewModels, validaciones, caché y contrato REST | JUnit, coroutines-test, MockWebServer | Quien abre el PR | Se mantiene |
-| UI / E2E automatizada | Flujos de las 8 HU, estados vacío, error y carga | Espresso y Compose UI Test (43 E2E base + 34 nuevas = 77; 105 unitarias) | JT, AJ, DM | Se ejecuta en un dispositivo físico además de los emuladores |
+| UI / E2E automatizada | Flujos de las 8 HU, estados vacío, error y carga | Espresso y Compose UI Test (43 E2E base + 34 nuevas = 77; 105 unitarias) | JT, AJ, DM | Se ejecuta en los 3 emuladores (API 22, 29 y 37); no se ejecutó en teléfono físico (ver sección 4) |
 | Reconocimiento aleatorio | Robustez ante eventos aleatorios (toques, gestos, rotación, teclas del sistema) | Monkey de Android (`adb shell monkey`) | JT | **Nueva** |
 | Reconocimiento aleatorio dirigido | Que el Monkey pase por las 8 pantallas, también las que no alcanza solo | Monkey mejorado: `adb shell am start` + ráfagas de Monkey | JT | **Nueva** (técnica adicional) |
 | Reconocimiento por exploración sistemática | Recorrido automático de todas las pantallas alcanzables | Firebase Test Lab, prueba Robo | JT | **Nueva** |
@@ -49,7 +49,7 @@ Si una corrección del sprint (por ejemplo, la mitigación de DEF-07 o un ajuste
 | Fujitsu F01L | Android 8.1 (API 27) | Teléfono físico de Firebase Test Lab (Robo) |
 | MediumPhone virtual | API 37 (Android 17) | Dispositivo virtual de Firebase Test Lab (Robo) |
 
-El perfilamiento y la regresión E2E se hicieron en los 3 emuladores (sin teléfonos físicos propios), como en el Sprint 2. Los teléfonos físicos se usaron en el Accessibility Scanner y en Robo.
+El perfilamiento y la regresión E2E se hicieron en los 3 emuladores (sin teléfonos físicos propios), como en el Sprint 2. Los únicos teléfonos físicos usados fueron el Motorola Edge 40 (Accessibility Scanner) y el Fujitsu F01L de Firebase Test Lab (Robo). **Limitación:** la regresión E2E no se ejecutó en dispositivo físico, porque el equipo no tuvo teléfonos propios conectables en esta iteración; se cubrió con los emuladores de API 22, 29 y 37 (76/77 con 1 omitida, 76/77 con 1 omitida y 77/77). El detalle está en [Resultados de Pruebas — Sprint 3](./Resultados-de-Pruebas-%E2%80%94-Sprint-3).
 
 | Backend | Build | URL |
 |---|---|---|
@@ -175,7 +175,7 @@ Resultados en el reporte de perfilamiento del Sprint 3 en la wiki y datos crudos
 | Medida | Cómo |
 |---|---|
 | Regresión completa en cada PR | Unitarias y 43 casos de UI antes de integrar a `develop` |
-| Varias versiones de Android | Regresión E2E en API 22, 29 y 37 y en un dispositivo físico antes del release |
+| Varias versiones de Android | Regresión E2E en API 22, 29 y 37 (emuladores) antes del release; no se ejecutó en teléfono físico (sección 4) |
 | Checklist de revisión de PR (acción A3 de la retrospectiva) | Compila, pruebas en verde, DoD cumplida, sin duplicados; aprobado por otro integrante |
 | Lint sin advertencias | `abortOnError` rompe el build si aparece una advertencia nueva |
 | Correcciones de accesibilidad con prueba | Todo cambio de UI por accesibilidad pasa por la regresión de la HU afectada |
@@ -198,7 +198,7 @@ Resultados en el reporte de perfilamiento del Sprint 3 en la wiki y datos crudos
 | Actividad | JT | AJ | DM | LM | Total | % |
 |---|---:|---:|---:|---:|---:|---:|
 | Aceptación E2E de HU05, HU06 y HU08 | 2 | 2 | 2 | — | 6 | 14 % |
-| Regresión E2E (3 emuladores + 1 físico) | 1 | 1 | 1 | 1 | 4 | 10 % |
+| Regresión E2E (3 emuladores) | 1 | 1 | 1 | 1 | 4 | 10 % |
 | Reconocimiento aleatorio (Monkey) | 2 | — | — | — | 2 | 5 % |
 | Exploración sistemática (Robo) | 2 | — | — | — | 2 | 5 % |
 | Exploración asistida por agente (20 casos; emulador API 29, responsable JT) | 4 | — | 2 | — | 6 | 14 % |
@@ -224,7 +224,7 @@ La distribución sigue las tareas asignadas en las actas del Sprint 3: T28 recon
 
 - **Entrada:** la HU o el cambio está en un PR que compila, con las pruebas unitarias en verde y Lint sin advertencias.
 - **Salida del sprint:**
-  - 100 % de las pruebas unitarias y de UI pasan en API 22, 29 y 37 y en un dispositivo físico.
+  - 100 % de las pruebas unitarias y de UI pasan en los emuladores de API 22, 29 y 37 (el dispositivo físico no se usó en la regresión E2E; ver la limitación de la sección 4).
   - Monkey y Robo terminan sin crashes ni ANR, o cada falla tiene un issue.
   - Los 20 casos exploratorios están ejecutados y documentados.
   - El Accessibility Scanner no tiene sugerencias sin corregir ni justificar en las 8 pantallas.
